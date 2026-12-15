@@ -12,3 +12,9 @@
 - Expanded the English project portfolio and added a German version, separating documented development maturity from future ideas.
 - Explained terminal and administrative web-interface interaction as accessibility topics.
 - No personal biography, private source material, infrastructure details, sponsorship claims or production changes published.
+
+## 2026-12-15 — Evaluation and collaboration material (develop)
+
+- Indexed the existing LAAB protocol, research questions, run record and MIT-scoped synthetic status demo; added German protocol aligned to T01–T06 and a German overview.
+- Added non-sensitive engineering case-study summaries and clarified license scope and proposed future licensing. No repository-wide license granted.
+- No model benchmark run, personal biography, production action or funding claim. Main unchanged.
