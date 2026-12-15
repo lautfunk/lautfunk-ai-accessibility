@@ -9,6 +9,11 @@ This public repository introduces an early-stage independent initiative explorin
 | [Methodology](docs/methodology.md) | Human-led engineering and evaluation |
 | [Projects](docs/projects.md) · [Deutsch](docs/projects.de.md) | Current development, future ideas and accessibility context |
 | [Collaboration](docs/collaboration.md) | Research, feedback and support opportunities |
+| [German overview](docs/overview.de.md) | German collaboration introduction |
+| [Benchmark](docs/benchmark.md) · [Deutsch](docs/benchmark.de.md) | Evaluation protocol and capability tracks |
+| [Research questions](docs/research-questions.md) · [Run record](docs/benchmark-result-template.md) | Pilot and reporting |
+| [Case studies](docs/case-studies.md) | Engineering examples and maturity boundaries |
+| [Synthetic demo](examples/status-demo/README.md) · [Licensing](docs/licensing.md) | Existing scoped MIT example and future license proposal |
 | [Contributor guidelines](AGENTS.md) | Privacy, safety and change boundaries |
 | [Changelog](CHANGELOG.md) | Documented progress |
 
