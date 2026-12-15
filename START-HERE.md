@@ -7,7 +7,7 @@ This public repository introduces an early-stage independent initiative explorin
 | [README](README.md) | Mission and overview |
 | [Accessibility](docs/accessibility.md) | Barriers and questions to investigate |
 | [Methodology](docs/methodology.md) | Human-led engineering and evaluation |
-| [Projects](docs/projects.md) | Public references and project context |
+| [Projects](docs/projects.md) · [Deutsch](docs/projects.de.md) | Current development, future ideas and accessibility context |
 | [Collaboration](docs/collaboration.md) | Research, feedback and support opportunities |
 | [Contributor guidelines](AGENTS.md) | Privacy, safety and change boundaries |
 | [Changelog](CHANGELOG.md) | Documented progress |
