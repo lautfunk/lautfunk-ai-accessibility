@@ -1,2 +1,40 @@
-# lautfunk-ai-accessibility
-Documenting AI-assisted software development, cognitive accessibility, and human-led engineering workflows.
+# LautFunk – AI-Assisted Development & Accessibility Initiative
+
+Exploring how AI-assisted development can improve cognitive accessibility and enable meaningful participation in complex technical and creative work.
+
+LautFunk is an independent media and technology initiative. We are developing a human-led approach to software engineering in which AI supports planning, communication, implementation, review and documentation. Human oversight, reproducible tests, security boundaries and informed decisions remain central.
+
+### Our goals
+- Explore AI as an accessibility aid for developers who face barriers in written communication, task organization or sustained complex workflows.
+- Document practical, provider-neutral human–AI collaboration in long-running software projects.
+- Evaluate how continuity, usage limits, tool integration and accessible interfaces affect development workflows.
+- Share reproducible, non-sensitive examples and constructive product feedback.
+
+### Engineering approach
+Version-controlled documentation, explicit project instructions, manageable steps, Git-based review, deterministic tests and scoped acceptance procedures. AI-generated changes are reviewed; no AI system receives unrestricted infrastructure access. Existing private project repositories remain private.
+
+### Project portfolio
+Our work includes podcast feed delivery and reliability, infrastructure monitoring, AI-assisted moderation, and a planned broadcast engine. These projects have different development and deployment stages. This initiative is a documentation and collaboration reference, not a claim that all software is released or open source.
+
+Public examples:
+- [LautFunk GitHub profile](https://github.com/lautfunk)
+- [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins)
+- [Podlove Templates](https://github.com/lautfunk/Podlove-Templates)
+- [Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates)
+
+### Collaboration
+We welcome conversations with AI developers, accessibility researchers and developer-tool providers about product feedback, user research, accessible engineering workflows, and potential support such as sponsored access or usage allowances. No company partnership or funding is currently claimed.
+
+### Privacy and status
+This is an early-stage independent initiative. Public materials are reviewed for sensitive information; personal experiences are shared only with permission. This work is not a clinical study and does not claim general medical outcomes.
+
+Contact: [LautFunk](https://lautfunk.de/).
+
+## Explore the initiative
+
+- [Start here](START-HERE.md)
+- [Accessibility goals](docs/accessibility.md)
+- [Engineering methodology](docs/methodology.md)
+- [Project portfolio](docs/projects.md)
+- [Collaboration and support](docs/collaboration.md)
+- [Change history](CHANGELOG.md)
