@@ -15,6 +15,7 @@ This public repository introduces an early-stage independent initiative explorin
 | [Roadmap](docs/roadmap.md) · [Support](docs/sponsorship.md) | Phases and collaboration boundaries |
 | [Case studies](docs/case-studies.md) | Engineering examples and maturity boundaries |
 | [Synthetic demo](examples/status-demo/README.md) · [Licensing](docs/licensing.md) | Existing scoped MIT example and future license proposal |
+| [T01 reference validation](docs/t01-reference-validation.md) | Local fixture execution; no model scores |
 | [Contributor guidelines](AGENTS.md) | Privacy, safety and change boundaries |
 | [Changelog](CHANGELOG.md) | Documented progress |
 
