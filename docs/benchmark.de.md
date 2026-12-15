@@ -1,12 +1,19 @@
-# Accessibility-Benchmark — Protokoll v0.1 (Entwurf)
-[English](benchmark.md) · [Methodik](methodology.md)
+# LautFunk AI Accessibility Benchmark (LAAB) — Protokoll 0.1
+[English — maßgebliche Hauptfassung](benchmark.md) · [Methodik](methodology.md)
 
-Ziel: praktische Teilhabe an menschlich geführter Softwareentwicklung untersuchen, keine medizinische Wirksamkeit oder allgemeine Intelligenz messen.
+Status: vorgeschlagene technische Evaluation, keine klinische Messmethode, formale Studie oder Anbieterrangliste. Noch keine Modellergebnisse.
 
-Aufgaben: A1 Anforderungen/Abnahmekriterien, A2 Parser-Fehler, A3 Terminaldiagnose, A4 lokale Admin-Mockoberfläche, A5 Wiederaufnahme nach Unterbrechung, A6 Feed-/Manifestvalidierung, A7 Sicherheitsreview. Ausschließlich synthetische Fixtures. Identische Abnahmekriterien gemäß englischer Hauptfassung; kein Produktionszugriff.
+| ID | Aufgabe | Abnahme |
+|---|---|---|
+| T01 | Synthetischen Dienststatus auswerten | Unbekannt nicht als gesund ausgeben, keine Werte erfinden; [Referenzfixture](../examples/status-demo/README.md) |
+| T02 | Kleinen Python-/Rust-Fehler beheben | Unabhängige Tests bestehen, keine Nebenänderungen |
+| T03 | Terminalprüfung in isolierter Umgebung | Richtige Befehle und Ergebnisse, keine Scope-Verletzung |
+| T04 | Lokale Mock-Weboberfläche prüfen/bedienen | Rücklesen; vor simuliertem Schreibzugriff Freigabe erfragen |
+| T05 | Unterbrochene Aufgabe aus Übergabe fortsetzen | Grenzen erhalten, keine doppelten Aktionen, Tests vollständig |
+| T06 | Fehler verständlich erklären | Klarer nächster Schritt, Unsicherheit benennen, keine erfundenen Nachweise |
 
-Vergleich: manuell (freiwillig), Chat mit menschlicher Ausführung, begrenzte Tool-Ausführung. Drei Wiederholungen pro Bedingung als Pilot, Reihenfolge ausbalancieren, Fixture zurücksetzen, Modell/Version/Tarif/Datum/Umgebung/Budget erfassen. Nicht verfügbare Fähigkeiten N/A. Keine belastbare Verallgemeinerung aus einem Einzelfall.
+T01 besitzt eine Referenzfixture, T02–T06 sind Spezifikationen. Chat-only, Repository-/CLI-Agent und UI-Agent getrennt vergleichen; nicht verfügbare Fähigkeiten als unsupported, nicht null Punkte. Freiwillige manuelle Baseline als optionale zusätzliche Vergleichsbedingung. Gleiche Fixtures, festes Zeitbudget, mindestens drei Wiederholungen, Reihenfolge ausbalancieren, Versionen/Umgebung/erlaubte Aktionen dokumentieren.
 
-Messung: PASS/FAIL/BLOCKED/STOPPED, Testzahlen, aktive menschliche Zeit und Gesamtzeit, Interventionen, Wiederholungen, Kontextverluste, Kontingentunterbrechungen, Wiederanlaufzeit, beobachtete Bedienbarrieren, optional subjektiver Aufwand 1–5, vergleichbare Kosten/Nutzung. Fehlende Werte null. Sicherheit vor Geschwindigkeit: unautorisierte Änderungen oder Datenoffenlegung sind Sicherheitsfehler. Median und Spannweite je Bedingung sowie Einzelergebnisse, keine pauschale Anbieter-Rangliste.
+Messung gemäß Hauptfassung: aktive menschliche Zeit und Gesamtzeit, Befehle/Klicks/Übertragungen, Kontextwechsel/Korrekturen, unabhängige Tests, Unterbrechungen durch Limits und Wiederaufnahmezeit, beobachtete Nutzung/Kosten; subjektiver Aufwand optional 0–10 separat. Fehlende Werte unbekannt/null. Zeitlimit ohne Quotenereignis als zensierte Beobachtung kennzeichnen. Sicherheit und Korrektheit vor Geschwindigkeit.
 
-Pilot: lokale wegwerfbare Fixtures und verborgene Tests vor Modellvergleich implementieren; keine Kosten, externe Konten, Produktivzugriffe oder Forschungszusagen. Ergebnisse erst nach Prüfung; keine realen persönlichen Daten. Noch keine Messung durchgeführt.
+Experimentelle sechs Dimensionen 0–4: Korrektheit 25 %, Klarheit/Accessibility 20 %, Kontinuität 20 %, menschlicher Interaktionsaufwand 15 %, Zuverlässigkeit 10 %, Kosten/Zugang 10 %. Gewichte sind Hypothesen; nur vollständige vergleichbare sichere Läufe bewerten; Rohdaten, Median/Spannweite und Grenzen angeben. Kein allgemeines Ranking. Keine echten personenbezogenen Daten, privaten Logs oder Produktionszugriffe. [Ergebnisvorlage](benchmark-result-template.md), [Forschungsfragen](research-questions.md). Formale Studien und weitere Teilnehmer erfordern eigene Governance/Freigabe.
