@@ -39,7 +39,9 @@ Contact: [LautFunk](https://lautfunk.de/).
 - [Collaboration and support](docs/collaboration.md)
 - [Change history](CHANGELOG.md)
 
-- [Deutsche Projektvorstellung](docs/overview.de.md)
+- [Project brief (EN)](docs/overview-en.md) · [Deutsch](docs/overview-de.md)
 - [Accessibility benchmark](docs/benchmark.md) · [Deutsch](docs/benchmark.de.md) · [Run record](docs/benchmark-result-template.md)
 - [Research questions](docs/research-questions.md) · [Engineering case studies](docs/case-studies.md)
 - [Synthetic example](examples/status-demo/README.md) · [Licensing scope](docs/licensing.md)
+
+- [Roadmap](docs/roadmap.md) · [Support and sponsorship boundaries](docs/sponsorship.md)
