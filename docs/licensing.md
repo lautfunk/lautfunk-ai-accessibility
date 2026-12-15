@@ -1,0 +1,4 @@
+# Licensing proposal (not a license grant)
+Recommend MIT for newly created, independently cleared synthetic example software; recommend CC BY 4.0 for separately approved original explanatory documentation if attribution-based reuse is desired. Existing repository licenses and third-party rights remain unchanged. No license is granted by this proposal.
+
+Before adding a license: confirm the rights holder and consent, inventory dependencies and copied material, separate code from documentation, exclude private source and personal material, include exact license text and SPDX identifiers for the approved scope, verify both branches and document the decision. For MIT see https://opensource.org/license/mit ; for CC BY 4.0 see https://creativecommons.org/licenses/by/4.0/ . No existing software or content is relicensed, and no new sample code is released yet.
