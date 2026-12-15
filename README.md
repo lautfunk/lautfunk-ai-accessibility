@@ -35,6 +35,6 @@ Contact: [LautFunk](https://lautfunk.de/).
 - [Start here](START-HERE.md)
 - [Accessibility goals](docs/accessibility.md)
 - [Engineering methodology](docs/methodology.md)
-- [Project portfolio](docs/projects.md)
+- [Project portfolio](docs/projects.md) · [Deutsch](docs/projects.de.md)
 - [Collaboration and support](docs/collaboration.md)
 - [Change history](CHANGELOG.md)
