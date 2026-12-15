@@ -18,3 +18,7 @@
 - Indexed the existing LAAB protocol, research questions, run record and MIT-scoped synthetic status demo; added German protocol aligned to T01–T06 and a German overview.
 - Added non-sensitive engineering case-study summaries and clarified license scope and proposed future licensing. No repository-wide license granted.
 - No model benchmark run, personal biography, production action or funding claim. Main unchanged.
+
+## 2026-12-15 — T01 reference validation (develop)
+
+- Verified two source blobs; local Python 3.13.5 run passed 5/5 unit-test methods and 6/6 supplemental CLI cases. See [validation](docs/t01-reference-validation.md). No model benchmark or production access.
