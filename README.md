@@ -38,3 +38,8 @@ Contact: [LautFunk](https://lautfunk.de/).
 - [Project portfolio](docs/projects.md) · [Deutsch](docs/projects.de.md)
 - [Collaboration and support](docs/collaboration.md)
 - [Change history](CHANGELOG.md)
+
+- [Deutsche Projektvorstellung](docs/overview.de.md)
+- [Accessibility benchmark](docs/benchmark.md) · [Deutsch](docs/benchmark.de.md) · [Run record](docs/benchmark-result-template.md)
+- [Research questions](docs/research-questions.md) · [Engineering case studies](docs/case-studies.md)
+- [Synthetic example](examples/status-demo/README.md) · [Licensing scope](docs/licensing.md)
