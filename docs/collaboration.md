@@ -13,6 +13,12 @@ We welcome conversations with AI providers, accessibility researchers, developer
 
 We can discuss non-sensitive examples, reproducible tasks and clearly scoped feedback. Any further access or disclosure requires separate agreement. No unrestricted repository or infrastructure access is offered.
 
+## Editorial and technical cooperation
+
+LautFunk also engages in independent journalistic and editorial work. Sascha and Sarah both contribute as editors to the German news magazine TALNEWS, which lists LautFunk on its [editorial team page](https://www.talnews.de/team6f56e549). Sascha is responsible for LautFunk’s editorial publications and is a member of the German Association of Press Journalists (DVPJ), as stated in the [LautFunk legal notice](https://lautfunk.uber.space/impressum/). Sascha holds a press card and Sarah an editorial identification card (as reported by the maintainers). These roles do not imply authority to act on behalf of TALNEWS. Editorial independence remains essential; support does not guarantee coverage or favorable reviews.
+
+We also welcome discussions about equipment evaluation loans, infrastructure resources, software licenses and accessible media production. Journalistic inquiries, editorial evaluations and sponsorship are distinct; any material support should be transparently disclosed. No publication on behalf of TALNEWS is promised.
+
 ## Independence and privacy
 
 This initiative is provider-neutral. Support would not guarantee favorable evaluations or exclusive use of a provider. Any future sponsorship or collaboration should be transparently described with the parties' permission. No sponsorship, endorsement or formal research partnership is currently claimed.
