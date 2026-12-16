@@ -22,6 +22,10 @@ Public examples:
 - [Podlove Templates](https://github.com/lautfunk/Podlove-Templates)
 - [Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates)
 
+### Editorial background
+
+LautFunk also engages in independent journalistic and editorial work. Sascha and Sarah both contribute as editors to the German news magazine TALNEWS, which lists LautFunk on its [editorial team page](https://www.talnews.de/team6f56e549). Sascha is responsible for LautFunk’s editorial publications and is a member of the German Association of Press Journalists (DVPJ), as stated in the [LautFunk legal notice](https://lautfunk.uber.space/impressum/). Sascha holds a press card and Sarah an editorial identification card (as reported by the maintainers). These roles do not imply authority to act on behalf of TALNEWS. Editorial independence remains essential; support does not guarantee coverage or favorable reviews.
+
 ### Collaboration
 We welcome conversations with AI developers, accessibility researchers and developer-tool providers about product feedback, user research, accessible engineering workflows, and potential support such as sponsored access or usage allowances. No company partnership or funding is currently claimed.
 
