@@ -30,6 +30,10 @@ These are research and planning directions, not release commitments or deployed 
 
 Planning and explanations are only part of engineering. Some tasks require interaction with a terminal, remote development environment or administrative web interface. Assisted execution, clear checkpoints, accessible error messages, scoped permissions and recoverable handovers can reduce the burden of these interactions. An interruption caused by usage limits may leave an operational task unfinished. We aim to study these barriers without granting unrestricted control or publishing sensitive operational data.
 
+## Editorial background
+
+LautFunk also engages in independent journalistic and editorial work. Sascha and Sarah both contribute as editors to the German news magazine TALNEWS, which lists LautFunk on its [editorial team page](https://www.talnews.de/team6f56e549). Sascha is responsible for LautFunk’s editorial publications and is a member of the German Association of Press Journalists (DVPJ), as stated in the [LautFunk legal notice](https://lautfunk.uber.space/impressum/). Sascha holds a press card and Sarah an editorial identification card (as reported by the maintainers). These roles do not imply authority to act on behalf of TALNEWS. Editorial independence remains essential; support does not guarantee coverage or favorable reviews.
+
 ## Public references
 
 - [LautFunk website](https://lautfunk.de/)
