@@ -22,3 +22,9 @@
 ## 2026-12-15 — T01 reference validation (develop)
 
 - Verified two source blobs; local Python 3.13.5 run passed 5/5 unit-test methods and 6/6 supplemental CLI cases. See [validation](docs/t01-reference-validation.md). No model benchmark or production access.
+
+
+## 2026-12-16 — Editorial background and collaboration
+
+- Added public editorial references, DVPJ membership and the maintainers’ respective press and editorial credentials to the English and German project descriptions.
+- Clarified separation of independent editorial work, technical evaluation and sponsorship. No credential identifiers, private contact records, TALNEWS commitments, funding claims or new software release.
