@@ -30,6 +30,10 @@ Die folgenden Punkte sind Planungs- und Untersuchungsthemen, keine zugesagten Re
 
 Planung und Erklärungen sind nur ein Teil der Softwareentwicklung. Manche Aufgaben erfordern die Bedienung eines Terminals, einer entfernten Entwicklungsumgebung oder einer administrativen Weboberfläche. Assistierte Ausführung, verständliche Fehlermeldungen, überprüfbare Zwischenschritte, begrenzte Rechte und nachvollziehbare Übergaben können diese Arbeit erleichtern. Nutzungslimits können einen laufenden Arbeitsvorgang unterbrechen. Wir wollen solche Barrieren untersuchen, ohne unbeschränkte Systemzugriffe zu erlauben oder sensible Betriebsdaten zu veröffentlichen.
 
+## Redaktioneller Hintergrund
+
+LautFunk arbeitet auch journalistisch-redaktionell. Sascha und Sarah sind beide als Redakteure für das Nachrichtenmagazin TALNEWS tätig, das LautFunk auf seiner [Teamseite](https://www.talnews.de/team6f56e549) aufführt. Sascha ist für die journalistisch-redaktionellen Angebote von LautFunk verantwortlich und laut [Impressum](https://lautfunk.uber.space/impressum/) ordentliches Mitglied im Deutschen Verband der Pressejournalisten (DVPJ). Sascha besitzt einen Presseausweis, Sarah einen Redaktionsausweis (Angaben der Betreiber). Daraus folgt keine Vertretungsbefugnis für TALNEWS. Die redaktionelle Unabhängigkeit bleibt gewahrt; Unterstützung begründet keinen Anspruch auf Berichterstattung oder positive Bewertungen.
+
 ## Öffentliche Referenzen
 
 - [LautFunk](https://lautfunk.de/)
