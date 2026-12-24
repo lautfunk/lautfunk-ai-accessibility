@@ -24,6 +24,23 @@ The project needs approximately **EUR 60 per month (EUR 720 per year)** for its 
 
 Specific funding arrangements require a verified project budget and separate agreement. No confirmed funding is claimed; this is a project cost estimate, not a fundraising target or a grant application.
 
+### Desired sustainable funding level (planning target, 24 December 2026)
+
+A practical initial target is **EUR 260 per month (EUR 3,120 per year)**, rather than merely covering the existing minimum. The target would allow LautFunk to retain essential operating services, replace its current lower-usage AI subscriptions with higher-usage development access, and maintain a limited technical reserve.
+
+| Budget item | Monthly planning amount |
+| --- | ---: |
+| Essential operating infrastructure (web hosting, podcast remote recording service (Studio Link), domain/network services including Node64 and legal-notice service) | €14 |
+| Higher-usage coding and reasoning access: ChatGPT Pro 100, as an example | €103 |
+| Complementary development access: Google AI Ultra 5x, including Antigravity, as an example | €100 |
+| Reserve for technical expenses | €40 |
+| Calculated rounded components | €257 |
+| **Initial rounded funding target** | **€260** |
+
+Reference prices checked on 24 December 2026: [ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers), [German App Store price reference](https://apps.apple.com/de/app/chatgpt/id6448311069) (Pro 100 €102.99; direct subscription prices can differ), and [Google AI plans in Germany](https://gemini.google/de/subscriptions/) (Ultra 5x €99.99). Infrastructure is a rounded operator-provided monthly estimate including prorated annual and biennial costs. The existing subscriptions are replaced in this example, not counted twice. Neither plan guarantees unlimited use, successful tasks or the elimination of all quota interruptions.
+
+The goal is reliable assistance for ongoing independent software development and editorial work. Equivalent sponsored subscriptions or usage allowances are welcome and could reduce the cash requirement; the example does not require exclusive provider use. Major hardware purchases and unusually large additional usage or infrastructure costs are separate needs, preferably addressed through in-kind support or evaluation loans. This target is not an acquisition authorization, confirmed funding or a commitment to buy subscriptions.
+
 Potential support includes individual coding subscriptions, additional agent usage, API credits, isolated compute resources, accessibility research advice and structured product feedback channels.
 
 We welcome non-exclusive arrangements that preserve independent evaluation, honest reporting and privacy. No sponsor is currently confirmed. We do not promise favorable coverage, unrestricted access, recurring promotional work, exclusive use or participation in a study. Any terms, costs, publication obligations, personal data and technical permissions require separate agreement.
@@ -49,5 +66,22 @@ Sachleistungen, Entwicklungszugänge, Nutzungsguthaben, langfristige kostenlose 
 Für die bestehenden laufenden Dienste und regulären KI-Abonnements benötigt das Projekt rund **60 € pro Monat (720 € pro Jahr)**. Das ist eine gerundete Planungsgröße. Zusätzliche KI-Nutzungsguthaben, Hardware und außerordentliche Projektausgaben sind darin nicht enthalten. Mit diesem Grundbedarf ist nur das Allernötigste abgedeckt. Die enthaltenen KI-Kontingente reichen für kontinuierliche Entwicklungsarbeit nicht aus. Laut Betreiber werden Nutzungslimits wiederholt während laufender Arbeiten erreicht, sodass diese unterbrochen werden müssen. Planbarer Zugang zu leistungsfähiger KI über längere Zeiträume ist daher ein bislang ungedeckter Bedarf und kein bloßer Komfortwunsch. Häufigkeit und zusätzliche Kosten der Unterbrechungen wurden nicht unabhängig quantifiziert.
 
 Konkrete Finanzierungsvereinbarungen erfordern einen überprüften Projektetat und gesonderte Abstimmung. Keine Förderzusage; die Angabe ist eine Projektkostenschätzung, kein Spendenziel und kein Förderantrag. Unterstützung verpflichtet nicht zu Werbung, positiven Bewertungen, Exklusivität, Veröffentlichung oder Zugriff auf private Systeme.
+
+### Angestrebter nachhaltiger Finanzierungsbedarf (Planungsziel, 24.12.2026)
+
+Als erstes konkretes Ziel streben wir **260 € monatlich (3.120 € jährlich)** an, statt lediglich den aktuellen Mindestbedarf abzudecken. Damit soll der laufende Betrieb erhalten bleiben, während leistungsfähigere KI-Zugänge die bisherigen Tarife mit niedrigeren Nutzungskontingenten ersetzen und eine kleine Reserve für technische Ausgaben geschaffen wird.
+
+| Kostenposition | Monatlicher Planwert |
+| --- | ---: |
+| Laufende Infrastruktur (Webspace, Studio Link bzw. Podcast-Kommunikation, Domain-/Netzdienste einschließlich Node64 und Impressumsservice) | 14 € |
+| Leistungsfähigerer Entwicklungs- und KI-Zugang: beispielsweise ChatGPT Pro 100 | 103 € |
+| Ergänzender KI-Entwicklungszugang: beispielsweise Google AI Ultra 5x einschließlich Antigravity | 100 € |
+| Reserve für technische Ausgaben | 40 € |
+| Summe der gerundeten Positionen | 257 € |
+| **Gerundetes erstes Finanzierungsziel** | **260 €** |
+
+Preisreferenzen vom 24.12.2026: [ChatGPT-Pro-Tarife](https://help.openai.com/de-de/articles/9793128-about-chatgpt-pro-tiers), [deutscher App Store als Preisreferenz](https://apps.apple.com/de/app/chatgpt/id6448311069) (Pro 100: 102,99 €; direkte Abopreise können abweichen) und [Google AI-Tarife Deutschland](https://gemini.google/de/subscriptions/) (Ultra 5x: 99,99 €). Der Infrastrukturwert ist eine gerundete Betreiberangabe einschließlich anteiliger Jahres- und Zweijahreskosten. Die bisherigen KI-Abos werden im Beispiel ersetzt, nicht doppelt gerechnet. Auch höhere Tarife garantieren weder unbegrenzte Nutzung noch erfolgreiche Aufgaben oder das Ausbleiben sämtlicher Kontingentunterbrechungen.
+
+Ziel ist ein verlässlicher Zugang für die unabhängige Softwareentwicklung und redaktionelle Arbeit. Vergleichbare gesponserte Abos oder Nutzungskontingente können den Geldbedarf entsprechend senken; die beispielhafte Tarifwahl begründet keine Exklusivität gegenüber Anbietern. Größere Hardwareanschaffungen und außergewöhnliche Zusatzkosten sind gesonderte Bedarfe, möglichst durch Sachleistungen oder Evaluierungsleihstellungen. Das Planungsziel ist keine Kaufentscheidung, Förderzusage oder Verpflichtung zum Abschluss eines Abonnements.
 
 Contact / Kontakt: [LautFunk](https://lautfunk.de/).

@@ -38,3 +38,4 @@
 - Added the operator-approved rounded monthly project baseline (December 2026); excludes additional credits, hardware and exceptional expenses. No supporter amounts or personal finances disclosed.
 - Clarified that the baseline covers essentials only; recurrent quota interruptions are operator-reported, and sustained access remains an unmet need.
 - Expanded the public editorial profile in both languages: the blog and podcasts, analytical and critical writing, psychology, society, digital life, music production, and the relationship between editorial independence and technical development. Linked public archives; no personal disclosures.
+- Added the approved rounded initial funding target of EUR 260/month (EUR 3,120/year), with dated reference plans, prorated infrastructure, technical reserve, and explicit limits. No supporter figures, purchasing authorization, or funding commitment.
