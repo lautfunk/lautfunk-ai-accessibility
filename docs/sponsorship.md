@@ -18,7 +18,11 @@ LautFunk is an independent, non-profit-oriented media and technology project. Pr
 
 Useful support may be recurring access, usage allowances, service credits, suitable no-cost equipment loans, or a separately agreed contribution. A time-limited trial is useful for evaluation but not a substitute for dependable long-term access. The immediate priority is maintaining existing work and finishing current development stages without adding unnecessary recurring costs.
 
-Funding amounts and individual arrangements must be based on a dated, verified project budget and separately agreed. This document contains no personal income, health data or claim of confirmed funding. It is not a fundraising target or a grant application.
+### Estimated monthly baseline (December 2026)
+
+The project needs approximately **EUR 60 per month (EUR 720 per year)** for its existing operating services and regular AI subscriptions, based on a rounded planning estimate. Additional AI usage credits, hardware and exceptional project expenses are not included. Dependable access to more capable AI for development may therefore require additional support beyond this baseline.
+
+Specific funding arrangements require a verified project budget and separate agreement. No confirmed funding is claimed; this is a project cost estimate, not a fundraising target or a grant application.
 
 Potential support includes individual coding subscriptions, additional agent usage, API credits, isolated compute resources, accessibility research advice and structured product feedback channels.
 
@@ -40,6 +44,10 @@ LautFunk ist ein unabhängiges, nicht profitorientiertes Medien- und Technikproj
 
 Sachleistungen, Entwicklungszugänge, Nutzungsguthaben, langfristige kostenlose Evaluierungsleihstellungen oder separat vereinbarte finanzielle Beiträge können helfen. Vorübergehende Testzugänge sind nützlich, ersetzen aber keinen planbaren Zugang über längere Zeiträume. Vorrang haben der Erhalt des laufenden Betriebs und der Abschluss begonnener Arbeiten ohne unnötige laufende Mehrkosten.
 
-Konkrete Beträge und Vereinbarungen erfordern einen datierten überprüften Projektetat und gesonderte Abstimmung. Keine privaten Einkommens- oder Gesundheitsdaten, keine Förderzusage, kein Spendenziel und kein Förderantrag. Unterstützung verpflichtet nicht zu Werbung, positiven Bewertungen, Exklusivität, Veröffentlichung oder Zugriff auf private Systeme.
+### Geschätzter monatlicher Grundbedarf (Dezember 2026)
+
+Für die bestehenden laufenden Dienste und regulären KI-Abonnements benötigt das Projekt rund **60 € pro Monat (720 € pro Jahr)**. Das ist eine gerundete Planungsgröße. Zusätzliche KI-Nutzungsguthaben, Hardware und außerordentliche Projektausgaben sind darin nicht enthalten. Ein dauerhaft verlässlicher Zugang zu leistungsfähiger KI für die Entwicklung kann daher zusätzliche Unterstützung erfordern.
+
+Konkrete Finanzierungsvereinbarungen erfordern einen überprüften Projektetat und gesonderte Abstimmung. Keine Förderzusage; die Angabe ist eine Projektkostenschätzung, kein Spendenziel und kein Förderantrag. Unterstützung verpflichtet nicht zu Werbung, positiven Bewertungen, Exklusivität, Veröffentlichung oder Zugriff auf private Systeme.
 
 Contact / Kontakt: [LautFunk](https://lautfunk.de/).
