@@ -4,6 +4,8 @@
 
 A tiny original Python reference implementation for a fictional service. No network, external API, credential or real operational data is used. Python 3 standard library only.
 
+[Reference source](status_demo.py) · [Unit tests](test_status_demo.py) · [MIT license](LICENSE)
+
 Run from this directory:
 
 ```sh

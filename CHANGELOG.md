@@ -60,3 +60,8 @@
 - Added a proposed six-month non-exclusive collaboration package, monthly feedback and final report subject to separate agreement; no contract or deliverables are promised without approval.
 - Clarified existing practical evidence and unknown quota-related measurements, and outlined prospective recording from regular work without additional automations or test runs. Added conditional roadmap milestones and acceptance criteria; no new model scores or quantified savings.
 - All existing budget amounts, privacy and editorial-independence limits preserved. No new costs, partner contact, rights, personal health disclosure or operational changes. Main unchanged.
+
+## 2026-12-25 — Document index accessibility cleanup (develop)
+
+- Corrected skipped heading levels and ordered both indexes by project, accessibility, evidence, cooperation and contribution.
+- Consolidated the synthetic demo into one entry with direct source, test and license links in its own README. Clarified language labels and simplified index descriptions. No file paths, licenses, budgets, code, tests or operational plans changed. Main unchanged.
