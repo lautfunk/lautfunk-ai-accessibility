@@ -37,3 +37,4 @@
 - No new model evaluation, software release, publication of personal experiences, or production/automation change. Main unchanged.
 - Added the operator-approved rounded monthly project baseline (December 2026); excludes additional credits, hardware and exceptional expenses. No supporter amounts or personal finances disclosed.
 - Clarified that the baseline covers essentials only; recurrent quota interruptions are operator-reported, and sustained access remains an unmet need.
+- Expanded the public editorial profile in both languages: the blog and podcasts, analytical and critical writing, psychology, society, digital life, music production, and the relationship between editorial independence and technical development. Linked public archives; no personal disclosures.

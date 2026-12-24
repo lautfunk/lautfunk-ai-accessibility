@@ -4,6 +4,21 @@
 
 LautFunk combines independent media production and practical software engineering. Our projects provide examples of the tasks that accessible development tools should support: planning, programming, testing, documentation, debugging, deployment preparation and operational review. The portfolio is a high-level description, not a disclosure of private implementations.
 
+## Editorial work: the reason the technology exists
+
+LautFunk's independent blog and podcast network are central to the project. They give subjects room for sustained reflection, discussion and criticism rather than treating content solely as a distribution product.
+
+| Editorial area | Focus |
+| --- | --- |
+| Psychology and everyday life | Analytical and reflective writing on human behaviour, emotions, relationships, identity and social attitudes, including critical examination of stigma. This is editorial work, not clinical advice. |
+| Society, philosophy and media criticism | Ethical questions, social structures, democratic participation, media responsibility, public discourse and critical evaluation of narratives. |
+| Digital life | Social platforms, online communities, digital ownership, privacy, technology, artificial intelligence and the ways these shape ordinary life. |
+| Music and creativity | Music production, electronic instruments, synthesizers, sound design, home-studio workflows, interviews and critical examination of music technology and its industry. |
+
+The blog offers space for developed argument and source-based analysis where appropriate; the podcasts complement it through conversations, interviews, monologues, commentary and exploration of different perspectives. The published formats include Die Abschweifung, Grenzwertig, Unverblümt, Rektal Digital and the Monolog Podcast, alongside the music-focused Probe Podcast and its own blog. Topics overlap deliberately: technical questions also have social, psychological and cultural dimensions.
+
+Public references: [LautFunk blog and editorial profile](https://lautfunk.uber.space/), [podcast formats and episode archive](https://lautfunk.uber.space/shows/), [media criticism archive](https://lautfunk.uber.space/category/lautfunk-blog-beitrag/medienkritik/) and [Probe Podcast](https://lautfunk.uber.space/probepodcast/). This describes documented editorial themes; it does not endorse all published opinions or claim scholarly or clinical validation.
+
 ## Existing development and documented concepts
 
 | Project | Purpose | Documented maturity (22–24 December 2026) |

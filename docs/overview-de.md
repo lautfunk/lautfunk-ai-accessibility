@@ -2,6 +2,8 @@
 
 Die LautFunk AI-Assisted Development & Accessibility Initiative untersucht anbieterunabhängig, wie KI-gestützte Softwareentwicklung kognitive Barrieren verringern und selbstbestimmte digitale Teilhabe unterstützen kann. LautFunk ist eine unabhängige Medien- und Technologieinitiative.
 
+**Das Medienprojekt:** Der [LautFunk-Blog und die Podcasts](https://lautfunk.uber.space/) bilden die Grundlage der Initiative. Analytische Texte und unabhängige Gespräche verbinden Psychologie, gesellschaftliche und philosophische Fragen, Medienkritik, digitales Leben und Technik. Der [Probe Podcast](https://lautfunk.uber.space/probepodcast/) widmet sich Musikproduktion, Audiotechnik und kreativer Praxis. Barrierearme redaktionelle und technische Arbeitsabläufe tragen dazu bei, dieses vielfältige öffentliche Angebot aufrechtzuerhalten.
+
 **Die Herausforderung:** Eine Erklärung im Chat ersetzt nicht immer die praktische Bedienung eines Terminals, die Auswertung von Testergebnissen oder die Interaktion mit einer Weboberfläche. Manuelle Übertragung, Kontextwechsel und unterbrochene Nutzung können zusätzliche Belastungen darstellen. Entscheidend ist die tatsächlich nutzbare Arbeitszeit, nicht allein das nominelle Kontingentfenster.
 
 **Unser Ansatz:** menschliche Freigaben, versionierte Anweisungen, reproduzierbare Tests, isolierte synthetische Beispiele und klare Sicherheitsgrenzen. Technische Korrektheit, Verständlichkeit, Bedienaufwand, Wiederaufnahme nach Unterbrechungen und Kosten werden getrennt betrachtet. Private Projekte und persönliche Daten bleiben geschützt.

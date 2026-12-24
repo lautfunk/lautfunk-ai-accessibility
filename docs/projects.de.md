@@ -4,6 +4,21 @@
 
 LautFunk verbindet unabhängige Medienproduktion mit praktischer Softwareentwicklung. Unsere Projekte veranschaulichen die Anforderungen an barrierearme Entwicklungswerkzeuge: Planung, Programmierung, Tests, Dokumentation, Fehlersuche, Vorbereitung der Inbetriebnahme und Überprüfung des Betriebs. Private Implementierungen bleiben geschützt.
 
+## Redaktion: Weshalb die Technik überhaupt entwickelt wird
+
+Der unabhängige LautFunk-Blog und das Podcastnetzwerk sind das Herzstück des Gesamtprojekts. Sie schaffen Raum für ausführliche Reflexion, kritische Analyse, Diskussion und unterschiedliche Sichtweisen, statt Inhalte lediglich als Auslieferungsprodukt zu betrachten.
+
+| Redaktioneller Bereich | Schwerpunkt |
+| --- | --- |
+| Psychologie und Alltag | Analytische und reflektierende Texte über menschliches Verhalten, Emotionen, Beziehungen, Identität, Selbstwahrnehmung und gesellschaftliche Einstellungen; kritische Auseinandersetzung mit Stigmatisierung. Redaktionelle Beiträge, keine klinische Beratung. |
+| Gesellschaft, Philosophie und Medienkritik | Ethische Fragen, gesellschaftliche Strukturen, demokratische Teilhabe, Medienverantwortung, öffentliche Diskussionskultur und kritische Analyse von Narrativen. |
+| Digitales Leben | Soziale Netzwerke, Online-Communitys, digitales Eigentum, Datenschutz, Technik, künstliche Intelligenz und ihre Auswirkungen auf den Alltag. |
+| Musikproduktion und Kreativität | Musikproduktion, elektronische Instrumente, Synthesizer, Sounddesign, Homestudio-Praxis, Interviews und kritische Auseinandersetzung mit Musiktechnik und Musikindustrie. |
+
+Der Blog bietet Platz für ausgearbeitete Argumentation und gegebenenfalls quellenbezogene Analyse. Die Podcasts ergänzen das durch Gespräche, Interviews, Monologe, Kommentare und unterschiedliche Perspektiven. Zu den veröffentlichten Formaten gehören Die Abschweifung, Grenzwertig, Unverblümt, Rektal Digital und der Monolog Podcast; der Probe Podcast und sein eigener Blog richten den Blick insbesondere auf Musik und Produktion. Die Themen greifen bewusst ineinander: Technik hat auch gesellschaftliche, psychologische und kulturelle Dimensionen.
+
+Öffentliche Referenzen: [LautFunk-Blog und redaktionelles Selbstverständnis](https://lautfunk.uber.space/), [Podcastformate und Folgenarchiv](https://lautfunk.uber.space/shows/), [Archiv Medienkritik](https://lautfunk.uber.space/category/lautfunk-blog-beitrag/medienkritik/) und [Probe Podcast](https://lautfunk.uber.space/probepodcast/). Die Übersicht beschreibt veröffentlichte redaktionelle Themen, bestätigt aber nicht pauschal jede Meinung oder wissenschaftliche bzw. klinische Aussage.
+
 ## Bestehende Entwicklungen und dokumentierte Konzepte
 
 | Projekt | Ziel | Dokumentierter Stand (22.–24. Dezember 2026) |

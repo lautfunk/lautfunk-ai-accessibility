@@ -6,6 +6,10 @@ LautFunk is an independent media and technology initiative. We are developing a 
 
 LautFunk is not profit-oriented: resources and any project income are intended to sustain its independent media and technical work. The projects are connected by a shared aim: enable creation, reliable distribution and operation of independent media with accessible, maintainable and resource-conscious tools. The initiative documents the accessibility questions arising from this actual work rather than treating AI use as an isolated demonstration.
 
+### The editorial heart of LautFunk
+
+The [LautFunk blog](https://lautfunk.uber.space/) and its [podcast formats](https://lautfunk.uber.space/shows/) are the project's starting point, not just outlets for its technical work. Written analysis and in-depth conversation explore psychology, relationships and human behaviour, philosophy and ethics, society and media criticism, digital culture and everyday technology. The [Probe Podcast](https://lautfunk.uber.space/probepodcast/) adds a dedicated perspective on music production, synthesizers, audio technology and creative practice. Different forms of commentary, interviews and personal reflection invite discussion and independent thinking. The infrastructure and accessibility research are meant to keep this editorial work possible and sustainable; they do not replace it.
+
 ### Our goals
 - Explore AI as an accessibility aid for developers who face barriers in written communication, task organization or sustained complex workflows.
 - Document practical, provider-neutral human–AI collaboration in long-running software projects.
