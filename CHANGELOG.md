@@ -52,3 +52,11 @@
 - Incorporated external review feedback: separate concise English and German landing pages; make the people, practical accessibility problem, specific cooperation request, funding goal and documented evidence immediately discoverable.
 - Moved the complete document index to START-HERE, with focused reading paths on each landing page. Preserved all existing file paths and the legacy overview alias. Added direct public contact and non-sensitive Issues feedback route; no repository settings changed.
 - Kept the €60 baseline and €260 target unchanged, with the detailed budget and verification caveats in their dedicated documents. No new personal health disclosures, deadlines, promises, test runs, funding commitments or production actions. Main unchanged.
+
+## 2026-12-24 — Evidence-first entry pages, separate indexes and proposed partnership pilot (develop)
+
+- Put the cognitive barriers of context reconstruction and interrupted work, the people and public evidence before the single funding and collaboration section in each language.
+- Separated document indexes by language, with explanations and direct German section links where available. Kept historical file paths and the compatibility redirect, but removed the legacy redirect and self-links from the reader-facing indexes.
+- Added a proposed six-month non-exclusive collaboration package, monthly feedback and final report subject to separate agreement; no contract or deliverables are promised without approval.
+- Clarified existing practical evidence and unknown quota-related measurements, and outlined prospective recording from regular work without additional automations or test runs. Added conditional roadmap milestones and acceptance criteria; no new model scores or quantified savings.
+- All existing budget amounts, privacy and editorial-independence limits preserved. No new costs, partner contact, rights, personal health disclosure or operational changes. Main unchanged.

@@ -1,20 +1,18 @@
-# Roadmap / Entwicklungsfahrplan
+# Roadmap
 
-[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Project portfolio EN](projects.md) · [Projektportfolio DE](projects.de.md) · [Benchmark](benchmark.md)
+[Home](../README.md) · [Deutsch](roadmap.de.md) · [Portfolio](projects.md) · [Benchmark](benchmark.md)
 
-Phases of the public accessibility initiative, not the private project deployment schedule. / Phasen der öffentlichen Accessibility-Initiative, kein interner Inbetriebnahmeplan.
+These phases describe the public accessibility initiative, not a deployment schedule or a promise to complete every private LautFunk project. Development is conditional on available resources, suitable evidence and scoped human approval.
 
-| Phase | Deliverable / Ergebnis | State / Stand |
+| Phase | Current state | Next step and acceptance criterion |
 | --- | --- | --- |
-| R0 | Public overview and governance / Öffentliche Vorstellung und Leitlinien | Initial documentation complete / Grunddokumentation vorhanden |
-| R1 | Bilingual briefs, protocol draft, synthetic status demo and code license / Zweisprachige Unterlagen, Protokoll und synthetisches Beispiel | [T01 reference validation PASS](t01-reference-validation.md); no model measurement / Referenzsoftware geprüft, keine Modellmessung |
-| R2 | Terminal, mock UI and interruption fixtures with independent tests / Terminal-, Mock-UI- und Wiederaufnahme-Tests | Planned / Geplant |
-| R3 | Small controlled tool comparison, raw measurements and limitations / Kontrollierte Werkzeugvergleiche und Messwerte | Planned, no scores / Geplant, keine Punktwerte |
-| R4 | Accessibility feedback report and reproducible public examples / Auswertungsbericht und reproduzierbare Beispiele | Planned / Geplant |
-| R5 | Potential research collaboration and broader validation / Möglicher Forschungsaustausch und breitere Validierung | Subject to separate agreement / Gesonderte Vereinbarung erforderlich |
+| R0 – Public profile and governance | Initial documentation complete | Maintain a usable public index, clear privacy boundaries, and a consistent account of evidence and plans. |
+| R1 – Protocol and reference example | Initial materials; [T01 reference validation PASS](t01-reference-validation.md), no model measurement | Preserve the tested fixture, version and independent test evidence. A reference-software pass is not model acceptance. |
+| R2 – Comparable test tasks | Planned | When approved resources are available, prepare the remaining isolated fixtures and independent checks before any comparative run. |
+| R3 – Controlled comparison | Planned; no scores | Only after fixtures and evaluation rules are ready: comparable attempts, documented interruptions, comparable scope and raw cleared measurements. Report incomplete runs rather than impute values. |
+| R4 – Feedback and reproducible public examples | Planned | Compile scoped findings, limitations and failures; clear non-sensitive example material and report missing evidence. |
+| R5 – Broader collaboration | Conditional | A separately agreed scope, partner, permissions, privacy/consent process and review precede any research involving others. |
 
-### Current practical evidence / Aktuelle Praxiserfahrung
+The [seven-day assistant pilot](assistant-pilot-2026-12.md) supplements these phases with qualitative operational evidence; it does not complete R2–R4. The [proposed six-month partnership pilot](partner-pilot-en.md) is a possible support and feedback arrangement, not a schedule already committed to.
 
-The [seven-day assistant pilot](assistant-pilot-2026-12.md) supplements the roadmap with qualitative operational observations. It does not complete R2–R4 or establish a controlled model comparison. / Der [siebentägige Assistenzpilot](assistant-pilot-2026-12.md#deutsch) ergänzt den Fahrplan durch qualitative Beobachtungen. Er schließt R2–R4 nicht ab und ersetzt keine kontrollierte Modellbewertung.
-
-No deadlines, spending or production access are authorized by this roadmap. Existing private project priorities remain unchanged. Sponsors have no editorial or evaluation control. / Keine Termin-, Kosten- oder Produktivfreigabe. Private Projektprioritäten bleiben unverändert; Unterstützung begründet keine redaktionelle oder fachliche Einflussnahme.
+No deadlines, spending or production access are authorized by this roadmap. Existing development priorities remain unchanged. Sponsors have no editorial or evaluation control.

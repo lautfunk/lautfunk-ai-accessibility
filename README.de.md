@@ -2,66 +2,59 @@
 
 **Unabhängige Medien. Barrierearme Entwicklung. Digitale Teilhabe.**
 
-[English](README.md) · [Vollständiges Dokumentenverzeichnis](START-HERE.md#document-index) · [Kontakt](#kontakt)
+[English](README.md) · [Dokumentenverzeichnis](START-HERE.de.md#dokumentenverzeichnis) · [Kontakt](#kontakt)
 
 ## Kurz erklärt
 
-Wir sind Sascha und Sarah. Hinter LautFunk steht ein unabhängiges Blog- und Podcastprojekt mit Veröffentlichungen seit 2018. Sascha entwickelt die technische Grundlage des Projekts mit Unterstützung durch KI. KI hilft beim Schreiben, Programmieren, Planen und bei der Fehlersuche. Wenn Kontingente mitten in der Arbeit erschöpft sind, wird auch die digitale Teilhabe erschwert.
+Wir sind Sascha und Sarah. Wir machen einen Blog und Podcasts. Wir arbeiten beide redaktionell. Sascha entwickelt die Technik mit Hilfe von KI. Wenn das KI-Kontingent aufgebraucht ist, muss er die Arbeit unterbrechen.
 
-Wir suchen deshalb einen verlässlichen, bezahlbaren Zugang zu leistungsfähiger KI über längere Zeiträume. Unser erstes Finanzierungsziel beträgt **260 € monatlich (3.120 € jährlich)** oder gleichwertige gesponserte Zugänge und Sachleistungen. Wir arbeiten nicht gewinnorientiert; die Mittel kommen dem Projekt zugute.
+Das ist mehr als ein lästiges Nutzungslimit. Nach einer Unterbrechung müssen Anweisungen, Entscheidungen und Testergebnisse oft aus verschiedenen Werkzeugen zusammengesucht und erneut geprüft werden. Der manuelle Wiederaufbau des Arbeitskontexts kann eine kognitive Barriere sein. Ein späterer Kontingentreset ersetzt nicht unbedingt das verlorene Arbeitsfenster. Deshalb untersuchen wir, wie verlässliche KI-Assistenz, verständliche Übergaben und menschliche Kontrolle digitale Teilhabe ermöglichen können.
 
-## Wie Sie helfen können
-
-Wir freuen uns über:
-
-- **KI-Anbieter und Entwicklungswerkzeuge:** langfristig gesponserte Abonnements, Nutzungsguthaben oder Evaluierungszugänge, idealerweise für sechs bis zwölf Monate.
-- **Technik- und Infrastrukturpartner:** Rechenleistung, Softwarelizenzen, Hardware-Leihstellungen oder Infrastrukturunterstützung.
-- **Barrierefreiheits-Fachleute, Forschung und Entwickler:** Austausch über praktische nicht sensible Aufgaben, Bewertungsverfahren und verständlichere Bedienoberflächen.
-
-Im vereinbarten Rahmen können wir ehrliches Produktfeedback, dokumentierte Alltagserfahrungen und reproduzierbare synthetische Beispiele beitragen. Unterstützung bedeutet keine Verpflichtung zu positiven Bewertungen, Berichterstattung, Exklusivität oder Zugriff auf private Systeme.
-
-**Kontakt:** [info@lautfunk.de](mailto:info@lautfunk.de) (Betreffvorschlag: *LautFunk Accessibility – Kooperation*). [Unterstützungsmöglichkeiten und detaillierter Etat](docs/sponsorship.md#deutsch).
+**Stand:** Reale Medien- und Softwareprojekte, dokumentierte Praxiserfahrungen; ein kontrollierter KI-Modellvergleich ist noch geplant.
 
 ## Wo möchten Sie einsteigen?
 
-| Interesse | Empfohlener Einstieg |
-| --- | --- |
-| KI-Anbieter und mögliche Unterstützer | [Kurzvorstellung](docs/overview-de.md) · [Finanzierung](docs/sponsorship.md#deutsch) · [Kooperationsmöglichkeiten](docs/collaboration.md#deutsch) |
-| Entwicklung und Forschung | [Assistenz-Praxistest](docs/assistant-pilot-2026-12.md#deutsch) · [Benchmark](docs/benchmark.de.md) · [Synthetisches Testbeispiel](examples/status-demo/README.md) |
-| Barrierefreiheit und Methodik | [Kognitive Barrierefreiheit](docs/accessibility.md#deutsch) · [Arbeitsmethodik](docs/methodology.md#deutsch) |
+- **KI-Anbieter und mögliche Unterstützer:** [Kurzvorstellung](docs/overview-de.md), [Finanzierung](docs/sponsorship.md#deutsch), [vorgeschlagenes Kooperationspaket](docs/partner-pilot-de.md).
+- **Entwicklung und Forschung:** [Assistenz-Praxistest](docs/assistant-pilot-2026-12.md#deutsch), [Benchmark-Protokoll](docs/benchmark.de.md), [synthetisches Statusbeispiel](examples/status-demo/README.md).
+- **Barrierefreiheit und Methodik:** [Kognitive Barrierefreiheit](docs/accessibility.md#deutsch), [Arbeitsmethodik](docs/methodology.md#deutsch).
 
-[Alle Unterlagen im Dokumentenverzeichnis](START-HERE.md#document-index)
+## Ergebnisse
 
-## Finanzierung
+- **Unabhängige Medienarbeit:** Der [LautFunk-Blog und die Podcasts](https://lautfunk.uber.space/) enthalten Veröffentlichungen seit 2018. Themen sind Psychologie, Gesellschaft, Philosophie, Medienkritik, digitales Leben und Technik. Der [Probe Podcast](https://lautfunk.uber.space/probepodcast/) widmet sich Musikproduktion, Synthesizern und Audiotechnik.
+- **Bestehende Software:** Die öffentlichen [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins) und [Podlove Templates](https://github.com/lautfunk/Podlove-Templates) sind konkrete Beispiele. Das [Projektportfolio](docs/projects.de.md) unterscheidet eingesetzte Software, Entwicklungskandidaten und Zukunftsideen.
+- **Sieben Tage, vier Fachbereiche:** Der [Assistenz-Praxistest vom 17.–23.12.2026](docs/assistant-pilot-2026-12.md#deutsch) dokumentiert erfolgreiche interaktive Lesetests innerhalb ihres jeweiligen Umfangs und ausgewählte rückgelesene Redaktions- und Organisationsaktionen. Die zuverlässige unbeaufsichtigte Ablösung der bisherigen zeitgesteuerten Aufgaben wurde nicht nachgewiesen.
+- **Referenzsoftware:** Bei der [T01-Prüfung](docs/t01-reference-validation.md) am 15.12.2026 bestanden fünf Unit-Testmethoden und sechs ergänzende CLI-Fälle. Das sind Softwaretests, keine Modellvergleichsergebnisse.
+
+Der Betreiber berichtet wiederholte Kontingentunterbrechungen während der regulären Arbeit. Monatliche Unterbrechungszahlen, Anzahl betroffener Aufgaben sowie verlorene Arbeits- und Wiederanlaufzeiten wurden noch nicht systematisch erfasst. Fehlende Werte werden nicht geschätzt und keine Zeitersparnisse behauptet. Siehe [Evidenz und Messkonzept zur Arbeitskontinuität](docs/assistant-pilot-2026-12.md#messung-der-arbeitskontinuität).
+
+## Nächste Schritte
+
+Wir möchten laufende Entwicklungen abschließen, übertragbare Arbeitspakete und sichere Übergaben verbessern. Mit dem [geplanten LAAB-Benchmark](docs/benchmark.de.md) wollen wir vergleichbare isolierte Aufgaben bereitstellen und Korrektheit, Bedienaufwand, Wiederaufnahme und Kosten untersuchen. Der [Fahrplan](docs/roadmap.de.md) nennt Voraussetzungen und Abnahmekriterien statt unbestätigter Fertigstellungstermine.
+
+<a name="finanzierung"></a>
+## Finanzierung und Kooperation
+
+Der Grundbedarf deckt die bestehenden Dienste und regulären KI-Abos, reicht jedoch nicht für kontinuierliche Entwicklung. Wir suchen verlässlichen Zugang ohne unnötige laufende Mehrkosten.
 
 | Planungsgröße | Monat | Jahr |
 | --- | ---: | ---: |
 | Grundbedarf | 60 € | 720 € |
 | **Erstes nachhaltiges Finanzierungsziel** | **260 €** | **3.120 €** |
 
-Der Grundbedarf deckt nur das Allernötigste; wiederkehrende Kontingentunterbrechungen bleiben eine Hürde. Das erste Ziel umfasst leistungsfähigere KI-Zugänge, laufende Infrastruktur und einen kleinen technischen Puffer. Es garantiert keine unbegrenzte Nutzung. Größere Hardware bleibt gesondert. [Detaillierte Berechnung mit Preisreferenzen](docs/sponsorship.md#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026).
+Das Ziel umfasst leistungsfähigere KI-Zugänge, Infrastruktur und einen kleinen technischen Puffer. Es garantiert keine unbegrenzte Nutzung. Größere Hardware bleibt gesondert. [Detaillierter Etat mit Preisreferenzen](docs/sponsorship.md#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026).
 
-## Ergebnisse
+Wir schlagen eine **sechsmonatige, nicht exklusive Pilotkooperation** nach gesonderter Vereinbarung vor: gesponserte KI-Zugänge oder gleichwertige Guthaben; monatliches strukturiertes Feedback und ein Abschlussbericht mit Ergebnissen, Grenzen und Fehlern. Hardware-Leihstellungen, Rechenressourcen und fachlicher Austausch sind ebenfalls willkommen. [Konkretes Kooperationspaket](docs/partner-pilot-de.md).
 
-- **Unabhängige Medienarbeit:** Der [Blog und die Podcasts](https://lautfunk.uber.space/) behandeln Psychologie, Gesellschaft, Philosophie, Medienkritik, digitales Leben und Technik. Der [Probe Podcast](https://lautfunk.uber.space/probepodcast/) widmet sich Musikproduktion, Synthesizern und Audiotechnik.
-- **Bestehende Software:** Die öffentlichen [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins) und [Podlove Templates](https://github.com/lautfunk/Podlove-Templates) sind konkrete Beispiele. Unser [Projektportfolio](docs/projects.de.md) unterscheidet eingesetzte Software, Entwicklungskandidaten und Zukunftsideen.
-- **17.–23.12.2026:** [Siebentägiger Assistenz-Praxistest](docs/assistant-pilot-2026-12.md#deutsch). Interaktive Lese-, Redaktions- und Organisationshilfe war im geprüften Umfang brauchbar; eine zuverlässige unbeaufsichtigte Ablösung zeitgesteuerter Aufgaben wurde nicht nachgewiesen.
-- **15.12.2026:** [Referenzprüfung T01](docs/t01-reference-validation.md). Fünf Unit-Testmethoden und sechs ergänzende CLI-Fälle bestanden. Getestet wurde die Referenzsoftware, nicht die Modellleistung.
-
-## Nächste Schritte
-
-Mit verlässlicherem Zugang möchten wir vorhandene Entwicklungen abschließen und barrierearme, wiederaufnehmbare Arbeitsabläufe verbessern. Der [geplante LAAB-Benchmark](docs/benchmark.de.md) soll vergleichbare isolierte Aufgaben bereitstellen und Korrektheit, Bedienaufwand, Wiederaufnahme und Kosten untersuchen. Der [Fahrplan](docs/roadmap.md) unterscheidet abgeschlossene Grundlagen, geplante und bedingte Schritte.
-
-Das Vorhaben ist eine technische und praktische Accessibility-Initiative, keine medizinische Studie und noch kein abgeschlossener Modellvergleich. Auch Fehler und Grenzen werden dokumentiert. Es wird keine bestätigte institutionelle Förderung oder formale Forschungskooperation behauptet.
+LautFunk arbeitet nicht profitorientiert. Projekteinnahmen fließen wieder in das Projekt. Unterstützung kauft keine positive Bewertung, Berichterstattung, Forschungsergebnisse, Exklusivität oder Zugriff auf private Systeme. Wir behaupten keine bestätigte institutionelle Förderung, medizinische Wirksamkeit oder abgeschlossene Modellbewertung.
 
 ## Kontakt
 
-**Kooperation oder Unterstützung:** [info@lautfunk.de](mailto:info@lautfunk.de) · [Öffentliche Kontaktseite und redaktionelle Leitlinien](https://lautfunk.uber.space/impressum/)
+**Kooperation oder Unterstützung:** [info@lautfunk.de](mailto:info@lautfunk.de) (Betreffvorschlag: *LautFunk Accessibility – Kooperation*) · [Öffentliche Kontaktseite und redaktionelle Leitlinien](https://lautfunk.uber.space/impressum/)
 
 **Technisches Feedback:** [GitHub Issues](https://github.com/lautfunk/lautfunk-ai-accessibility/issues) sind öffentlich. Dort können nicht vertrauliche Anregungen zu Dokumentation oder Technik eingebracht werden. Private Daten gehören nicht dorthin.
 
-Redaktionelle Referenz: Sascha und Sarah arbeiten als Redakteure für [TALNEWS](https://www.talnews.de/team6f56e549). LautFunk handelt unabhängig und nicht im Namen von TALNEWS. Die jeweiligen Lizenzen bleiben unverändert: Das [synthetische Statusbeispiel](examples/status-demo/README.md) steht unter [MIT](examples/status-demo/LICENSE); zum übrigen Material siehe [Lizenzumfang](docs/licensing.md#deutsch).
+Redaktionelle Referenz: Sascha und Sarah arbeiten als Redakteure für [TALNEWS](https://www.talnews.de/team6f56e549). LautFunk handelt unabhängig und nicht im Namen von TALNEWS.
 
-[GitHub-Profil](https://github.com/lautfunk) · [Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates) · [Richtlinien](AGENTS.md) · [Änderungshistorie](CHANGELOG.md)
+[GitHub-Profil](https://github.com/lautfunk) · [Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates) · [Lizenzumfang](docs/licensing.md#deutsch) (das originale synthetische Statusbeispiel verwendet [MIT](examples/status-demo/LICENSE)) · [Richtlinien](AGENTS.md) · [Änderungshistorie](CHANGELOG.md)
 
-[Alle Unterlagen](START-HERE.md#document-index) · [Englische Startseite](README.md)
+[Alle Unterlagen](START-HERE.de.md#dokumentenverzeichnis) · [Englische Startseite](README.md)

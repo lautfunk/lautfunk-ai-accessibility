@@ -19,6 +19,10 @@ LautFunk also engages in independent journalistic and editorial work. Sascha and
 
 We also welcome discussions about equipment evaluation loans, infrastructure resources, software licenses and accessible media production. Journalistic inquiries, editorial evaluations and sponsorship are distinct; any material support should be transparently disclosed. No publication on behalf of TALNEWS is promised.
 
+## Proposed partnership pilot
+
+A [six-month collaboration package](partner-pilot-en.md) describes possible scoped access, monthly feedback and a final report with findings and limitations. All deliverables, conditions and permissions remain subject to a separate agreement. It is not a signed commitment.
+
 ## Sustainable access
 
 The [support and funding overview (EN/DE)](sponsorship.md) distinguishes ongoing project needs from individual partnership proposals. The [seven-day assistant pilot](assistant-pilot-2026-12.md) illustrates practical tasks and unresolved questions about continuity, integration and reliable execution. Financial or in-kind support is not evidence that a tool is effective; results and limitations remain independent of funding.
@@ -49,6 +53,8 @@ LautFunk verbindet unabhängige Medienproduktion mit praktischer Softwareentwick
 Wir können auf Grundlage gesonderter Vereinbarungen strukturierte Beobachtungen, reproduzierbare Testaufgaben und konstruktives Produktfeedback beitragen. Die [Praxisergebnisse](assistant-pilot-2026-12.md#deutsch) zeigen bereits mögliche Anwendungsbereiche und offene Grenzen; der [Benchmark](benchmark.de.md) ist eine geplante technische Evaluation, keine abgeschlossene Studie.
 
 ### Wie eine Kooperation aussehen könnte
+
+Das [vorgeschlagene sechsmonatige Kooperationspaket](partner-pilot-de.md) macht Zugang, monatliches Feedback und Abschlussbericht konkret. Laufzeit, Leistungen und Bedingungen werden erst gesondert vereinbart.
 
 1. Bedarf, angebotene Leistung und zeitlichen Rahmen gemeinsam abgrenzen.
 2. Zugang, Datenschutz, Kosten, Nutzungsgrenzen und menschliche Verantwortung klären.

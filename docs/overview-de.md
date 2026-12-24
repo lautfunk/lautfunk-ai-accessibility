@@ -18,4 +18,4 @@ LautFunk arbeitet auch journalistisch-redaktionell. Sascha und Sarah sind beide 
 
 **Was bereits gezeigt wurde:** Der [siebentägige Assistenz-Praxistest](assistant-pilot-2026-12.md#deutsch) dokumentiert nützliche interaktive Assistenz und offene Grenzen des unbeaufsichtigten Betriebs. Ein kontrollierter Modellvergleich ist noch nicht erfolgt.
 
-Siehe [Benchmark DE](benchmark.de.md), [Fahrplan](roadmap.md) und [Kooperation DE](collaboration.md#deutsch). Kontakt: [LautFunk-Kontakt](https://lautfunk.uber.space/impressum/).
+Siehe [Benchmark DE](benchmark.de.md), [Fahrplan](roadmap.de.md) und [Kooperation DE](collaboration.md#deutsch). Kontakt: [LautFunk-Kontakt](https://lautfunk.uber.space/impressum/).
