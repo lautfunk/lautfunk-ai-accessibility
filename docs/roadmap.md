@@ -1,6 +1,6 @@
 # Roadmap / Entwicklungsfahrplan
 
-[Home / Startseite](../README.md) · [Project portfolio EN](projects.md) · [Projektportfolio DE](projects.de.md) · [Benchmark](benchmark.md)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Project portfolio EN](projects.md) · [Projektportfolio DE](projects.de.md) · [Benchmark](benchmark.md)
 
 Phases of the public accessibility initiative, not the private project deployment schedule. / Phasen der öffentlichen Accessibility-Initiative, kein interner Inbetriebnahmeplan.
 

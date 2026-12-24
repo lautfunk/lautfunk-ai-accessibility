@@ -1,6 +1,6 @@
 # Cognitive accessibility and AI-assisted development
 
-[Home / Startseite](../README.md) · [Deutsch](#deutsch) · [Methodology](methodology.md) · [Practical pilot](assistant-pilot-2026-12.md)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch) · [Methodology](methodology.md) · [Practical pilot](assistant-pilot-2026-12.md)
 
 ## Motivation
 

@@ -1,6 +1,6 @@
 # Licensing scope and proposal / Lizenzumfang
 
-[Home / Startseite](../README.md) · [Deutsch](#deutsch)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch)
 
 The existing original [synthetic status demo](../examples/status-demo/README.md) already contains an [MIT license](../examples/status-demo/LICENSE) scoped to that directory. Its declared copyright holder is LautFunk contributors. No repository-wide LICENSE was found on develop on 2026-12-15. Preserve the existing grant; this document does not expand it.
 

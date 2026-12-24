@@ -1,6 +1,6 @@
 # Support, funding needs and collaboration / Unterstützungs- und Finanzierungsbedarf
 
-[Startseite / Home](../README.md) · [English](#english) · [Deutsch](#deutsch) · [Project portfolio](projects.md) · [Projektportfolio (DE)](projects.de.md)
+[Startseite (DE)](../README.de.md) · [Home (EN)](../README.md) · [English](#english) · [Deutsch](#deutsch) · [Project portfolio](projects.md) · [Projektportfolio (DE)](projects.de.md)
 
 **At a glance / Auf einen Blick:** €60 monthly essential baseline / monatlicher Grundbedarf; **€260 monthly initial target / monatliches erstes Finanzierungsziel** (€3,120/year). [Budget EN](#desired-sustainable-funding-level-planning-target-24-december-2026) · [Budget DE](#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026).
 

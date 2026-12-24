@@ -1,6 +1,6 @@
 # Research directions / Forschungsfragen
 
-[Home / Startseite](../README.md) · [Deutsch](#deutsch) · [Benchmark](benchmark.md)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch) · [Benchmark](benchmark.md)
 
 1. **Access continuity:** What happens when agent access is interrupted mid-task? Measure usable work time, recovery time, manual transfer and incomplete tasks.
 2. **Practical interaction:** Which terminal and local web-interface operations can be safely delegated, and where must a human intervene?

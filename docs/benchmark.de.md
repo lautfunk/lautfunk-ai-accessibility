@@ -1,5 +1,5 @@
 # LautFunk AI Accessibility Benchmark (LAAB) — Protokoll 0.1
-[Startseite](../README.md) · [English – maßgebliche Hauptfassung](benchmark.md) · [Methodik](methodology.md#deutsch) · [Referenzprüfung](t01-reference-validation.md)
+[Startseite](../README.de.md) · [English – maßgebliche Hauptfassung](benchmark.md) · [Methodik](methodology.md#deutsch) · [Referenzprüfung](t01-reference-validation.md)
 
 Status: vorgeschlagene technische Evaluation, keine klinische Messmethode, formale Studie oder Anbieterrangliste. Noch keine Modellergebnisse.
 

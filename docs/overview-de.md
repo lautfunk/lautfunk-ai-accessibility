@@ -1,6 +1,6 @@
 # Projektvorstellung — Deutsch
 
-[Startseite](../README.md) · [English](overview-en.md) · [Projektportfolio](projects.de.md) · [Finanzierungsbedarf](sponsorship.md#deutsch)
+[Startseite](../README.de.md) · [English](overview-en.md) · [Projektportfolio](projects.de.md) · [Finanzierungsbedarf](sponsorship.md#deutsch)
 
 Die LautFunk AI-Assisted Development & Accessibility Initiative untersucht anbieterunabhängig, wie KI-gestützte Softwareentwicklung kognitive Barrieren verringern und selbstbestimmte digitale Teilhabe unterstützen kann. LautFunk ist eine unabhängige Medien- und Technologieinitiative.
 

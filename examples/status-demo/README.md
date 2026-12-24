@@ -1,6 +1,6 @@
 # Synthetic status demo — LAAB T01
 
-[Home / Startseite](../../README.md) · [Protocol](../../docs/benchmark.md) · [Validation](../../docs/t01-reference-validation.md)
+[Home (EN)](../../README.md) · [Startseite (DE)](../../README.de.md) · [Protocol](../../docs/benchmark.md) · [Validation](../../docs/t01-reference-validation.md)
 
 A tiny original Python reference implementation for a fictional service. No network, external API, credential or real operational data is used. Python 3 standard library only.
 

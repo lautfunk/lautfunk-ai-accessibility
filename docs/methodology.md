@@ -1,6 +1,6 @@
 # Human-led engineering methodology
 
-[Home / Startseite](../README.md) · [Deutsch](#deutsch) · [Accessibility](accessibility.md) · [Practical pilot](assistant-pilot-2026-12.md)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch) · [Accessibility](accessibility.md) · [Practical pilot](assistant-pilot-2026-12.md)
 
 ## Workflow
 

@@ -1,5 +1,5 @@
 # Engineering case studies — initial portfolio
-[Home / Startseite](../README.md) · [Deutsch](#deutsch) · [Projects](projects.md) · [Benchmark](benchmark.md)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch) · [Projects](projects.md) · [Benchmark](benchmark.md)
 
 These are non-sensitive engineering summaries, not comparative AI evaluations. Project stages reflect documented development evidence, not a fresh production audit.
 

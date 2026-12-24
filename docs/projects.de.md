@@ -1,6 +1,6 @@
 # LautFunk – Projektportfolio
 
-[Startseite](../README.md) · [English](projects.md) · [Zusammenarbeit](collaboration.md#deutsch) · [Finanzierung](sponsorship.md#deutsch)
+[Startseite](../README.de.md) · [English](projects.md) · [Zusammenarbeit](collaboration.md#deutsch) · [Finanzierung](sponsorship.md#deutsch)
 
 LautFunk verbindet unabhängige Medienproduktion mit praktischer Softwareentwicklung. Unsere Projekte veranschaulichen die Anforderungen an barrierearme Entwicklungswerkzeuge: Planung, Programmierung, Tests, Dokumentation, Fehlersuche, Vorbereitung der Inbetriebnahme und Überprüfung des Betriebs. Private Implementierungen bleiben geschützt.
 

@@ -1,6 +1,6 @@
 # T01 reference fixture validation — 2026-12-15
 
-[Home / Startseite](../README.md) · [Protocol](benchmark.md) · [Fixture](../examples/status-demo/README.md)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Protocol](benchmark.md) · [Fixture](../examples/status-demo/README.md)
 
 Status: PASS for this isolated reference-software check, not a model benchmark or accessibility outcome.
 

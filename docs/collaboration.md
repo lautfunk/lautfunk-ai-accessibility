@@ -1,6 +1,6 @@
 # Collaboration, research and support
 
-[Home / Startseite](../README.md) · [Deutsch](#deutsch) · [Methodology](methodology.md) · [Funding](sponsorship.md)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch) · [Methodology](methodology.md) · [Funding](sponsorship.md)
 
 We welcome conversations with AI providers, accessibility researchers, developer-tool teams and open-source communities. Our aim is to explore practical, human-led development workflows that are accessible to people with different needs.
 
@@ -31,7 +31,7 @@ Personal stories, research data and private project material require explicit au
 
 ## Contact
 
-Please use the [public LautFunk contact page](https://lautfunk.uber.space/impressum/). Public discussion should contain only non-sensitive information.
+Please contact [info@lautfunk.de](mailto:info@lautfunk.de) or use the [public LautFunk contact page](https://lautfunk.uber.space/impressum/). Non-sensitive technical or documentation feedback is welcome through [GitHub Issues](https://github.com/lautfunk/lautfunk-ai-accessibility/issues); never include confidential material in an issue.
 
 ## Deutsch
 
@@ -63,5 +63,5 @@ Sascha und Sarah arbeiten als Redakteure für TALNEWS ([Teamseite](https://www.t
 
 Privates Material, vertrauliche Informationen, Rechteerweiterungen und weitere Offenlegung erfordern eine gesonderte Freigabe. Keine bestätigte institutionelle Partnerschaft oder Förderzusage, keine medizinische Wirksamkeitsaussage.
 
-**Kontakt:** [LautFunk-Kontakt und redaktionelle Angaben](https://lautfunk.uber.space/impressum/).
+**Kontakt:** [info@lautfunk.de](mailto:info@lautfunk.de) · [LautFunk-Kontakt und redaktionelle Angaben](https://lautfunk.uber.space/impressum/). Nicht vertrauliches technisches Feedback ist auch über [GitHub Issues](https://github.com/lautfunk/lautfunk-ai-accessibility/issues) willkommen.
 

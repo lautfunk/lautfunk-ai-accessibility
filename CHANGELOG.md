@@ -46,3 +46,9 @@
 - Added German explanations for collaboration, accessibility, methodology, research questions, the roadmap, case studies and licensing; aligned benchmark and run-record details without claiming new test results.
 - Added document return links and short routes by audience; use the verified public website/contact page instead of relying only on a vanity-domain link. Preserved original document paths, licenses, and reference code.
 - No new funding figures, personal disclosures, software releases, test runs, production changes, or sponsorship commitments. Main unchanged.
+
+## 2026-12-24 — Partner-facing home pages and language separation (develop)
+
+- Incorporated external review feedback: separate concise English and German landing pages; make the people, practical accessibility problem, specific cooperation request, funding goal and documented evidence immediately discoverable.
+- Moved the complete document index to START-HERE, with focused reading paths on each landing page. Preserved all existing file paths and the legacy overview alias. Added direct public contact and non-sensitive Issues feedback route; no repository settings changed.
+- Kept the €60 baseline and €260 target unchanged, with the detailed budget and verification caveats in their dedicated documents. No new personal health disclosures, deadlines, promises, test runs, funding commitments or production actions. Main unchanged.

@@ -1,6 +1,6 @@
 # Practical AI assistant pilot / Assistenz-Praxistest (17–23 December 2026)
 
-[Home / Startseite](../README.md) · [English](#english) · [Deutsch](#deutsch) · [Methodology / Methodik](methodology.md) · [Benchmark](benchmark.md) · [Funding / Finanzierung](sponsorship.md)
+[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [English](#english) · [Deutsch](#deutsch) · [Methodology / Methodik](methodology.md) · [Benchmark](benchmark.md) · [Funding / Finanzierung](sponsorship.md)
 
 ## English
 
