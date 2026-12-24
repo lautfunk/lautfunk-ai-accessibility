@@ -1,4 +1,24 @@
-# Support and collaboration
+# Support, funding needs and collaboration / Unterstützungs- und Finanzierungsbedarf
+
+[Project portfolio](projects.md) · [Projektportfolio (DE)](projects.de.md) · [Practical assistant pilot (EN/DE)](assistant-pilot-2026-12.md)
+
+## English
+
+LautFunk is an independent, non-profit-oriented media and technology project. Project income is reinvested in the project; this description is not a claim of legally recognized charitable status. The aim is stable, accessible media production and technical development, rather than growth in subscriptions or infrastructure for its own sake.
+
+### What support would enable
+
+| Area | Need |
+| --- | --- |
+| Reliable operations | Hosting, domains, connectivity, media-production services, backups and security maintenance |
+| Accessible development | Predictable ongoing access to capable coding and reasoning assistants; sufficient working-time continuity instead of short promotional allowances alone |
+| Local AI and testing | Access to suitable evaluation hardware or compute, efficient local inference, and reproducible development and recovery tests |
+| Independent media | Accessible editorial tools, podcast production, archiving, documentation and distribution |
+| Collaboration and research | Technical feedback, accessibility advice and reproducible non-sensitive demonstrations |
+
+Useful support may be recurring access, usage allowances, service credits, suitable no-cost equipment loans, or a separately agreed contribution. A time-limited trial is useful for evaluation but not a substitute for dependable long-term access. The immediate priority is maintaining existing work and finishing current development stages without adding unnecessary recurring costs.
+
+Funding amounts and individual arrangements must be based on a dated, verified project budget and separately agreed. This document contains no personal income, health data or claim of confirmed funding. It is not a fundraising target or a grant application.
 
 Potential support includes individual coding subscriptions, additional agent usage, API credits, isolated compute resources, accessibility research advice and structured product feedback channels.
 
@@ -6,4 +26,20 @@ We welcome non-exclusive arrangements that preserve independent evaluation, hone
 
 Public examples use the license stated in their own directory. Private repositories are not included. No payment or donation facility has been activated.
 
-Contact: [LautFunk](https://lautfunk.de/).
+## Deutsch
+
+LautFunk ist ein unabhängiges, nicht profitorientiertes Medien- und Technikprojekt. Projekteinnahmen fließen wieder in das Projekt; daraus wird keine rechtlich anerkannte Gemeinnützigkeit abgeleitet. Unser Ziel ist ein verlässlicher, barrierearmer Medien- und Entwicklungsbetrieb, nicht die Anschaffung möglichst vieler Dienste oder Geräte.
+
+| Bereich | Unterstützungsbedarf |
+| --- | --- |
+| Laufender Betrieb | Hosting, Domains, Konnektivität, Medienproduktion, Wartung und Datensicherung |
+| Barrierearme Entwicklung | Planbarer, langfristiger Zugang zu leistungsfähiger KI für Programmierung, Problemlösung, Tests und Dokumentation |
+| Lokale KI und Tests | Geeignete Testhardware oder Rechenressourcen, effiziente lokale KI und wiederholbare Entwicklungs-/Wiederherstellungstests |
+| Unabhängige Medien | Barrierearme Redaktion, Podcastproduktion, Archivierung, Dokumentation und Auslieferung |
+| Fachlicher Austausch | Produktfeedback, Barrierefreiheitsberatung und nachvollziehbare nicht sensible Demonstrationen |
+
+Sachleistungen, Entwicklungszugänge, Nutzungsguthaben, langfristige kostenlose Evaluierungsleihstellungen oder separat vereinbarte finanzielle Beiträge können helfen. Vorübergehende Testzugänge sind nützlich, ersetzen aber keinen planbaren Zugang über längere Zeiträume. Vorrang haben der Erhalt des laufenden Betriebs und der Abschluss begonnener Arbeiten ohne unnötige laufende Mehrkosten.
+
+Konkrete Beträge und Vereinbarungen erfordern einen datierten überprüften Projektetat und gesonderte Abstimmung. Keine privaten Einkommens- oder Gesundheitsdaten, keine Förderzusage, kein Spendenziel und kein Förderantrag. Unterstützung verpflichtet nicht zu Werbung, positiven Bewertungen, Exklusivität, Veröffentlichung oder Zugriff auf private Systeme.
+
+Contact / Kontakt: [LautFunk](https://lautfunk.de/).

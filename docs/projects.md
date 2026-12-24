@@ -6,11 +6,14 @@ LautFunk combines independent media production and practical software engineerin
 
 ## Existing development and documented concepts
 
-| Project | Purpose | Documented maturity (December 2026) |
+| Project | Purpose | Documented maturity (22–24 December 2026) |
 | --- | --- | --- |
 | Static Feed Gateway (SFG) | Reliable podcast feed delivery through validated static snapshots, preserving established feed identities and media links | An earlier version is in use; the next version has offline test evidence. Production acceptance is separate. |
 | Infrastructure Center (LIC) | A central monitoring and diagnostic view, with reliable backup and recovery workflows | An existing version is in use. Backup and recovery development has synthetic test evidence; end-to-end operational acceptance remains separate. |
 | Control Center (LCC) | Human-supervised, optionally AI-assisted live-chat moderation and community workflows | Release candidate; installation and live-service acceptance are separate from development testing. |
+| LogBook | Internal journal and editorial workspace; accessible drafting and deliberate external release of selected material | Internal editorial work has been exercised; operational acceptance, independent recovery and controlled export remain separate. No public journal launch is claimed. |
+| Writing Style | Reusable author-aware editorial guidance and publication preparation | Guidance and profiles are in use; further evaluation and profile development are limited to actual editorial needs. |
+| Web platform | Resource-conscious static media, development and documentation sites | Shared static publishing concept; implementation and approval of the selective export path remain pending. |
 | Broadcast Engine (LBE) | Planned audio and video scheduling, playout and broadcast workflows | Documented design; implementation and practical acceptance are still pending. |
 
 ## Development directions and future ideas
@@ -21,10 +24,17 @@ These are research and planning directions, not release commitments or deployed 
 - **Infrastructure operations:** a unified view of service health, networking, backup status, historical metrics and optional privacy-preserving AI-assisted diagnostics.
 - **Community and broadcasting:** improve operator supervision and evaluate optional AI-assisted content organization, with broadcasting independent of model availability.
 - **Federated publishing:** explore independent Fediverse services and interoperability with existing publishing tools.
-- **Logbook and community:** explore an accessible journal and discussion environment with carefully scoped privacy and participation controls.
+- **LogBook and publishing:** preserve the internal editorial workspace; investigate a human-approved export of selected development and documentation material rather than exposing the journal itself.
+- **Open Development Assist (LODA):** concept for accessible, human-directed development assistance and recoverable work. Funding and requirements clarification precede implementation; no released product is claimed.
 - **Mail infrastructure:** explore resilient, self-managed communication workflows and recoverable storage.
 - **Accessible engineering research:** investigate reproducible, non-sensitive tasks for comparing coding assistants, including terminal and browser interaction, continuity after interruptions and human review effort.
 - **Shared engineering methods:** evaluate reusable components, resource-efficient implementations and local versus hosted AI where justified by measured results.
+
+## A connected media and technology ecosystem
+
+Podcast production is the starting point for many engineering requirements: stable feeds for listeners, reliable delivery, accessible editorial workflows, supervision of live communities, backups and understandable operating status. Reusable components and documentation should reduce duplicated maintenance, and new projects are staged behind acceptance of existing work. The technical work supports media independence; AI-assisted development supports the people doing that work. LautFunk is not profit-oriented and reinvests project income in the project.
+
+See the [practical assistant pilot](assistant-pilot-2026-12.md) and [support needs](sponsorship.md).
 
 ## Why this portfolio matters for accessibility
 

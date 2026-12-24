@@ -4,6 +4,8 @@ Exploring how AI-assisted development can improve cognitive accessibility and en
 
 LautFunk is an independent media and technology initiative. We are developing a human-led approach to software engineering in which AI supports planning, communication, implementation, review and documentation. Human oversight, reproducible tests, security boundaries and informed decisions remain central.
 
+LautFunk is not profit-oriented: resources and any project income are intended to sustain its independent media and technical work. The projects are connected by a shared aim: enable creation, reliable distribution and operation of independent media with accessible, maintainable and resource-conscious tools. The initiative documents the accessibility questions arising from this actual work rather than treating AI use as an isolated demonstration.
+
 ### Our goals
 - Explore AI as an accessibility aid for developers who face barriers in written communication, task organization or sustained complex workflows.
 - Document practical, provider-neutral human–AI collaboration in long-running software projects.
@@ -29,6 +31,8 @@ LautFunk also engages in independent journalistic and editorial work. Sascha and
 ### Collaboration
 We welcome conversations with AI developers, accessibility researchers and developer-tool providers about product feedback, user research, accessible engineering workflows, and potential support such as sponsored access or usage allowances. No company partnership or funding is currently claimed.
 
+Reliable, affordable access to capable AI assistants is an important practical requirement alongside modest operating infrastructure and suitable test equipment. We welcome support in kind as well as sustained access allowances, not just short promotional trials. See [support and funding needs (EN/DE)](docs/sponsorship.md).
+
 ### Privacy and status
 This is an early-stage independent initiative. Public materials are reviewed for sensitive information; personal experiences are shared only with permission. This work is not a clinical study and does not claim general medical outcomes.
 
@@ -48,4 +52,5 @@ Contact: [LautFunk](https://lautfunk.de/).
 - [Research questions](docs/research-questions.md) · [Engineering case studies](docs/case-studies.md)
 - [Synthetic example](examples/status-demo/README.md) · [Licensing scope](docs/licensing.md)
 
-- [Roadmap](docs/roadmap.md) · [Support and sponsorship boundaries](docs/sponsorship.md)
+- [Seven-day practical assistant pilot (EN/DE)](docs/assistant-pilot-2026-12.md)
+- [Roadmap](docs/roadmap.md) · [Support and sponsorship boundaries (EN/DE)](docs/sponsorship.md)

@@ -6,11 +6,14 @@ LautFunk verbindet unabhängige Medienproduktion mit praktischer Softwareentwick
 
 ## Bestehende Entwicklungen und dokumentierte Konzepte
 
-| Projekt | Ziel | Dokumentierter Stand (Dezember 2026) |
+| Projekt | Ziel | Dokumentierter Stand (22.–24. Dezember 2026) |
 | --- | --- | --- |
 | Static Feed Gateway (SFG) | Zuverlässige Auslieferung von Podcastfeeds durch geprüfte statische Kopien; etablierte Feed-Identitäten und Medienlinks erhalten | Eine frühere Version wird eingesetzt; Offline-Testnachweise für die nächste Version liegen vor. Produktivabnahme separat. |
 | Infrastructure Center (LIC) | Zentrale Überwachung und Diagnose mit zuverlässiger Datensicherung und Wiederherstellung | Eine bestehende Version wird eingesetzt. Synthetische Tests für Backup und Recovery; betriebliche Gesamtabnahme separat. |
 | Control Center (LCC) | Menschlich kontrollierte, optional KI-gestützte Livechat-Moderation und Community-Abläufe | Release Candidate; Installation und Live-Abnahme getrennt von Entwicklungstests. |
+| LogBook | Internes Journal und Redaktionssystem; barrierearme Entwurfsarbeit und bewusste externe Freigabe ausgewählter Inhalte | Interne redaktionelle Arbeitsabläufe praktisch erprobt. Betriebsabnahme, unabhängige Rücksicherung und kontrollierter Export bleiben gesonderte Schritte. Kein öffentlicher Tagebuchstart behauptet. |
+| Writing Style | Wiederverwendbare autorenbezogene Redaktionsregeln und Vorbereitung von Veröffentlichungen | Regeln und Profile werden verwendet; weitere Abnahme und Entwicklung nur bei konkretem redaktionellem Bedarf. |
+| Webplattform | Ressourcenschonende statische Seiten für Medien, Entwicklung und Dokumentation | Gemeinsames statisches Publikationskonzept; Umsetzung und Abnahme der gezielten Exportstrecke stehen aus. |
 | Broadcast Engine (LBE) | Geplante Audio-/Video-Sendeplanung, Playout und Broadcasting | Dokumentiertes Konzept; Implementierung und praktische Abnahme stehen aus. |
 
 ## Entwicklungsperspektiven und Zukunftsideen
@@ -21,10 +24,17 @@ Die folgenden Punkte sind Planungs- und Untersuchungsthemen, keine zugesagten Re
 - **Infrastrukturbetrieb:** Gemeinsame Übersicht über Dienste, Netzwerk, Sicherungen und historische Messwerte sowie optionale datensparsame KI-Diagnose.
 - **Community und Broadcasting:** Menschliche Kontrolle verbessern und optionale KI-gestützte Inhaltsorganisation prüfen; Sendebetrieb unabhängig von Modellverfügbarkeit halten.
 - **Föderierte Publikation:** Eigenständige Fediverse-Dienste und Zusammenspiel mit vorhandenen Publikationswerkzeugen untersuchen.
-- **Logbook und Community:** Barrierearme Journal- und Diskussionsumgebung mit klaren Datenschutz- und Teilhabegrenzen konzipieren.
+- **LogBook und Publikation:** Internes Redaktionssystem erhalten und ausschließlich bewusst freigegebene Entwicklungsberichte und Dokumentation für einen statischen Export untersuchen.
+- **Open Development Assist (LODA):** Konzept für barrierearme, menschlich gesteuerte Entwicklungsassistenz und wiederaufnehmbare Arbeitsabläufe. Förder- und Anforderungsklärung vor Implementierung; kein veröffentlichtes Produkt.
 - **Mail-Infrastruktur:** Ausfallsichere, selbstverwaltete Kommunikation und wiederherstellbare Datenspeicherung untersuchen.
 - **Barrierearme Entwicklung:** Reproduzierbare, nicht sensible Vergleichsaufgaben für Coding-Assistenten, Terminal- und Browserinteraktion, Arbeitskontinuität und menschlichen Prüfaufwand entwickeln.
 - **Gemeinsame technische Grundlagen:** Wiederverwendbare Komponenten, ressourcenschonende Implementierungen und lokale beziehungsweise gehostete KI anhand konkreter Messungen vergleichen.
+
+## Ein zusammenhängendes Medien- und Technikprojekt
+
+Die Podcastproduktion ist Ausgangspunkt vieler technischer Anforderungen: stabile Feeds, verlässliche Auslieferung, barrierearme Redaktion, menschlich beaufsichtigte Live-Communitys, Datensicherung und verständliche Betriebsinformationen. Wiederverwendbare Komponenten und Dokumentation sollen doppelte Wartung vermeiden; neue Entwicklungsschritte folgen auf die Abnahme bestehender Arbeiten. Die Technik dient der medialen Unabhängigkeit, KI-Assistenz unterstützt die Menschen, die diese Arbeit leisten. LautFunk ist nicht profitorientiert; Projekteinnahmen fließen wieder in das Projekt.
+
+Siehe [Assistenz-Praxistest](assistant-pilot-2026-12.md) und [Unterstützungsbedarf](sponsorship.md).
 
 ## Bedeutung für Barrierefreiheit
 

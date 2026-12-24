@@ -19,6 +19,10 @@ LautFunk also engages in independent journalistic and editorial work. Sascha and
 
 We also welcome discussions about equipment evaluation loans, infrastructure resources, software licenses and accessible media production. Journalistic inquiries, editorial evaluations and sponsorship are distinct; any material support should be transparently disclosed. No publication on behalf of TALNEWS is promised.
 
+## Sustainable access
+
+The [support and funding overview (EN/DE)](sponsorship.md) distinguishes ongoing project needs from individual partnership proposals. The [seven-day assistant pilot](assistant-pilot-2026-12.md) illustrates practical tasks and unresolved questions about continuity, integration and reliable execution. Financial or in-kind support is not evidence that a tool is effective; results and limitations remain independent of funding.
+
 ## Independence and privacy
 
 This initiative is provider-neutral. Support would not guarantee favorable evaluations or exclusive use of a provider. Any future sponsorship or collaboration should be transparently described with the parties' permission. No sponsorship, endorsement or formal research partnership is currently claimed.

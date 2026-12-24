@@ -28,3 +28,10 @@
 
 - Added public editorial references, DVPJ membership and the maintainers’ respective press and editorial credentials to the English and German project descriptions.
 - Clarified separation of independent editorial work, technical evaluation and sponsorship. No credential identifiers, private contact records, TALNEWS commitments, funding claims or new software release.
+
+## 2026-12-24 — Portfolio, practical assistance and sustainable support (develop)
+
+- Updated the bilingual project portfolio to reflect the documented internal editorial workflow, staged development and future concepts.
+- Added a redacted bilingual account of the seven-day interactive assistant pilot, explicitly distinguishing tested capabilities from unverified unattended operation, cost savings and benchmark results.
+- Described the connected non-profit-oriented project and its long-term support needs without private financial/health data, funding commitments, or claims of charitable legal status.
+- No new model evaluation, software release, publication of personal experiences, or production/automation change. Main unchanged.
