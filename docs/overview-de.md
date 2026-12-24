@@ -1,5 +1,7 @@
 # Projektvorstellung — Deutsch
 
+[Startseite](../README.md) · [English](overview-en.md) · [Projektportfolio](projects.de.md) · [Finanzierungsbedarf](sponsorship.md#deutsch)
+
 Die LautFunk AI-Assisted Development & Accessibility Initiative untersucht anbieterunabhängig, wie KI-gestützte Softwareentwicklung kognitive Barrieren verringern und selbstbestimmte digitale Teilhabe unterstützen kann. LautFunk ist eine unabhängige Medien- und Technologieinitiative.
 
 **Das Medienprojekt:** Der [LautFunk-Blog und die Podcasts](https://lautfunk.uber.space/) bilden die Grundlage der Initiative. Analytische Texte und unabhängige Gespräche verbinden Psychologie, gesellschaftliche und philosophische Fragen, Medienkritik, digitales Leben und Technik. Der [Probe Podcast](https://lautfunk.uber.space/probepodcast/) widmet sich Musikproduktion, Audiotechnik und kreativer Praxis. Barrierearme redaktionelle und technische Arbeitsabläufe tragen dazu bei, dieses vielfältige öffentliche Angebot aufrechtzuerhalten.
@@ -12,4 +14,8 @@ LautFunk arbeitet auch journalistisch-redaktionell. Sascha und Sarah sind beide 
 
 **Zusammenarbeit:** Wir suchen fachlichen Austausch, freiwillige Barrierefreiheitsforschung, strukturiertes Produktfeedback und mögliche Unterstützung durch gesponserte Entwicklungszugänge oder Nutzungsguthaben. Es besteht keine bestätigte Förderung oder Forschungskooperation; medizinische Wirksamkeit wird nicht behauptet. Redaktionelle Unabhängigkeit bleibt erhalten.
 
-Siehe [Benchmark](benchmark.md), [Roadmap](roadmap.md) und [Kooperation](collaboration.md). Kontakt: [LautFunk](https://lautfunk.de/).
+**Konkreter Bedarf:** Der bisherige Mindestbedarf von 60 € monatlich reicht nur für die Grundversorgung; das angestrebte erste Finanzierungsziel beträgt 260 € monatlich (3.120 € jährlich), einschließlich leistungsfähigerer KI-Zugänge und einer technischen Reserve. Sachleistungen und gleichwertige gesponserte Zugänge können helfen. [Budget und Preisreferenzen](sponsorship.md#deutsch).
+
+**Was bereits gezeigt wurde:** Der [siebentägige Assistenz-Praxistest](assistant-pilot-2026-12.md#deutsch) dokumentiert nützliche interaktive Assistenz und offene Grenzen des unbeaufsichtigten Betriebs. Ein kontrollierter Modellvergleich ist noch nicht erfolgt.
+
+Siehe [Benchmark DE](benchmark.de.md), [Fahrplan](roadmap.md) und [Kooperation DE](collaboration.md#deutsch). Kontakt: [LautFunk-Kontakt](https://lautfunk.uber.space/impressum/).

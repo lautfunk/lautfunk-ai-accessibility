@@ -1,60 +1,128 @@
 # LautFunk – AI-Assisted Development & Accessibility Initiative
 
-Exploring how AI-assisted development can improve cognitive accessibility and enable meaningful participation in complex technical and creative work.
+**Unabhängige Medien. Barrierearme Entwicklung. Digitale Teilhabe.**  
+*Independent media. Accessible development. Digital participation.*
 
-LautFunk is an independent media and technology initiative. We are developing a human-led approach to software engineering in which AI supports planning, communication, implementation, review and documentation. Human oversight, reproducible tests, security boundaries and informed decisions remain central.
+[Deutsch](#deutsch) · [English](#english) · [Finanzierung / Funding](#finanzierung) · [Ergebnisse / Evidence](#ergebnisse) · [Dokumente / Documents](#dokumente) · [Kontakt / Contact](#kontakt)
 
-LautFunk is not profit-oriented: resources and any project income are intended to sustain its independent media and technical work. The projects are connected by a shared aim: enable creation, reliable distribution and operation of independent media with accessible, maintainable and resource-conscious tools. The initiative documents the accessibility questions arising from this actual work rather than treating AI use as an isolated demonstration.
+> **Stand / Status: 24.12.2026**  
+> Unabhängiges, nicht profitorientiertes Medien- und Technikprojekt. / Independent, non-profit-oriented media and technology initiative.  
+> Praxisbeobachtungen liegen vor; ein kontrollierter Modellvergleich steht aus. / Practical observations are documented; controlled model comparisons are pending.
 
-### The editorial heart of LautFunk
+---
 
-The [LautFunk blog](https://lautfunk.uber.space/) and its [podcast formats](https://lautfunk.uber.space/shows/) are the project's starting point, not just outlets for its technical work. Written analysis and in-depth conversation explore psychology, relationships and human behaviour, philosophy and ethics, society and media criticism, digital culture and everyday technology. The [Probe Podcast](https://lautfunk.uber.space/probepodcast/) adds a dedicated perspective on music production, synthesizers, audio technology and creative practice. Different forms of commentary, interviews and personal reflection invite discussion and independent thinking. The infrastructure and accessibility research are meant to keep this editorial work possible and sustainable; they do not replace it.
+## Deutsch
 
-### Our goals
-- Explore AI as an accessibility aid for developers who face barriers in written communication, task organization or sustained complex workflows.
-- Document practical, provider-neutral human–AI collaboration in long-running software projects.
-- Evaluate how continuity, usage limits, tool integration and accessible interfaces affect development workflows.
-- Share reproducible, non-sensitive examples and constructive product feedback.
+### Was ist LautFunk?
 
-### Engineering approach
-Version-controlled documentation, explicit project instructions, manageable steps, Git-based review, deterministic tests and scoped acceptance procedures. AI-generated changes are reviewed; no AI system receives unrestricted infrastructure access. Existing private project repositories remain private.
+Der [LautFunk-Blog](https://lautfunk.uber.space/) und das [Podcastnetzwerk](https://lautfunk.uber.space/shows/) sind das Herzstück. Analytische Texte, persönliche Reflexionen, Gespräche und Interviews behandeln Psychologie, Gesellschaft, Philosophie, Medienkritik, digitales Leben und Technik. Der [Probe Podcast](https://lautfunk.uber.space/probepodcast/) widmet sich Musikproduktion, Synthesizern, Audiotechnik und kreativer Praxis.
 
-### Project portfolio
-Our work includes podcast feed delivery and reliability, infrastructure monitoring, AI-assisted moderation, and a planned broadcast engine. These projects have different development and deployment stages. This initiative is a documentation and collaboration reference, not a claim that all software is released or open source.
+Damit diese unabhängige redaktionelle Arbeit erhalten bleibt, entwickeln wir eigene, ressourcenschonende Software und technische Infrastruktur: zuverlässige Podcastfeeds, barrierearme Redaktion, Live-Community-Werkzeuge, Monitoring, Datensicherung und perspektivisch eine Sendeanlage. Die KI-Assistenz unterstützt die Menschen, die diese Arbeit leisten.
 
-Public examples:
-- [LautFunk GitHub profile](https://github.com/lautfunk)
-- [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins)
-- [Podlove Templates](https://github.com/lautfunk/Podlove-Templates)
-- [Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates)
+### Warum eine Accessibility-Initiative?
 
-### Editorial background
+Wir untersuchen KI als praktische Unterstützung bei schriftlicher Kommunikation, Programmierung, Planung, Fehlersuche, Bedienung technischer Werkzeuge und kreativer Arbeit. Verlorener Kontext, manuelle Übertragungen und unterbrochene Nutzung sind nicht nur technische Probleme: Sie können digitale Teilhabe erschweren. Entscheidend sind menschliche Kontrolle, überprüfbare Ergebnisse und ein verlässlicher, bezahlbarer Zugang.
 
-LautFunk also engages in independent journalistic and editorial work. Sascha and Sarah both contribute as editors to the German news magazine TALNEWS, which lists LautFunk on its [editorial team page](https://www.talnews.de/team6f56e549). Sascha is responsible for LautFunk’s editorial publications and is a member of the German Association of Press Journalists (DVPJ), as stated in the [LautFunk legal notice](https://lautfunk.uber.space/impressum/). Sascha holds a press card and Sarah an editorial identification card (as reported by the maintainers). These roles do not imply authority to act on behalf of TALNEWS. Editorial independence remains essential; support does not guarantee coverage or favorable reviews.
+**Zum Weiterlesen:** [Kurzvorstellung](docs/overview-de.md) · [Projektportfolio](docs/projects.de.md) · [Barrierefreiheit](docs/accessibility.md#deutsch) · [Kooperationsmöglichkeiten](docs/collaboration.md#deutsch)
 
-### Collaboration
-We welcome conversations with AI developers, accessibility researchers and developer-tool providers about product feedback, user research, accessible engineering workflows, and potential support such as sponsored access or usage allowances. No company partnership or funding is currently claimed.
+---
 
-Reliable, affordable access to capable AI assistants is an important practical requirement alongside modest operating infrastructure and suitable test equipment. We welcome support in kind as well as sustained access allowances, not just short promotional trials. See [support and funding needs (EN/DE)](docs/sponsorship.md).
+## English
 
-### Privacy and status
-This is an early-stage independent initiative. Public materials are reviewed for sensitive information; personal experiences are shared only with permission. This work is not a clinical study and does not claim general medical outcomes.
+### What is LautFunk?
 
-Contact: [LautFunk](https://lautfunk.de/).
+The [LautFunk blog](https://lautfunk.uber.space/) and its [podcast formats](https://lautfunk.uber.space/shows/) are the editorial heart of the project. Analytical writing, reflection, conversations and interviews address psychology, society, philosophy, media criticism, digital life and technology. The [Probe Podcast](https://lautfunk.uber.space/probepodcast/) focuses on music production, synthesizers, audio technology and creative practice.
 
-## Explore the initiative
+We develop resource-conscious software and infrastructure to sustain that independent editorial work: reliable podcast feed delivery, accessible editorial workflows, live-community tools, monitoring, recovery and a planned broadcast engine. AI assistance supports the people who create and maintain these services.
 
-- [Start here](START-HERE.md)
-- [Accessibility goals](docs/accessibility.md)
-- [Engineering methodology](docs/methodology.md)
-- [Project portfolio](docs/projects.md) · [Deutsch](docs/projects.de.md)
-- [Collaboration and support](docs/collaboration.md)
-- [Change history](CHANGELOG.md)
+### Why an accessibility initiative?
 
-- [Project brief (EN)](docs/overview-en.md) · [Deutsch](docs/overview-de.md)
-- [Accessibility benchmark](docs/benchmark.md) · [Deutsch](docs/benchmark.de.md) · [Run record](docs/benchmark-result-template.md)
-- [Research questions](docs/research-questions.md) · [Engineering case studies](docs/case-studies.md)
-- [Synthetic example](examples/status-demo/README.md) · [Licensing scope](docs/licensing.md)
+We explore AI as hands-on support for written communication, coding, planning, debugging, technical tool interaction and creative work. Lost context, repeated manual transfers and interrupted access can create barriers to participation. Human oversight, reproducible tests, explicit permissions and affordable, predictable access are central.
 
-- [Seven-day practical assistant pilot (EN/DE)](docs/assistant-pilot-2026-12.md)
-- [Roadmap](docs/roadmap.md) · [Support and sponsorship boundaries (EN/DE)](docs/sponsorship.md)
+**Read more:** [Project brief](docs/overview-en.md) · [Project portfolio](docs/projects.md) · [Accessibility](docs/accessibility.md) · [Collaboration opportunities](docs/collaboration.md)
+
+---
+
+## Finanzierung
+
+*Funding and sustainable access*
+
+| | Monat / Month | Jahr / Year |
+| --- | ---: | ---: |
+| Grundbedarf / Essential baseline | €60 | €720 |
+| Erstes Finanzierungsziel / Initial funding target | **€260** | **€3,120** |
+
+Der Grundbedarf deckt nur die bestehenden Dienste und regulären KI-Abos; wiederkehrende Kontingentunterbrechungen bleiben eine Hürde. Das erste Ziel umfasst bessere KI-Zugänge, Infrastruktur und einen kleinen technischen Puffer. Größere Hardware bleibt gesondert. Sachleistungen, langfristig gesponserte Zugänge und Rechenressourcen können finanzielle Beiträge ersetzen. Kein Gewinnziel, keine Förderzusage, keine Kaufverpflichtung.
+
+The baseline covers essentials only. The target describes an illustrative budget for improved AI access and a limited technical reserve, not a guarantee of unlimited usage. Larger equipment needs are separate. Equivalent sponsored access or in-kind support could reduce the cash requirement.
+
+[Aufschlüsselung und Preisgrundlage / Detailed funding budget](docs/sponsorship.md) · [Direkt zum deutschen Finanzierungsziel](docs/sponsorship.md#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026)
+
+---
+
+## Ergebnisse
+
+*Evidence and limitations*
+
+- **17.–23.12.2026:** [Sieben-Tage-Assistenzpilot / Seven-day assistant pilot](docs/assistant-pilot-2026-12.md). Interactive assistance useful in the tested scope; unattended replacement of scheduled operations not accepted.
+- **15.12.2026:** [T01-Referenzprüfung / T01 reference validation](docs/t01-reference-validation.md). 5/5 Unit-Testmethoden und 6/6 ergänzende CLI-Fälle bestanden; kein Modellbenchmark. / Reference software tests passed; not model scores.
+- **Geplant / Planned:** [LautFunk AI Accessibility Benchmark (LAAB)](docs/benchmark.de.md) · [English](docs/benchmark.md). Controlled comparable tasks, independent checks and measurements of interruption recovery, interaction effort and cost.
+
+Wir trennen dokumentierte Befunde, praktische Einzelerfahrungen, geplante Entwicklung und offene Nachweise. / Documented observations, individual experience, plans and unverified outcomes remain separate. No clinical efficacy, formal research partnership or provider ranking is claimed.
+
+---
+
+## Dokumente
+
+*Complete document index – Sprachen / languages: DE = Deutsch; EN = English.*
+
+### Projekt und Redaktion / Project and editorial work
+
+- [Projektvorstellung DE](docs/overview-de.md) · [Project brief EN](docs/overview-en.md)
+- [Projektportfolio DE](docs/projects.de.md) · [Project portfolio EN](docs/projects.md)
+- [Entwicklungsfahrplan / Roadmap (DE/EN)](docs/roadmap.md)
+
+### Barrierefreiheit und Forschung / Accessibility and research
+
+- [Barrierefreiheit / Cognitive accessibility (DE/EN)](docs/accessibility.md)
+- [Arbeitsmethodik / Human-led engineering (DE/EN)](docs/methodology.md)
+- [Assistenz-Praxistest / Assistant pilot (DE/EN)](docs/assistant-pilot-2026-12.md)
+- [Forschungsfragen / Research questions (DE/EN)](docs/research-questions.md)
+- [Technische Fallstudien / Engineering case studies (DE summary/EN)](docs/case-studies.md)
+
+### Benchmark und technische Nachweise / Benchmark and evidence
+
+- [LAAB-Protokoll DE](docs/benchmark.de.md) · [LAAB protocol EN](docs/benchmark.md)
+- [Ergebnisvorlage / Run record (EN)](docs/benchmark-result-template.md)
+- [T01-Nachweis / Reference validation (EN)](docs/t01-reference-validation.md)
+- [Synthetisches Testbeispiel / Synthetic status demo](examples/status-demo/README.md) · [Code](examples/status-demo/status_demo.py) · [Tests](examples/status-demo/test_status_demo.py) · [MIT-Lizenz dieses Beispiels](examples/status-demo/LICENSE)
+
+### Zusammenarbeit, Finanzierung und Transparenz / Cooperation, funding and transparency
+
+- [Kooperation und fachlicher Austausch / Collaboration (DE/EN)](docs/collaboration.md)
+- [Finanzierungsbedarf / Funding needs (DE/EN)](docs/sponsorship.md)
+- [Lizenzumfang / Licensing scope (DE summary/EN)](docs/licensing.md)
+- [Dokumentationsindex / Start here (DE/EN)](START-HERE.md)
+- [Richtlinien / Contributor guidelines (EN)](AGENTS.md) · [Änderungshistorie / Changelog (EN)](CHANGELOG.md)
+
+[Historischer Link zur deutschen Kurzvorstellung / Legacy German overview link](docs/overview.de.md) (leitet zur kanonischen Fassung / points to the canonical document).
+
+---
+
+## Kontakt
+
+*Contact and public references*
+
+Wir freuen uns über Austausch mit KI-Anbietern, Accessibility-Fachleuten, Entwicklern, Forschungseinrichtungen und möglichen Unterstützern. Wir bieten ehrliches Produktfeedback im vereinbarten Rahmen; Unterstützung garantiert keine positive Bewertung, Berichterstattung oder Exklusivität.
+
+We welcome technical dialogue, accessibility feedback and sustained support without editorial or research interference.
+
+- [LautFunk – öffentlicher Webauftritt / public website](https://lautfunk.uber.space/)
+- [Kontakt und redaktionelle Leitlinien / Contact and editorial principles](https://lautfunk.uber.space/impressum/) · [TALNEWS-Redaktion / editorial team](https://www.talnews.de/team6f56e549)
+- [GitHub-Profil](https://github.com/lautfunk) · [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins) · [Podlove Templates](https://github.com/lautfunk/Podlove-Templates) · [Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates)
+
+LautFunk handelt unabhängig und nicht im Namen von TALNEWS. Projekteinnahmen fließen wieder in das Projekt; daraus wird keine rechtlich anerkannte Gemeinnützigkeit abgeleitet. Private Repositories und personenbezogene Daten bleiben geschützt, und die jeweiligen Lizenzen gelten unverändert.
+
+LautFunk acts independently, not on behalf of TALNEWS. Project income is reinvested; no legal charitable status is asserted. Private projects and personal data remain protected, and licenses apply only to their stated scope.
+
+[Nach oben / Back to top](#lautfunk--ai-assisted-development--accessibility-initiative)

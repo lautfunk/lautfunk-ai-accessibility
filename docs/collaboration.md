@@ -1,6 +1,6 @@
 # Collaboration, research and support
 
-[Overview](../README.md) · [Methodology](methodology.md)
+[Home / Startseite](../README.md) · [Deutsch](#deutsch) · [Methodology](methodology.md) · [Funding](sponsorship.md)
 
 We welcome conversations with AI providers, accessibility researchers, developer-tool teams and open-source communities. Our aim is to explore practical, human-led development workflows that are accessible to people with different needs.
 
@@ -31,4 +31,37 @@ Personal stories, research data and private project material require explicit au
 
 ## Contact
 
-Please contact us through [LautFunk](https://lautfunk.de/). Public discussion should contain only non-sensitive information.
+Please use the [public LautFunk contact page](https://lautfunk.uber.space/impressum/). Public discussion should contain only non-sensitive information.
+
+## Deutsch
+
+### Welche Zusammenarbeit suchen wir?
+
+LautFunk verbindet unabhängige Medienproduktion mit praktischer Softwareentwicklung. Wir interessieren uns für barrierearme, menschlich gesteuerte Arbeitsabläufe und langfristig verlässlichen KI-Zugang. Mögliche Beiträge:
+
+| Partner | Konkreter Ansatz |
+| --- | --- |
+| KI-Anbieter und Entwicklungswerkzeuge | Gesponserte Entwicklungszugänge, Nutzungsguthaben oder fachlicher Austausch über Arbeitskontinuität, Debugging, Bedienung und Integrationen |
+| Barrierefreiheits- und Forschungseinrichtungen | Austausch über verständliche Schnittstellen, reproduzierbare nicht sensible Aufgaben, Bewertungsdesign und Unterbrechungen |
+| Infrastruktur- und Hardwareanbieter | Langfristige kostenlose Evaluierungsleihstellungen, Rechenressourcen, Softwarelizenzen oder Infrastrukturunterstützung |
+| Medien und Open-Source-Communitys | Austausch über unabhängige Redaktion, barrierearme Produktion, nachvollziehbare technische Verfahren und gemeinsam nutzbare Beispiele |
+
+Wir können auf Grundlage gesonderter Vereinbarungen strukturierte Beobachtungen, reproduzierbare Testaufgaben und konstruktives Produktfeedback beitragen. Die [Praxisergebnisse](assistant-pilot-2026-12.md#deutsch) zeigen bereits mögliche Anwendungsbereiche und offene Grenzen; der [Benchmark](benchmark.de.md) ist eine geplante technische Evaluation, keine abgeschlossene Studie.
+
+### Wie eine Kooperation aussehen könnte
+
+1. Bedarf, angebotene Leistung und zeitlichen Rahmen gemeinsam abgrenzen.
+2. Zugang, Datenschutz, Kosten, Nutzungsgrenzen und menschliche Verantwortung klären.
+3. Geeignete, nicht sensible Aufgaben und deren unabhängige Prüfung vereinbaren.
+4. Ergebnisse und Grenzen nachvollziehbar darstellen; über eine mögliche Fortsetzung gesondert entscheiden.
+
+Ein mehrmonatiger, planbarer Zugang ist für kontinuierliche Arbeit besonders wertvoll. [Finanzierungsbedarf und mögliche Sachleistungen](sponsorship.md#deutsch). Keine Verpflichtung zu einer Studie, einem Test oder einem bestimmten Veröffentlichungsumfang ohne separate Vereinbarung.
+
+### Redaktionelle Unabhängigkeit
+
+Sascha und Sarah arbeiten als Redakteure für TALNEWS ([Teamseite](https://www.talnews.de/team6f56e549)). Saschas journalistische Verantwortung und DVPJ-Mitgliedschaft sind im [Impressum](https://lautfunk.uber.space/impressum/) angegeben; die jeweiligen Presse- bzw. Redaktionsausweise beruhen auf Betreiberangaben. LautFunk handelt nicht als Vertretung von TALNEWS. Journalistische Anfragen, Tests und Sponsoring bleiben getrennt. Unterstützung garantiert keine positive Berichterstattung, Werbung oder Anbieterexklusivität.
+
+Privates Material, vertrauliche Informationen, Rechteerweiterungen und weitere Offenlegung erfordern eine gesonderte Freigabe. Keine bestätigte institutionelle Partnerschaft oder Förderzusage, keine medizinische Wirksamkeitsaussage.
+
+**Kontakt:** [LautFunk-Kontakt und redaktionelle Angaben](https://lautfunk.uber.space/impressum/).
+

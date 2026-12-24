@@ -1,6 +1,6 @@
 # LautFunk project portfolio
 
-[Overview](../README.md) · [Deutsch](projects.de.md) · [Collaboration](collaboration.md)
+[Home](../README.md) · [Deutsch](projects.de.md) · [Collaboration](collaboration.md) · [Funding](sponsorship.md)
 
 LautFunk combines independent media production and practical software engineering. Our projects provide examples of the tasks that accessible development tools should support: planning, programming, testing, documentation, debugging, deployment preparation and operational review. The portfolio is a high-level description, not a disclosure of private implementations.
 
@@ -61,7 +61,7 @@ LautFunk also engages in independent journalistic and editorial work. Sascha and
 
 ## Public references
 
-- [LautFunk website](https://lautfunk.de/)
+- [LautFunk website](https://lautfunk.uber.space/)
 - [LautFunk GitHub profile](https://github.com/lautfunk)
 - [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins)
 - [Podlove Templates](https://github.com/lautfunk/Podlove-Templates)

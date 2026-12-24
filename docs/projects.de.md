@@ -1,6 +1,6 @@
 # LautFunk – Projektportfolio
 
-[Übersicht (EN)](../README.md) · [English](projects.md) · [Zusammenarbeit (EN)](collaboration.md)
+[Startseite](../README.md) · [English](projects.md) · [Zusammenarbeit](collaboration.md#deutsch) · [Finanzierung](sponsorship.md#deutsch)
 
 LautFunk verbindet unabhängige Medienproduktion mit praktischer Softwareentwicklung. Unsere Projekte veranschaulichen die Anforderungen an barrierearme Entwicklungswerkzeuge: Planung, Programmierung, Tests, Dokumentation, Fehlersuche, Vorbereitung der Inbetriebnahme und Überprüfung des Betriebs. Private Implementierungen bleiben geschützt.
 
@@ -61,7 +61,7 @@ LautFunk arbeitet auch journalistisch-redaktionell. Sascha und Sarah sind beide 
 
 ## Öffentliche Referenzen
 
-- [LautFunk](https://lautfunk.de/)
+- [LautFunk-Webauftritt](https://lautfunk.uber.space/)
 - [GitHub-Profil](https://github.com/lautfunk)
 - [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins)
 - [Podlove Templates](https://github.com/lautfunk/Podlove-Templates)

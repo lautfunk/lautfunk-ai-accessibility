@@ -1,5 +1,7 @@
 # Project brief — English
 
+[Home](../README.md) · [Deutsch](overview-de.md) · [Project portfolio](projects.md) · [Funding](sponsorship.md)
+
 LautFunk AI-Assisted Development & Accessibility Initiative is an independent, provider-neutral exploration of accessible software engineering and digital participation. AI can support written communication, planning, coding, testing and controlled interaction with technical tools. Human maintainers define goals, review evidence and authorize changes.
 
 **The media project:** The [LautFunk blog and podcasts](https://lautfunk.uber.space/) are the foundation of the initiative. They combine analytical writing and independent discussion of psychology, society, ethics, media criticism, digital life and technology. The [Probe Podcast](https://lautfunk.uber.space/probepodcast/) explores music production, audio technology and creative practice. Accessible editorial and technical workflows help sustain this diverse public-facing work.
@@ -12,4 +14,8 @@ LautFunk also engages in independent journalistic and editorial work. Sascha and
 
 **Collaboration:** We welcome accessibility research discussions, independent product feedback, sponsored development access and usage credits. No partnership or medical benefit is claimed. No exclusive use or favorable review is promised.
 
-See [benchmark](benchmark.md), [roadmap](roadmap.md) and [collaboration](collaboration.md). Contact: [LautFunk](https://lautfunk.de/).
+**Concrete need:** The EUR 60 monthly baseline covers essentials only. The initial EUR 260 monthly funding target (EUR 3,120/year) includes higher-usage AI access and a limited technical reserve. Equivalent sponsored access and in-kind contributions are welcome. [Budget and price references](sponsorship.md).
+
+**Evidence to date:** The [seven-day assistant pilot](assistant-pilot-2026-12.md) documents useful interactive assistance and unresolved limits of unattended operation. Controlled model comparison remains pending.
+
+See [benchmark](benchmark.md), [roadmap](roadmap.md) and [collaboration](collaboration.md). Contact: [LautFunk contact page](https://lautfunk.uber.space/impressum/).

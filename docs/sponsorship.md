@@ -1,6 +1,8 @@
 # Support, funding needs and collaboration / Unterstützungs- und Finanzierungsbedarf
 
-[Project portfolio](projects.md) · [Projektportfolio (DE)](projects.de.md) · [Practical assistant pilot (EN/DE)](assistant-pilot-2026-12.md)
+[Startseite / Home](../README.md) · [English](#english) · [Deutsch](#deutsch) · [Project portfolio](projects.md) · [Projektportfolio (DE)](projects.de.md)
+
+**At a glance / Auf einen Blick:** €60 monthly essential baseline / monatlicher Grundbedarf; **€260 monthly initial target / monatliches erstes Finanzierungsziel** (€3,120/year). [Budget EN](#desired-sustainable-funding-level-planning-target-24-december-2026) · [Budget DE](#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026).
 
 ## English
 
@@ -45,7 +47,7 @@ Potential support includes individual coding subscriptions, additional agent usa
 
 We welcome non-exclusive arrangements that preserve independent evaluation, honest reporting and privacy. No sponsor is currently confirmed. We do not promise favorable coverage, unrestricted access, recurring promotional work, exclusive use or participation in a study. Any terms, costs, publication obligations, personal data and technical permissions require separate agreement.
 
-Public examples use the license stated in their own directory. Private repositories are not included. No payment or donation facility has been activated.
+Public examples use the license stated in their own directory. Private repositories are not included. This repository does not operate a payment or donation facility.
 
 ## Deutsch
 
@@ -84,4 +86,4 @@ Preisreferenzen vom 24.12.2026: [ChatGPT-Pro-Tarife](https://help.openai.com/de-
 
 Ziel ist ein verlässlicher Zugang für die unabhängige Softwareentwicklung und redaktionelle Arbeit. Vergleichbare gesponserte Abos oder Nutzungskontingente können den Geldbedarf entsprechend senken; die beispielhafte Tarifwahl begründet keine Exklusivität gegenüber Anbietern. Größere Hardwareanschaffungen und außergewöhnliche Zusatzkosten sind gesonderte Bedarfe, möglichst durch Sachleistungen oder Evaluierungsleihstellungen. Das Planungsziel ist keine Kaufentscheidung, Förderzusage oder Verpflichtung zum Abschluss eines Abonnements.
 
-Contact / Kontakt: [LautFunk](https://lautfunk.de/).
+Contact / Kontakt: [LautFunk – Kontakt und redaktionelle Angaben](https://lautfunk.uber.space/impressum/).

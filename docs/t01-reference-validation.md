@@ -1,5 +1,7 @@
 # T01 reference fixture validation — 2026-12-15
 
+[Home / Startseite](../README.md) · [Protocol](benchmark.md) · [Fixture](../examples/status-demo/README.md)
+
 Status: PASS for this isolated reference-software check, not a model benchmark or accessibility outcome.
 
 Environment: disposable local execution directory, Python 3.13.5, standard library only. Source and test files copied from develop and verified against their Git blob hashes before execution:

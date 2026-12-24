@@ -1,5 +1,7 @@
 # LautFunk AI Accessibility Benchmark (LAAB) — protocol draft 0.1
 
+[Home](../README.md) · [Deutsch](benchmark.de.md) · [Run record](benchmark-result-template.md) · [Reference validation](t01-reference-validation.md)
+
 Status: proposed engineering evaluation, not a validated clinical instrument, formal research study or provider ranking. No measured model results yet.
 
 ## Research questions
@@ -9,7 +11,7 @@ Status: proposed engineering evaluation, not a validated clinical instrument, fo
 - How do communication, correctness, latency and total cost interact?
 
 ## Tracks and tasks
-Compare chat-only, repository/CLI agent and UI-capable agent in separate capability tracks. Do not rank tools for capabilities they cannot access; record unavailable tasks as unsupported, not zero. Use equivalent instructions, pinned fixture versions, isolated workspaces, synthetic data and a fixed time budget. No actual NAS, production service, credentials, private code or external network needed.
+Compare chat-only, repository/CLI agent and UI-capable agent in separate capability tracks. Do not rank tools for capabilities they cannot access; record unavailable tasks as unsupported, not zero. Use equivalent instructions, pinned fixture versions, isolated workspaces, synthetic data and a fixed time budget. A voluntary unaided/manual baseline may be recorded separately where practical; never require it when it would be inaccessible. No actual NAS, production service, credentials, private code or external network needed.
 
 | ID | Task | Acceptance |
 | --- | --- | --- |
@@ -42,4 +44,4 @@ These weights are hypotheses, not validated. Score = sum(weight × dimension/4),
 ## Pilot and reporting
 Run at least three repeats per task/tool where feasible; counterbalance task order and document learning effects, fixture versions and review rubric. Report median and range, sample size, incomplete runs and selection bias. A single operator's experience is not population evidence. For further participants, establish appropriate consent, privacy and research review before collection. No real health data or raw prompts published. Funding never determines scoring or conclusions.
 
-See [research questions](research-questions.md) and [results template](benchmark-result-template.md).
+See [research questions](research-questions.md), [results template](benchmark-result-template.md), and the [qualitative assistant pilot](assistant-pilot-2026-12.md). The latter is not a controlled LAAB run.

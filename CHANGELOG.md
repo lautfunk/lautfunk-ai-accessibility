@@ -39,3 +39,10 @@
 - Clarified that the baseline covers essentials only; recurrent quota interruptions are operator-reported, and sustained access remains an unmet need.
 - Expanded the public editorial profile in both languages: the blog and podcasts, analytical and critical writing, psychology, society, digital life, music production, and the relationship between editorial independence and technical development. Linked public archives; no personal disclosures.
 - Added the approved rounded initial funding target of EUR 260/month (EUR 3,120/year), with dated reference plans, prorated infrastructure, technical reserve, and explicit limits. No supporter figures, purchasing authorization, or funding commitment.
+
+## 2026-12-24 — Public documentation review and navigation (develop)
+
+- Reworked README as a bilingual, accessible entry page with jump links, a complete document index, editorial context, approved funding goals, and evidence boundaries.
+- Added German explanations for collaboration, accessibility, methodology, research questions, the roadmap, case studies and licensing; aligned benchmark and run-record details without claiming new test results.
+- Added document return links and short routes by audience; use the verified public website/contact page instead of relying only on a vanity-domain link. Preserved original document paths, licenses, and reference code.
+- No new funding figures, personal disclosures, software releases, test runs, production changes, or sponsorship commitments. Main unchanged.
