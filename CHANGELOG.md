@@ -36,3 +36,4 @@
 - Described the connected non-profit-oriented project and its long-term support needs without private financial/health data, funding commitments, or claims of charitable legal status.
 - No new model evaluation, software release, publication of personal experiences, or production/automation change. Main unchanged.
 - Added the operator-approved rounded monthly project baseline (December 2026); excludes additional credits, hardware and exceptional expenses. No supporter amounts or personal finances disclosed.
+- Clarified that the baseline covers essentials only; recurrent quota interruptions are operator-reported, and sustained access remains an unmet need.

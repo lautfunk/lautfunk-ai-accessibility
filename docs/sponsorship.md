@@ -20,7 +20,7 @@ Useful support may be recurring access, usage allowances, service credits, suita
 
 ### Estimated monthly baseline (December 2026)
 
-The project needs approximately **EUR 60 per month (EUR 720 per year)** for its existing operating services and regular AI subscriptions, based on a rounded planning estimate. Additional AI usage credits, hardware and exceptional project expenses are not included. Dependable access to more capable AI for development may therefore require additional support beyond this baseline.
+The project needs approximately **EUR 60 per month (EUR 720 per year)** for its existing operating services and regular AI subscriptions, based on a rounded planning estimate. Additional AI usage credits, hardware and exceptional project expenses are not included. This baseline covers only the essential services and subscriptions; it does not provide sufficient AI usage for sustained development. The operator reports repeatedly reaching usage limits during ongoing work, interrupting progress. Predictable access over longer periods is therefore an unmet requirement, not an optional upgrade. The frequency and additional cost of these interruptions have not been independently quantified.
 
 Specific funding arrangements require a verified project budget and separate agreement. No confirmed funding is claimed; this is a project cost estimate, not a fundraising target or a grant application.
 
@@ -46,7 +46,7 @@ Sachleistungen, Entwicklungszugänge, Nutzungsguthaben, langfristige kostenlose 
 
 ### Geschätzter monatlicher Grundbedarf (Dezember 2026)
 
-Für die bestehenden laufenden Dienste und regulären KI-Abonnements benötigt das Projekt rund **60 € pro Monat (720 € pro Jahr)**. Das ist eine gerundete Planungsgröße. Zusätzliche KI-Nutzungsguthaben, Hardware und außerordentliche Projektausgaben sind darin nicht enthalten. Ein dauerhaft verlässlicher Zugang zu leistungsfähiger KI für die Entwicklung kann daher zusätzliche Unterstützung erfordern.
+Für die bestehenden laufenden Dienste und regulären KI-Abonnements benötigt das Projekt rund **60 € pro Monat (720 € pro Jahr)**. Das ist eine gerundete Planungsgröße. Zusätzliche KI-Nutzungsguthaben, Hardware und außerordentliche Projektausgaben sind darin nicht enthalten. Mit diesem Grundbedarf ist nur das Allernötigste abgedeckt. Die enthaltenen KI-Kontingente reichen für kontinuierliche Entwicklungsarbeit nicht aus. Laut Betreiber werden Nutzungslimits wiederholt während laufender Arbeiten erreicht, sodass diese unterbrochen werden müssen. Planbarer Zugang zu leistungsfähiger KI über längere Zeiträume ist daher ein bislang ungedeckter Bedarf und kein bloßer Komfortwunsch. Häufigkeit und zusätzliche Kosten der Unterbrechungen wurden nicht unabhängig quantifiziert.
 
 Konkrete Finanzierungsvereinbarungen erfordern einen überprüften Projektetat und gesonderte Abstimmung. Keine Förderzusage; die Angabe ist eine Projektkostenschätzung, kein Spendenziel und kein Förderantrag. Unterstützung verpflichtet nicht zu Werbung, positiven Bewertungen, Exklusivität, Veröffentlichung oder Zugriff auf private Systeme.
 
