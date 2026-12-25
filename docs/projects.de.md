@@ -64,7 +64,6 @@ LautFunk arbeitet auch journalistisch-redaktionell. Sascha und Sarah sind beide 
 - [LautFunk-Webauftritt](https://lautfunk.uber.space/)
 - [GitHub-Profil](https://github.com/lautfunk)
 - [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins)
-- [Podlove Templates](https://github.com/lautfunk/Podlove-Templates)
-- [Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates)
+- [Von LautFunk genutzter Fork der Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates)
 
 Öffentliche Repositories sind von privaten Entwicklungsprojekten getrennt. Ihre jeweiligen Lizenzen und Beitragsbedingungen gelten unverändert. Die Reifeangaben beruhen auf dokumentierten Projektständen, nicht auf aktuellen Produktivmessungen. Es wird keine Förderung, formale Forschungskooperation oder medizinische Wirksamkeit behauptet.

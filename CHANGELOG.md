@@ -65,3 +65,10 @@
 
 - Corrected skipped heading levels and ordered both indexes by project, accessibility, evidence, cooperation and contribution.
 - Consolidated the synthetic demo into one entry with direct source, test and license links in its own README. Clarified language labels and simplified index descriptions. No file paths, licenses, budgets, code, tests or operational plans changed. Main unchanged.
+
+## 2026-12-25 — Entry-page refinements (develop)
+
+- Replaced the empty Podlove Templates repository reference in both homepages and both portfolios with the actual public Podlove Publisher Templates fork used by LautFunk; removed duplicate footer links and avoided implying original authorship of the entire fork.
+- Added clearly labelled illustrative interruption examples, lean bilingual Mermaid diagrams with equivalent text, direct contact anchors and precise attribution of quota-interruption reports to Sascha.
+- Clarified linked continuity measurement: one event from work stoppage to actual resumption, separate quota refresh, elapsed wait, displaced work and recovery effort; missing values remain unknown.
+- No new measured incident, personal health information, repository-wide license, model benchmark, automation, production change or funding commitment. Main unchanged.

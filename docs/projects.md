@@ -64,7 +64,6 @@ LautFunk also engages in independent journalistic and editorial work. Sascha and
 - [LautFunk website](https://lautfunk.uber.space/)
 - [LautFunk GitHub profile](https://github.com/lautfunk)
 - [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins)
-- [Podlove Templates](https://github.com/lautfunk/Podlove-Templates)
-- [Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates)
+- [Podlove Publisher Templates fork used by LautFunk](https://github.com/lautfunk/podlove-publisher-templates)
 
 Public repositories are separate from private development projects. Their individual licenses and contribution terms apply. This repository does not change those terms or grant access to private projects. Maturity statements reflect documented project status rather than fresh production measurements. No sponsorship, clinical outcome or formal research partnership is claimed.
