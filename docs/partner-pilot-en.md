@@ -14,6 +14,8 @@ Scope, usage limits, costs, privacy, responsibility and duration would be agreed
 
 ## Proposed deliverables
 
+![Proposed pilot: first 30 days, monthly feedback, midpoint review around month three and final report at six months.](../assets/diagrams/partner-pilot-en.svg)
+
 | When (relative to a separately agreed start) | Proposed deliverable |
 | --- | --- |
 | First 30 days | Agree the scope, identify relevant workflows and capture a baseline where feasible; deliver initial structured feedback on access, barriers and tool behaviour. |

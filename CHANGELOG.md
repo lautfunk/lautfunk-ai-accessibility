@@ -72,3 +72,8 @@
 - Added clearly labelled illustrative interruption examples, lean bilingual Mermaid diagrams with equivalent text, direct contact anchors and precise attribution of quota-interruption reports to Sascha.
 - Clarified linked continuity measurement: one event from work stoppage to actual resumption, separate quota refresh, elapsed wait, displaced work and recovery effort; missing values remain unknown.
 - No new measured incident, personal health information, repository-wide license, model benchmark, automation, production change or funding commitment. Main unchanged.
+
+## 2026-12-25 — Lightweight explanatory diagrams (develop)
+
+- Replaced the two homepage Mermaid diagrams with self-contained language-specific SVGs in a consistent, high-contrast visual style. Added matching diagrams for the existing budget figures and proposed six-month collaboration timeline; retained text equivalents and tables.
+- The graphics are static, lightweight and contain no external images, scripts, fonts or network dependencies. They illustrate existing information only; no new measurement, funding commitment, license, automation or operational change. Main unchanged.

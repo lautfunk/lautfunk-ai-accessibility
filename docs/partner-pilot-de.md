@@ -14,6 +14,8 @@ Umfang, Nutzungslimits, Kosten, Datenschutz, Verantwortlichkeiten und Dauer werd
 
 ## Vorgeschlagene Ergebnisse
 
+![Vorgeschlagener Pilot: erste 30 Tage, monatliche Rückmeldungen, Zwischenstand um Monat drei, Abschlussbericht nach sechs Monaten.](../assets/diagrams/partner-pilot-de.svg)
+
 | Zeitpunkt ab gesondert vereinbartem Beginn | Vorgeschlagene Leistung |
 | --- | --- |
 | Erste 30 Tage | Umfang und relevante Arbeitsabläufe klären, soweit praktikabel Ausgangslage erfassen; erstes strukturiertes Feedback zu Zugang, Hürden und Werkzeugverhalten. |

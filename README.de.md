@@ -12,16 +12,7 @@ Das ist mehr als ein lästiges Nutzungslimit. Nach einer Unterbrechung müssen A
 
 **Beispiel zur Veranschaulichung (kein gemessener Einzelfall):** Ein KI-Assistent erreicht mitten in der Fehlersuche sein Kontingentlimit. Die Arbeit muss warten. Bei der Wiederaufnahme ist zu klären, welche Änderungen getestet wurden, welcher Fehler noch offen ist und wie es weitergeht. Fällt der Reset außerhalb des nutzbaren Arbeitsfensters, bleibt die Aufgabe unterbrochen.
 
-```mermaid
-flowchart TD
-    A["Aufgabe mit Abnahmekriterien"] --> B["KI-gestützte Arbeit"]
-    B --> C["Geprüfter Zwischenstand"]
-    C --> D{"Weiterarbeiten möglich?"}
-    D -->|Ja| E["Menschliche Prüfung und nächster Schritt"]
-    D -->|Nein: Kontingentlimit| F["Pause; Zwischenstand erhalten"]
-    F --> G["KI-Zugang und Arbeitszeit wieder verfügbar"]
-    G --> C
-```
+![Beispielhafter Ablauf: Geprüfter Zwischenstand ermöglicht die Wiederaufnahme nach einem Kontingentabbruch.](assets/diagrams/workflow-de.svg)
 
 **Diagramm in Worten:** Aufgabe festlegen, mit KI arbeiten und einen geprüften Zwischenstand sichern. Bei einem Kontingentabbruch bleibt dieser erhalten. Sobald sowohl KI-Zugang als auch Arbeitszeit verfügbar sind, daran anknüpfen. Die menschliche Prüfung bleibt erforderlich.
 

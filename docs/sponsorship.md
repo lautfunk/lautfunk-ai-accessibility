@@ -39,6 +39,8 @@ A practical initial target is **EUR 260 per month (EUR 3,120 per year)**, rather
 | Calculated rounded components | €257 |
 | **Initial rounded funding target** | **€260** |
 
+![Monthly planning comparison: €60 baseline versus €260 rounded target; components total €257.](../assets/diagrams/budget-en.svg)
+
 Reference prices checked on 24 December 2026: [ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers), [German App Store price reference](https://apps.apple.com/de/app/chatgpt/id6448311069) (Pro 100 €102.99; direct subscription prices can differ), and [Google AI plans in Germany](https://gemini.google/de/subscriptions/) (Ultra 5x €99.99). Infrastructure is a rounded operator-provided monthly estimate including prorated annual and biennial costs. The existing subscriptions are replaced in this example, not counted twice. Neither plan guarantees unlimited use, successful tasks or the elimination of all quota interruptions.
 
 The goal is reliable assistance for ongoing independent software development and editorial work. The [proposed six-month collaboration pilot](partner-pilot-en.md) provides a possible framework for sponsored access and structured feedback, subject to separate agreement. Equivalent sponsored subscriptions or usage allowances are welcome and could reduce the cash requirement; the example does not require exclusive provider use. Major hardware purchases and unusually large additional usage or infrastructure costs are separate needs, preferably addressed through in-kind support or evaluation loans. This target is not an acquisition authorization, confirmed funding or a commitment to buy subscriptions.
@@ -81,6 +83,8 @@ Als erstes konkretes Ziel streben wir **260 € monatlich (3.120 € jährlich)*
 | Reserve für technische Ausgaben | 40 € |
 | Summe der gerundeten Positionen | 257 € |
 | **Gerundetes erstes Finanzierungsziel** | **260 €** |
+
+![Monatlicher Plan: 60 € Grundbedarf gegenüber 260 € gerundetem Ziel; Einzelpositionen ergeben 257 €.](../assets/diagrams/budget-de.svg)
 
 Preisreferenzen vom 24.12.2026: [ChatGPT-Pro-Tarife](https://help.openai.com/de-de/articles/9793128-about-chatgpt-pro-tiers), [deutscher App Store als Preisreferenz](https://apps.apple.com/de/app/chatgpt/id6448311069) (Pro 100: 102,99 €; direkte Abopreise können abweichen) und [Google AI-Tarife Deutschland](https://gemini.google/de/subscriptions/) (Ultra 5x: 99,99 €). Der Infrastrukturwert ist eine gerundete Betreiberangabe einschließlich anteiliger Jahres- und Zweijahreskosten. Die bisherigen KI-Abos werden im Beispiel ersetzt, nicht doppelt gerechnet. Auch höhere Tarife garantieren weder unbegrenzte Nutzung noch erfolgreiche Aufgaben oder das Ausbleiben sämtlicher Kontingentunterbrechungen.
 

@@ -14,16 +14,7 @@ For us, the problem is more than an inconvenient rate limit. Interruptions can l
 
 **Illustrative example (not a measured incident):** A coding assistant reaches its limit halfway through debugging. The developer must stop and later reconstruct which changes were tested, which failure remains and what to do next. If the quota refresh comes when no working time is available, the task stays suspended.
 
-```mermaid
-flowchart TD
-    A["Task with acceptance criteria"] --> B["AI-assisted work"]
-    B --> C["Verified checkpoint"]
-    C --> D{"Can work continue?"}
-    D -->|Yes| E["Human review and next step"]
-    D -->|No: quota limit| F["Pause; retain checkpoint"]
-    F --> G["Access and working time available"]
-    G --> C
-```
+![Illustrative workflow: a verified checkpoint allows recovery after a quota interruption.](assets/diagrams/workflow-en.svg)
 
 **Diagram in words:** Define the task, work with AI and retain a verified checkpoint. If a limit interrupts the work, keep the checkpoint and resume from it when both access and working time return. Human review remains necessary.
 
