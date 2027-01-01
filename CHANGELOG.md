@@ -115,3 +115,8 @@
 
 - Added Sascha's personal account, including health information, to both home pages with his explicit permission, and a short reference in the project briefs. It is a personal experience, not a measurement or medical claim.
 - Published the plain-language pages to main with maintainer approval.
+
+## 2027-01-01 — Funding target raised to EUR 365
+
+- Added a third AI access (Claude Max as an example, EUR 107) to the funding target. Components now total EUR 364, rounded to EUR 365/month (EUR 4,380/year). Updated both home pages, project briefs, funding pages and budget diagrams.
+- The EUR 80 baseline is unchanged. This is a planning figure, not a purchase or funding commitment.

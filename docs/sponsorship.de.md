@@ -2,9 +2,9 @@
 
 [Startseite](../README.de.md) · [English](sponsorship.md) · [Kooperationspaket](partner-pilot-de.md) · [LautFunk kurz vorgestellt](overview-de.md)
 
-Mit **80 € im Monat** bleiben unsere Dienste und heutigen KI-Abos bestehen. Mit **260 € im Monat** können wir kontinuierlich entwickeln.
+Mit **80 € im Monat** bleiben unsere Dienste und heutigen KI-Abos bestehen. Mit **365 € im Monat** können wir kontinuierlich entwickeln.
 
-![Vergleich: 80 € Grundbedarf und 260 € Finanzierungsziel im Monat. Die Posten stehen in den Tabellen darunter.](../assets/diagrams/budget-de.svg)
+![Vergleich: 80 € Grundbedarf und 365 € Finanzierungsziel im Monat. Die Posten stehen in den Tabellen darunter.](../assets/diagrams/budget-de.svg)
 
 ## Grundbedarf: 80 € im Monat
 
@@ -15,18 +15,19 @@ Die Kontingente dieser Abos reichen nicht für durchgehende Entwicklungsarbeit. 
 Nicht enthalten sind zusätzliche KI-Guthaben, Hardware und einmalige Ausgaben.
 
 <a name="finanzierungsziel"></a>
-## Finanzierungsziel: 260 € im Monat
+## Finanzierungsziel: 365 € im Monat
 
-Das sind 3.120 € im Jahr. Geplant am 24. Dezember 2026:
+Das sind 4.380 € im Jahr, Stand 1. Januar 2027. Mit drei Anbietern können wir besser vergleichen und bei einem Limit oft mit einem anderen Werkzeug weiterarbeiten.
 
 | Posten | Im Monat |
 | --- | ---: |
 | Betrieb: Webspace, Studio Link für Podcast-Aufnahmen, Domains, Netzdienste mit Node64, Impressumsservice | 14 € |
 | Größerer KI-Zugang zum Entwickeln, zum Beispiel ChatGPT Pro 100 | 103 € |
 | Zweiter KI-Zugang zum Entwickeln, zum Beispiel Google AI Ultra 5x mit Antigravity | 100 € |
+| Dritter KI-Zugang zum Entwickeln, zum Beispiel Claude Max | 107 € |
 | Rücklage für technische Ausgaben | 40 € |
-| Summe | 257 € |
-| **Gerundet** | **260 €** |
+| Summe | 364 € |
+| **Gerundet** | **365 €** |
 
 **Wichtig:** In dieser Rechnung ersetzen die größeren Tarife alle bisherigen KI-Abos, auch das neue Abo vom Januar. Bleibt eines davon zusätzlich bestehen, steigt der Bedarf.
 
@@ -53,9 +54,10 @@ An erster Stelle stehen der laufende Betrieb und der Abschluss begonnener Entwic
 
 ## Preisquellen
 
-Geprüft am 24. Dezember 2026:
+ChatGPT und Google geprüft am 24. Dezember 2026, Claude am 1. Januar 2027:
 
 - [ChatGPT-Pro-Tarife](https://help.openai.com/de-de/articles/9793128-about-chatgpt-pro-tiers) und [deutscher App Store](https://apps.apple.com/de/app/chatgpt/id6448311069): Pro 100 für 102,99 €. Direkt beim Anbieter kann der Preis abweichen.
 - [Google-AI-Tarife in Deutschland](https://gemini.google/de/subscriptions/): Ultra 5x für 99,99 €.
+- [Claude-Tarife](https://claude.com/pricing): Max für 100 US-Dollar ohne Steuern. In Deutschland sind das 107,10 € mit Mehrwertsteuer.
 
 Die Betriebskosten sind unsere eigene, gerundete Angabe. Jährliche und zweijährliche Kosten sind anteilig eingerechnet.

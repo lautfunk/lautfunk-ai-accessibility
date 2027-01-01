@@ -25,7 +25,7 @@ Wir untersuchen deshalb:
 
 ## Was wir brauchen
 
-Unser Grundbedarf liegt bei 80 € im Monat. Für kontinuierliche Entwicklung brauchen wir 260 € im Monat. Gesponserter Zugang kann diesen Betrag senken. [So setzt er sich zusammen](sponsorship.de.md)
+Unser Grundbedarf liegt bei 80 € im Monat. Für kontinuierliche Entwicklung brauchen wir 365 € im Monat. Gesponserter Zugang kann diesen Betrag senken. [So setzt er sich zusammen](sponsorship.de.md)
 
 ## Wer wir sind
 

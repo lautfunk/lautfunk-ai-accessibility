@@ -4,9 +4,9 @@
 <a name="english"></a>
 [Home](../README.md) · [Deutsch](sponsorship.de.md) · [Partnership package](partner-pilot-en.md) · [LautFunk in brief](overview-en.md)
 
-With **€80 per month**, our services and current AI subscriptions keep running. With **€260 per month**, we can develop continuously.
+With **€80 per month**, our services and current AI subscriptions keep running. With **€365 per month**, we can develop continuously.
 
-![Comparison: €80 baseline and €260 funding target per month. The items are in the tables below.](../assets/diagrams/budget-en.svg)
+![Comparison: €80 baseline and €365 funding target per month. The items are in the tables below.](../assets/diagrams/budget-en.svg)
 
 ## Baseline: €80 per month
 
@@ -17,18 +17,19 @@ The quotas in these subscriptions are not enough for continuous development. Sas
 Extra AI credits, hardware and one-off expenses are not included.
 
 <a name="funding-target"></a>
-## Funding target: €260 per month
+## Funding target: €365 per month
 
-That is €3,120 per year. Planned on 24 December 2026:
+That is €4,380 per year, as of 1 January 2027. With three providers, we can compare better and often continue with another tool when one reaches its limit.
 
 | Item | Per month |
 | --- | ---: |
 | Operations: web hosting, Studio Link for podcast recording, domains, network services including Node64, legal notice service | €14 |
 | Larger AI access for development, for example ChatGPT Pro 100 | €103 |
 | Second AI access for development, for example Google AI Ultra 5x with Antigravity | €100 |
+| Third AI access for development, for example Claude Max | €107 |
 | Reserve for technical expenses | €40 |
-| Total | €257 |
-| **Rounded** | **€260** |
+| Total | €364 |
+| **Rounded** | **€365** |
 
 **Important:** In this calculation, the larger plans replace all current AI subscriptions, including the one added in January. If we keep one of them as well, we need more.
 
@@ -55,9 +56,10 @@ We do not accept payments through this repository. We arrange every form of supp
 
 ## Price sources
 
-Checked on 24 December 2026:
+ChatGPT and Google checked on 24 December 2026, Claude on 1 January 2027:
 
 - [ChatGPT Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) and the [German App Store](https://apps.apple.com/de/app/chatgpt/id6448311069): Pro 100 at €102.99. The price may differ when buying directly from the provider.
 - [Google AI plans in Germany](https://gemini.google/de/subscriptions/): Ultra 5x at €99.99.
+- [Claude plans](https://claude.com/pricing): Max at 100 US dollars before tax. In Germany, that is €107.10 including VAT.
 
 The operating costs are our own rounded figure. Annual and two-yearly costs are included pro rata.

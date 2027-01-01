@@ -71,7 +71,7 @@ Der [Fahrplan](docs/roadmap.de.md) nennt die Bedingungen für jeden Schritt.
 | Planungsgröße | Monat | Jahr |
 | --- | ---: | ---: |
 | Grundbedarf: bestehende Dienste und KI-Abos | 80 € | 960 € |
-| **Finanzierungsziel: genug KI-Zugang für kontinuierliche Entwicklung** | **260 €** | **3.120 €** |
+| **Finanzierungsziel: genug KI-Zugang für kontinuierliche Entwicklung** | **365 €** | **4.380 €** |
 
 Im Finanzierungsziel ersetzen größere KI-Tarife die bisherigen Abos. Bleibt ein bisheriges Abo zusätzlich bestehen, steigt der Bedarf. [Alle Posten und Preisquellen](docs/sponsorship.de.md#finanzierungsziel)
 

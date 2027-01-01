@@ -25,7 +25,7 @@ So we are looking into these questions:
 
 ## What we need
 
-Our baseline is €80 per month. Continuous development takes €260 per month. Sponsored access can reduce that amount. [See the breakdown](sponsorship.md)
+Our baseline is €80 per month. Continuous development takes €365 per month. Sponsored access can reduce that amount. [See the breakdown](sponsorship.md)
 
 ## Who we are
 
