@@ -77,3 +77,8 @@
 
 - Replaced the two homepage Mermaid diagrams with self-contained language-specific SVGs in a consistent, high-contrast visual style. Added matching diagrams for the existing budget figures and proposed six-month collaboration timeline; retained text equivalents and tables.
 - The graphics are static, lightweight and contain no external images, scripts, fonts or network dependencies. They illustrate existing information only; no new measurement, funding commitment, license, automation or operational change. Main unchanged.
+
+## 2027-01-01 — Updated essential funding baseline (develop)
+
+- Updated the rounded recurring-cost estimate to EUR 80/month (EUR 960/year), reflecting the operator-confirmed additional AI subscription. Adjusted both home pages, project briefs, the bilingual funding document and both budget SVGs consistently.
+- The EUR 260/month initial sustainable funding target and its illustrative replacement-subscription budget remain unchanged; retaining additional subscriptions would require a new calculation. No new funding commitment, purchase, or Main publication.
