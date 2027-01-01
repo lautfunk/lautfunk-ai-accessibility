@@ -14,7 +14,7 @@ LautFunk also engages in independent journalistic and editorial work. Sascha and
 
 **Collaboration:** We welcome accessibility research discussions, independent product feedback, sponsored development access and usage credits. No partnership or medical benefit is claimed. No exclusive use or favorable review is promised.
 
-**Concrete need:** The EUR 60 monthly baseline covers essentials only. The initial EUR 260 monthly funding target (EUR 3,120/year) includes higher-usage AI access and a limited technical reserve. Equivalent sponsored access and in-kind contributions are welcome. [Budget and price references](sponsorship.md).
+**Concrete need:** The EUR 80 monthly baseline covers essentials only. The initial EUR 260 monthly funding target (EUR 3,120/year) includes higher-usage AI access and a limited technical reserve. Equivalent sponsored access and in-kind contributions are welcome. [Budget and price references](sponsorship.md).
 
 **Evidence to date:** The [seven-day assistant pilot](assistant-pilot-2026-12.md) documents useful interactive assistance and unresolved limits of unattended operation. Controlled model comparison remains pending.
 
