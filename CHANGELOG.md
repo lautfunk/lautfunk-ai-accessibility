@@ -98,3 +98,8 @@
 
 - Corrected the previous entry: LautFunk develops its own tool for REAPER and Ultraschall with its own MCP server. Replaced the planned third-party example on both home pages, in the indexes and portfolios, and added a bilingual project page.
 - Status, limits and privacy notes were published with maintainer approval. Automatic cutting is described as simulated only. No private code, file paths, recordings, transcripts or guest names are included.
+
+## 2027-01-01 — Licenses for this repository
+
+- With maintainer approval, licensed LautFunk's own texts and diagrams under CC BY 4.0 and the files in `templates/` under CC0 1.0. The existing MIT license for the synthetic status demo is unchanged.
+- The blog, podcasts, Podcast Studio, all other projects, the LautFunk name and logo, and third-party content are not covered.

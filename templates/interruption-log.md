@@ -28,3 +28,7 @@ Basis of this entry: observed / reported / estimated / unknown
 ```
 
 Waiting time is not the same as lost working time. Please keep the two separate.
+
+---
+
+This template is free to use, no credit needed ([CC0 1.0](LICENSE)).

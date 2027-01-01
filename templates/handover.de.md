@@ -41,3 +41,7 @@ Version: [Zweig und Commit oder Dateiname]
 2. Prüfen, ob die angegebene Version noch aktuell ist.
 3. Ungeprüfte Änderungen zuerst testen.
 4. Erst dann den nächsten Schritt beginnen.
+
+---
+
+Diese Vorlage ist frei nutzbar, ohne Namensnennung ([CC0 1.0](LICENSE)).

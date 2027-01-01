@@ -96,7 +96,11 @@ LautFunk is not run for profit. Income goes back into the project.
 
 Sascha and Sarah also work as editors for [TALNEWS](https://www.talnews.de/team6f56e549). LautFunk acts independently of it.
 
+## License
+
+Texts and diagrams: [CC BY 4.0](LICENSE). Templates: [CC0](templates/LICENSE). Code: [MIT](examples/status-demo/LICENSE). The blog, podcasts, other projects, name and logo are not included. [Details](docs/licensing.md)
+
 ---
 
 <a name="dokumente"></a>
-This repository is part of the *LautFunk AI-Assisted Development & Accessibility Initiative*. [All documents](START-HERE.md#document-index) · [Licensing scope](docs/licensing.md) · [Guidelines](AGENTS.md) · [Changelog](CHANGELOG.md)
+This repository is part of the *LautFunk AI-Assisted Development & Accessibility Initiative*. [All documents](START-HERE.md#document-index) · [Guidelines](AGENTS.md) · [Changelog](CHANGELOG.md)

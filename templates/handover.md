@@ -41,3 +41,7 @@ Version: [branch and commit, or file name]
 2. Check that the version listed is still current.
 3. Test unverified changes first.
 4. Only then start the next step.
+
+---
+
+This template is free to use, no credit needed ([CC0 1.0](LICENSE)).

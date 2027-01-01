@@ -49,5 +49,5 @@ LautFunk untersucht, wie verlässliche KI-Assistenz kognitive Barrieren in der M
 | Dokument | Sprache | Kurzbeschreibung |
 | --- | --- | --- |
 | [Richtlinien](AGENTS.md) | EN | Arbeitsregeln, Freigaben und Datenschutz. |
-| [Lizenzumfang](docs/licensing.md#deutsch) | DE-Zusammenfassung | Verbindlicher Lizenzumfang und abgegrenzte Vorschläge. |
+| [Lizenzen](docs/licensing.md#deutsch) | DE-Abschnitt | Was unter welcher Lizenz genutzt werden darf. |
 | [Änderungshistorie](CHANGELOG.md) | EN | Chronologische Übersicht wesentlicher Dokumentations- und Projektänderungen. |

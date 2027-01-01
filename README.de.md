@@ -91,6 +91,10 @@ LautFunk arbeitet nicht profitorientiert. Einnahmen fließen zurück in das Proj
 
 Sascha und Sarah arbeiten auch als Redakteure für [TALNEWS](https://www.talnews.de/team6f56e549). LautFunk handelt unabhängig davon.
 
+## Lizenz
+
+Texte und Diagramme: [CC BY 4.0](LICENSE). Vorlagen: [CC0](templates/LICENSE). Code: [MIT](examples/status-demo/LICENSE). Blog, Podcasts, andere Projekte sowie Name und Logo sind nicht enthalten. [Einzelheiten](docs/licensing.md#deutsch)
+
 ---
 
-Dieses Repository gehört zur *LautFunk AI-Assisted Development & Accessibility Initiative*. [Alle Dokumente](START-HERE.de.md#dokumentenverzeichnis) · [Lizenzumfang](docs/licensing.md#deutsch) · [Richtlinien](AGENTS.md) · [Änderungen](CHANGELOG.md)
+Dieses Repository gehört zur *LautFunk AI-Assisted Development & Accessibility Initiative*. [Alle Dokumente](START-HERE.de.md#dokumentenverzeichnis) · [Richtlinien](AGENTS.md) · [Änderungen](CHANGELOG.md)

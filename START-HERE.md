@@ -51,5 +51,5 @@ LautFunk explores how dependable AI assistance can reduce cognitive barriers in 
 | Document | Language | Description |
 | --- | --- | --- |
 | [Contributor guidelines](AGENTS.md) | EN | Work rules, approval boundaries and privacy. |
-| [Licensing scope](docs/licensing.md) | EN + DE summary | Existing license scope and separate proposals. |
+| [Licensing](docs/licensing.md) | EN section | What may be used under which license. |
 | [Changelog](CHANGELOG.md) | EN | Chronological overview of material documentation and project changes. |

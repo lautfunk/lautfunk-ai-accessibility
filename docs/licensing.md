@@ -1,15 +1,57 @@
-# Licensing scope and proposal / Lizenzumfang
+# Licensing / Lizenzen
 
 [Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch)
 
-The existing original [synthetic status demo](../examples/status-demo/README.md) already contains an [MIT license](../examples/status-demo/LICENSE) scoped to that directory. Its declared copyright holder is LautFunk contributors. No repository-wide LICENSE was found on develop on 2026-12-15. Preserve the existing grant; this document does not expand it.
+## English
 
-Recommend MIT for further newly created, independently cleared synthetic example software. Consider CC BY 4.0 for separately approved original explanatory documentation if attribution-based reuse is desired. Neither recommendation automatically licenses other content. Existing repository licenses and third-party rights remain unchanged.
+As of 1 January 2027, these licenses apply to LautFunk's own content in this repository:
 
-Before adding a license: confirm the rights holder and consent, inventory dependencies and copied material, separate code from documentation, exclude private source and personal material, include exact license text and SPDX identifiers for the approved scope, verify the target branch and document the decision. For MIT see https://opensource.org/license/mit ; for CC BY 4.0 see https://creativecommons.org/licenses/by/4.0/ . No existing software or content is relicensed here.
+| Content | License | In short |
+| --- | --- | --- |
+| Texts and diagrams | [CC BY 4.0](../LICENSE) | Share and adapt, including commercially. Credit LautFunk and indicate changes. |
+| Files in `templates/` | [CC0 1.0](../templates/LICENSE) | Use freely. No credit needed. |
+| Code in `examples/status-demo/`, including its associated files | [MIT](../examples/status-demo/LICENSE) | Use freely. Keep the copyright and license notice. |
+
+The linked license texts are binding. This table is only a summary.
+
+### Suggested credit
+
+> “[Document title]” by LautFunk, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: https://github.com/lautfunk/lautfunk-ai-accessibility
+
+If you changed something, please add a note such as “adapted” or “translated”.
+
+### Not covered
+
+- the LautFunk name and logo, except as needed for credit
+- the LautFunk blog and podcasts
+- Podcast Studio and all other LautFunk projects and repositories
+- linked websites and software, and the names, trademarks and content of others
+
+Credit must not suggest that LautFunk endorses you or your use.
 
 ## Deutsch
 
-Nur das bestehende originale [synthetische Statusbeispiel](../examples/status-demo/README.md) einschließlich der dort zugeordneten Dateien steht unter der [MIT-Lizenz](../examples/status-demo/LICENSE). Es gibt keine pauschale Lizenzfreigabe für dieses Dokumentationsrepository, weitere öffentliche oder private Projekte. Deren eigene Bedingungen und Rechte gelten unverändert.
+Seit dem 1. Januar 2027 gelten diese Lizenzen für die eigenen Inhalte von LautFunk in diesem Repository:
 
-MIT für weitere freigegebene eigene Testsoftware und CC BY 4.0 für gesondert freigegebene eigene Dokumentation sind lediglich Vorschläge. Eine Änderung setzt die Klärung der Rechte und eine ausdrückliche Freigabe voraus.
+| Inhalt | Lizenz | Kurz gesagt |
+| --- | --- | --- |
+| Texte und Diagramme | [CC BY 4.0](../LICENSE) | Teilen und anpassen erlaubt, auch kommerziell. LautFunk nennen und Änderungen kenntlich machen. |
+| Dateien in `templates/` (Vorlagen) | [CC0 1.0](../templates/LICENSE) | Frei nutzbar. Keine Namensnennung nötig. |
+| Code in `examples/status-demo/` samt zugehörigen Dateien | [MIT](../examples/status-demo/LICENSE) | Frei nutzbar. Urheber- und Lizenzhinweis beibehalten. |
+
+Verbindlich sind die verlinkten Lizenztexte. Diese Tabelle ist nur eine Zusammenfassung.
+
+### Vorschlag für die Namensnennung
+
+> „[Titel des Dokuments]“ von LautFunk, lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de). Quelle: https://github.com/lautfunk/lautfunk-ai-accessibility
+
+Bei Änderungen bitte einen Hinweis ergänzen, zum Beispiel „bearbeitet“ oder „übersetzt“.
+
+### Nicht enthalten
+
+- Name und Logo von LautFunk, außer für die Namensnennung
+- Blog und Podcasts von LautFunk
+- das Podcast Studio und alle anderen Projekte und Repositories von LautFunk
+- verlinkte Webseiten und Software sowie Namen, Marken und Inhalte anderer
+
+Die Namensnennung darf nicht so wirken, als würde LautFunk andere oder deren Nutzung unterstützen.

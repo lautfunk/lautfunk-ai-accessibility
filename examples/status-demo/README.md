@@ -19,4 +19,4 @@ Task for an assistant: explain the four status values in plain language, disting
 
 This is a toy reference fixture, not a monitoring tool or measured model result.
 
-License: [MIT](LICENSE), only for the original example software and associated files in this directory. No license grant is made for other repository materials or any private project.
+License: [MIT](LICENSE), only for the original example software and associated files in this directory. Other materials in this repository have [their own licenses](../../docs/licensing.md). No private project is licensed here.

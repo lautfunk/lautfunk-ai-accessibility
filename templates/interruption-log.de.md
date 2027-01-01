@@ -28,3 +28,7 @@ Art der Angaben: beobachtet / berichtet / geschätzt / unbekannt
 ```
 
 Wartezeit ist nicht dasselbe wie verlorene Arbeitszeit. Bitte beides getrennt betrachten.
+
+---
+
+Diese Vorlage ist frei nutzbar, ohne Namensnennung ([CC0 1.0](LICENSE)).
