@@ -1,66 +1,87 @@
-# LautFunk – AI-Assisted Development & Accessibility Initiative
+# LautFunk – Barrierearm entwickeln mit KI
 
-**Unabhängige Medien. Barrierearme Entwicklung. Digitale Teilhabe.**
+[English](README.md) · [Alle Dokumente](START-HERE.de.md#dokumentenverzeichnis) · [Kontakt](#kontakt)
 
-[English](README.md) · [Dokumentenverzeichnis](START-HERE.de.md#dokumentenverzeichnis) · [Kontakt](#kontakt)
+Wir sind Sascha und Sarah. Seit 2018 veröffentlichen wir einen Blog und Podcasts. Die Technik dafür entwickelt Sascha mit Hilfe von KI.
 
-## Kurz erklärt
+**Das Problem:** Ist das KI-Kontingent aufgebraucht, bricht die Arbeit ab. Danach muss der Zusammenhang mühsam neu aufgebaut werden.
 
-Wir sind Sascha und Sarah. Wir machen einen Blog und Podcasts. Wir arbeiten beide redaktionell. Sascha entwickelt die Technik mit Hilfe von KI. Wenn das KI-Kontingent aufgebraucht ist, muss er die Arbeit unterbrechen.
+**Unser Ansatz:** Geprüfte Zwischenstände, klare Übergaben und menschliche Kontrolle.
 
-Das ist mehr als ein lästiges Nutzungslimit. Nach einer Unterbrechung müssen Anweisungen, Entscheidungen und Testergebnisse oft aus verschiedenen Werkzeugen zusammengesucht und erneut geprüft werden. Der manuelle Wiederaufbau des Arbeitskontexts kann eine kognitive Barriere sein. Ein späterer Kontingentreset ersetzt nicht unbedingt das verlorene Arbeitsfenster. Deshalb untersuchen wir, wie verlässliche KI-Assistenz, verständliche Übergaben und menschliche Kontrolle digitale Teilhabe ermöglichen können.
+**Was wir suchen:** KI-Zugang für einen sechsmonatigen Piloten. Partner erhalten monatliches Feedback und einen ehrlichen Abschlussbericht. [Zum Kooperationspaket](docs/partner-pilot-de.md)
 
-**Beispiel zur Veranschaulichung (kein gemessener Einzelfall):** Ein KI-Assistent erreicht mitten in der Fehlersuche sein Kontingentlimit. Die Arbeit muss warten. Bei der Wiederaufnahme ist zu klären, welche Änderungen getestet wurden, welcher Fehler noch offen ist und wie es weitergeht. Fällt der Reset außerhalb des nutzbaren Arbeitsfensters, bleibt die Aufgabe unterbrochen.
+## Warum das eine Barriere ist
 
-![Beispielhafter Ablauf: Geprüfter Zwischenstand ermöglicht die Wiederaufnahme nach einem Kontingentabbruch.](assets/diagrams/workflow-de.svg)
+Nach einem Abbruch liegen Anweisungen, Entscheidungen und Testergebnisse in verschiedenen Werkzeugen. Wer weiterarbeiten will, muss alles wieder zusammensuchen und neu prüfen. Das kostet Konzentration und Kraft.
 
-**Diagramm in Worten:** Aufgabe festlegen, mit KI arbeiten und einen geprüften Zwischenstand sichern. Bei einem Kontingentabbruch bleibt dieser erhalten. Sobald sowohl KI-Zugang als auch Arbeitszeit verfügbar sind, daran anknüpfen. Die menschliche Prüfung bleibt erforderlich.
+Auch der Zeitpunkt zählt. Wird das Kontingent erst erneuert, wenn keine Arbeitszeit mehr da ist, bleibt die Aufgabe liegen.
 
-**Stand:** Reale Medien- und Softwareprojekte, dokumentierte Praxiserfahrungen; ein kontrollierter KI-Modellvergleich ist noch geplant.
+**Ein Beispiel zur Veranschaulichung:** Die KI erreicht mitten in der Fehlersuche ihr Limit. Später ist unklar: Welche Änderung wurde schon getestet? Welcher Fehler ist noch offen? Was kommt als Nächstes?
 
-## Wo möchten Sie einsteigen?
+## So arbeiten wir
 
-- **KI-Anbieter und mögliche Unterstützer:** [Kurzvorstellung](docs/overview-de.md), [Finanzierung](docs/sponsorship.md#deutsch), [vorgeschlagenes Kooperationspaket](docs/partner-pilot-de.md).
-- **Entwicklung und Forschung:** [Assistenz-Praxistest](docs/assistant-pilot-2026-12.md#deutsch), [Benchmark-Protokoll](docs/benchmark.de.md), [synthetisches Statusbeispiel](examples/status-demo/README.md).
-- **Barrierefreiheit und Methodik:** [Kognitive Barrierefreiheit](docs/accessibility.md#deutsch), [Arbeitsmethodik](docs/methodology.md#deutsch).
+1. Aufgabe festlegen.
+2. Mit KI arbeiten.
+3. Ergebnis prüfen und als Zwischenstand sichern.
+4. Bei einem Abbruch: pausieren. Der Zwischenstand bleibt erhalten.
+5. Sobald KI-Zugang und Arbeitszeit da sind: dort weitermachen.
+
+Ein Mensch prüft und entscheidet.
+
+![Ablauf: Ein geprüfter Zwischenstand ermöglicht die Wiederaufnahme nach einem Kontingentabbruch. Die Schritte stehen in der Liste darüber.](assets/diagrams/workflow-de.svg)
+
+**Zum Ausprobieren:** [Vorlage für eine Übergabe](templates/handover.de.md) · [Protokoll für Unterbrechungen](templates/interruption-log.de.md)
 
 ## Ergebnisse
 
-- **Unabhängige Medienarbeit:** Der [LautFunk-Blog und die Podcasts](https://lautfunk.uber.space/) enthalten Veröffentlichungen seit 2018. Themen sind Psychologie, Gesellschaft, Philosophie, Medienkritik, digitales Leben und Technik. Der [Probe Podcast](https://lautfunk.uber.space/probepodcast/) widmet sich Musikproduktion, Synthesizern und Audiotechnik.
-- **Bestehende Software:** Die öffentlichen [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins) und der [von LautFunk genutzte Fork der Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates) sind konkrete Referenzen. Das [Projektportfolio](docs/projects.de.md) unterscheidet eingesetzte Software, Entwicklungskandidaten und Zukunftsideen.
-- **Sieben Tage, vier Fachbereiche:** Der [Assistenz-Praxistest vom 17.–23.12.2026](docs/assistant-pilot-2026-12.md#deutsch) dokumentiert erfolgreiche interaktive Lesetests innerhalb ihres jeweiligen Umfangs und ausgewählte rückgelesene Redaktions- und Organisationsaktionen. Die zuverlässige unbeaufsichtigte Ablösung der bisherigen zeitgesteuerten Aufgaben wurde nicht nachgewiesen.
-- **Referenzsoftware:** Bei der [T01-Prüfung](docs/t01-reference-validation.md) am 15.12.2026 bestanden fünf Unit-Testmethoden und sechs ergänzende CLI-Fälle. Das sind Softwaretests, keine Modellvergleichsergebnisse.
-
-Sascha berichtet aus der Entwicklungspraxis von wiederholten Kontingentunterbrechungen. Monatliche Unterbrechungszahlen, Anzahl betroffener Aufgaben sowie verlorene Arbeits- und Wiederanlaufzeiten wurden noch nicht systematisch erfasst. Fehlende Werte werden nicht geschätzt und keine Zeitersparnisse behauptet. Siehe [Evidenz und Messkonzept zur Arbeitskontinuität](docs/assistant-pilot-2026-12.md#messung-der-arbeitskontinuität).
+- **Medien:** [Blog und Podcasts](https://lautfunk.uber.space/) zu Psychologie, Gesellschaft, Philosophie, Medienkritik und Technik. Im [Probe Podcast](https://lautfunk.uber.space/probepodcast/) geht es um Musikproduktion und Audiotechnik.
+- **Software:** [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins) und unser [Fork der Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates). Mehr im [Projektportfolio](docs/projects.de.md).
+- **Praxistest im Dezember 2026:** Sieben Tage, vier Arbeitsbereiche. Die Hilfe im Dialog hat im geprüften Umfang funktioniert. Ein zuverlässiger Betrieb ohne Aufsicht ist nicht nachgewiesen. [Zum Praxistest](docs/assistant-pilot-2026-12.md#deutsch)
 
 ## Nächste Schritte
 
-Wir möchten laufende Entwicklungen abschließen, übertragbare Arbeitspakete und sichere Übergaben verbessern. Mit dem [geplanten LAAB-Benchmark](docs/benchmark.de.md) wollen wir vergleichbare isolierte Aufgaben bereitstellen und Korrektheit, Bedienaufwand, Wiederaufnahme und Kosten untersuchen. Der [Fahrplan](docs/roadmap.de.md) nennt Voraussetzungen und Abnahmekriterien statt unbestätigter Fertigstellungstermine.
+- Unterbrechungen im Alltag erfassen: Anzahl, betroffene Aufgaben und Aufwand für den Wiedereinstieg.
+- Übergaben verbessern und begonnene Entwicklungen abschließen.
+- KI-Werkzeuge an gleichen Aufgaben vergleichen. Das [Testprotokoll](docs/benchmark.de.md) liegt vor, der Vergleich steht noch aus.
+
+Der [Fahrplan](docs/roadmap.de.md) nennt die Bedingungen für jeden Schritt.
 
 <a name="finanzierung"></a>
 ## Finanzierung und Kooperation
 
-Der Grundbedarf deckt die bestehenden Dienste und regulären KI-Abos, reicht jedoch nicht für kontinuierliche Entwicklung. Wir suchen verlässlichen Zugang ohne unnötige laufende Mehrkosten.
-
 | Planungsgröße | Monat | Jahr |
 | --- | ---: | ---: |
-| Grundbedarf | 80 € | 960 € |
-| **Erstes nachhaltiges Finanzierungsziel** | **260 €** | **3.120 €** |
+| Grundbedarf: bestehende Dienste und KI-Abos | 80 € | 960 € |
+| **Finanzierungsziel: genug KI-Zugang für kontinuierliche Entwicklung** | **260 €** | **3.120 €** |
 
-Das Ziel umfasst leistungsfähigere KI-Zugänge, Infrastruktur und einen kleinen technischen Puffer. Es garantiert keine unbegrenzte Nutzung. Größere Hardware bleibt gesondert. [Detaillierter Etat mit Preisreferenzen](docs/sponsorship.md#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026).
+Im Finanzierungsziel ersetzen größere KI-Tarife die bisherigen Abos. Bleibt ein bisheriges Abo zusätzlich bestehen, steigt der Bedarf. [Alle Posten und Preisquellen](docs/sponsorship.md#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026)
 
-Wir schlagen eine **sechsmonatige, nicht exklusive Pilotkooperation** nach gesonderter Vereinbarung vor: gesponserte KI-Zugänge oder gleichwertige Guthaben; monatliches strukturiertes Feedback und ein Abschlussbericht mit Ergebnissen, Grenzen und Fehlern. Hardware-Leihstellungen, Rechenressourcen und fachlicher Austausch sind ebenfalls willkommen. [Konkretes Kooperationspaket](docs/partner-pilot-de.md). **[Kontakt für Kooperation oder Unterstützung](#kontakt).**
+**So können Sie helfen:**
 
-LautFunk arbeitet nicht profitorientiert. Projekteinnahmen fließen wieder in das Projekt. Unterstützung kauft keine positive Bewertung, Berichterstattung, Forschungsergebnisse, Exklusivität oder Zugriff auf private Systeme. Wir behaupten keine bestätigte institutionelle Förderung, medizinische Wirksamkeit oder abgeschlossene Modellbewertung.
+- KI-Zugang oder Guthaben
+- Leihgeräte oder Rechenleistung
+- fachlicher Austausch
+
+Der Pilot ist nicht exklusiv. Einzelheiten vereinbaren wir vorab. **[Kontakt aufnehmen](#kontakt)**
+
+## Was wir nicht behaupten
+
+- **Messwerte:** Sascha berichtet von wiederholten Unterbrechungen. Anzahl und Zeitverlust sind noch nicht gemessen.
+- **Modellvergleich:** Es gibt noch keine Ergebnisse. Die [bisherigen Softwaretests](docs/t01-reference-validation.md) bewerten kein KI-Modell.
+- **Medizin:** Wir machen keine Aussagen zu medizinischer Wirksamkeit.
+- **Förderung:** Es gibt keine bestätigte institutionelle Förderung.
+- **Unabhängigkeit:** Unterstützung kauft keine positive Bewertung, keine Berichterstattung, keine Forschungsergebnisse, keine Exklusivität und keinen Zugriff auf private Systeme.
+
+LautFunk arbeitet nicht profitorientiert. Einnahmen fließen zurück in das Projekt.
 
 ## Kontakt
 
-**Kooperation oder Unterstützung:** [info@lautfunk.de](mailto:info@lautfunk.de) (Betreffvorschlag: *LautFunk Accessibility – Kooperation*) · [Öffentliche Kontaktseite und redaktionelle Leitlinien](https://lautfunk.uber.space/impressum/)
+**Kooperation oder Unterstützung:** [info@lautfunk.de](mailto:info@lautfunk.de), Betreff zum Beispiel „LautFunk Accessibility – Kooperation“. Weitere Angaben stehen im [Impressum](https://lautfunk.uber.space/impressum/).
 
-**Technisches Feedback:** [GitHub Issues](https://github.com/lautfunk/lautfunk-ai-accessibility/issues) sind öffentlich. Dort können nicht vertrauliche Anregungen zu Dokumentation oder Technik eingebracht werden. Private Daten gehören nicht dorthin.
+**Technisches Feedback:** [GitHub Issues](https://github.com/lautfunk/lautfunk-ai-accessibility/issues). Sie sind öffentlich, bitte keine privaten Daten eintragen.
 
-Redaktionelle Referenz: Sascha und Sarah arbeiten als Redakteure für [TALNEWS](https://www.talnews.de/team6f56e549). LautFunk handelt unabhängig und nicht im Namen von TALNEWS.
+Sascha und Sarah arbeiten auch als Redakteure für [TALNEWS](https://www.talnews.de/team6f56e549). LautFunk handelt unabhängig davon.
 
-[GitHub-Profil](https://github.com/lautfunk) · [Lizenzumfang](docs/licensing.md#deutsch) (das originale synthetische Statusbeispiel verwendet [MIT](examples/status-demo/LICENSE)) · [Richtlinien](AGENTS.md) · [Änderungshistorie](CHANGELOG.md)
+---
 
-[Alle Unterlagen](START-HERE.de.md#dokumentenverzeichnis) · [Englische Startseite](README.md)
+Dieses Repository gehört zur *LautFunk AI-Assisted Development & Accessibility Initiative*. [Alle Dokumente](START-HERE.de.md#dokumentenverzeichnis) · [Lizenzumfang](docs/licensing.md#deutsch) · [Richtlinien](AGENTS.md) · [Änderungen](CHANGELOG.md)

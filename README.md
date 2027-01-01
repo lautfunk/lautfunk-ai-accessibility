@@ -1,72 +1,93 @@
-# LautFunk – AI-Assisted Development & Accessibility Initiative
-
-**Independent media. Accessible development. Digital participation.**
+# LautFunk – Accessible development with AI
 
 <a name="deutsch"></a>
 <a name="english"></a>
-[Deutsch](README.de.md) · [Document index](START-HERE.md#document-index) · [Contact](#contact)
+[Deutsch](README.de.md) · [All documents](START-HERE.md#document-index) · [Contact](#contact)
 
-## In brief
+We are Sascha and Sarah. We have published a blog and podcasts since 2018. Sascha builds the technology behind them with the help of AI.
 
-We are Sascha and Sarah. We publish a blog and podcasts. We both do editorial work; Sascha develops the technology with the help of AI. AI supports writing, coding and problem solving. When access runs out, work must stop.
+**The problem:** When the AI quota runs out, work stops. Afterwards, the context has to be pieced together again.
 
-For us, the problem is more than an inconvenient rate limit. Interruptions can leave instructions, decisions, code changes and test results scattered across tools. Reconstructing that context manually creates extra cognitive and practical barriers. A later reset may not restore the opportunity to work. We explore how dependable AI assistance, clear handovers and human oversight can support digital participation.
+**Our approach:** Verified checkpoints, clear handovers and human oversight.
 
-**Illustrative example (not a measured incident):** A coding assistant reaches its limit halfway through debugging. The developer must stop and later reconstruct which changes were tested, which failure remains and what to do next. If the quota refresh comes when no working time is available, the task stays suspended.
+**What we are looking for:** AI access for a six-month pilot. Partners receive monthly feedback and an honest final report. [See the partnership package](docs/partner-pilot-en.md)
 
-![Illustrative workflow: a verified checkpoint allows recovery after a quota interruption.](assets/diagrams/workflow-en.svg)
+## Why this is a barrier
 
-**Diagram in words:** Define the task, work with AI and retain a verified checkpoint. If a limit interrupts the work, keep the checkpoint and resume from it when both access and working time return. Human review remains necessary.
+After an interruption, instructions, decisions and test results are scattered across different tools. To continue, someone has to find everything and check it again. That takes focus and energy.
 
-**Status:** real media and software projects; qualitative practical observations; a controlled AI model benchmark is still planned.
+Timing matters too. If the quota only refreshes once the available working time has passed, the task stays unfinished.
 
-## Where to start
+**An illustrative example:** The AI reaches its limit halfway through debugging. Later, it is unclear which change was already tested, which bug is still open and what comes next.
 
-- **AI providers and potential supporters:** [project brief](docs/overview-en.md), [funding and support](docs/sponsorship.md), [proposed partnership pilot](docs/partner-pilot-en.md).
-- **Developers and research:** [practical pilot](docs/assistant-pilot-2026-12.md), [benchmark protocol](docs/benchmark.md), [synthetic status demo](examples/status-demo/README.md).
-- **Accessibility and methodology:** [cognitive accessibility](docs/accessibility.md), [human-led engineering](docs/methodology.md).
+## How we work
+
+1. Define the task.
+2. Work with AI.
+3. Check the result and save it as a checkpoint.
+4. If work is interrupted, pause. The checkpoint is kept.
+5. Once AI access and working time are both available, continue from there.
+
+A human checks and decides.
+
+![Workflow: a verified checkpoint makes it possible to resume after a quota interruption. The steps are in the list above.](assets/diagrams/workflow-en.svg)
+
+**Try it yourself:** [Handover template](templates/handover.md) · [Interruption log](templates/interruption-log.md)
 
 <a name="ergebnisse"></a>
-## Evidence to date
+## Results so far
 
-- **Independent media:** the [LautFunk blog and podcasts](https://lautfunk.uber.space/) have published work dating back to 2018. They address psychology, society, philosophy, media criticism, digital life and technology. The [Probe Podcast](https://lautfunk.uber.space/probepodcast/) covers music production, synthesizers and audio technology.
-- **Existing software:** public [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins) and the [Podlove Publisher Templates fork used by LautFunk](https://github.com/lautfunk/podlove-publisher-templates) are concrete references. Our [portfolio](docs/projects.md) distinguishes software in use, candidates and future ideas.
-- **Seven days, four workflow areas:** the [17–23 December 2026 assistant pilot](docs/assistant-pilot-2026-12.md) documented successful interactive read tests within their scopes and selected verified editorial and organizational actions. Reliable unattended replacement of scheduled tasks was not established.
-- **Reference software:** [T01 validation](docs/t01-reference-validation.md) passed five unit-test methods and six additional CLI cases on 15 December 2026. These are software checks, not AI model scores.
-
-Sascha reports repeated quota interruptions during normal development work. Monthly interruption counts, affected task totals and lost work or recovery time have not been systematically measured. We will not infer missing figures or claim savings. See the [evidence and continuity measurement plan](docs/assistant-pilot-2026-12.md#continuity-measurement).
+- **Media:** [Blog and podcasts](https://lautfunk.uber.space/) on psychology, society, philosophy, media criticism and technology. The [Probe Podcast](https://lautfunk.uber.space/probepodcast/) covers music production and audio technology.
+- **Software:** [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins) and our [fork of the Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates). See the [project portfolio](docs/projects.md) for more.
+- **Practical pilot in December 2026:** Seven days, four areas of work. Interactive assistance worked within the tested scope. Reliable operation without supervision has not been demonstrated. [Read about the pilot](docs/assistant-pilot-2026-12.md)
 
 ## Next steps
 
-Complete current development stages and improve recoverable work packages and handovers. Develop comparable isolated tasks and evaluate correctness, interaction effort, interruption recovery and cost through the [planned LAAB benchmark](docs/benchmark.md). The [roadmap](docs/roadmap.md) defines prerequisites and acceptance conditions rather than unconfirmed completion dates.
+- Record interruptions in everyday work: how many, which tasks, and the effort needed to resume.
+- Improve handovers and finish development already under way.
+- Compare AI tools on identical tasks. The [test protocol](docs/benchmark.md) exists; the comparison has not been run yet.
+
+The [roadmap](docs/roadmap.md) sets out the conditions for each step.
 
 <a name="finanzierung"></a>
 <a name="funding"></a>
 ## Funding and collaboration
 
-Our essential baseline keeps existing services and AI subscriptions running, but does not provide sufficient continuity for development. We seek sustainable access without unnecessary operating costs.
-
 | Planning level | Monthly | Annual |
 | --- | ---: | ---: |
-| Essential baseline | €80 | €960 |
-| **Initial sustainable funding target** | **€260** | **€3,120** |
+| Baseline: existing services and AI subscriptions | €80 | €960 |
+| **Funding target: enough AI access for continuous development** | **€260** | **€3,120** |
 
-The target covers higher-usage AI subscriptions, infrastructure and a small technical reserve, not unlimited AI use. Larger equipment needs are separate. [Budget and dated price references](docs/sponsorship.md).
+In the funding target, larger AI plans replace the current subscriptions. If a current subscription is kept as well, the need increases. [Full breakdown and price sources](docs/sponsorship.md#desired-sustainable-funding-level-planning-target-24-december-2026)
 
-We propose a **six-month, non-exclusive partnership pilot**, subject to separate agreement: sponsored AI access or equivalent allowances; structured monthly feedback; and a final report with findings, limitations and failures. Hardware evaluation loans, compute resources and expert feedback are also welcome. [Proposed partnership package](docs/partner-pilot-en.md). **[Contact us about collaboration or support](#contact).**
+**How you can help:**
 
-Our project is not profit-oriented. We reinvest project income in the work. Support does not buy favourable reviews, coverage, research conclusions, exclusive use, or access to private systems. We claim no institutional funding, medical efficacy or completed model comparison.
+- AI access or credits
+- equipment loans or computing power
+- expert feedback
+
+The pilot is non-exclusive. We agree the details in advance. **[Get in touch](#contact)**
+
+## What we do not claim
+
+- **Measurements:** Sascha reports repeated interruptions. Their number and the time lost have not been measured yet.
+- **Model comparison:** There are no results yet. The [software tests so far](docs/t01-reference-validation.md) do not rate any AI model.
+- **Medicine:** We make no claims about medical efficacy.
+- **Funding:** There is no confirmed institutional funding.
+- **Independence:** Support does not buy favourable reviews, coverage, research findings, exclusivity or access to private systems.
+
+LautFunk is not run for profit. Income goes back into the project.
 
 <a name="kontakt"></a>
 ## Contact
 
-**Collaboration or support:** [info@lautfunk.de](mailto:info@lautfunk.de) (suggested subject: *LautFunk Accessibility – Collaboration*) · [Public contact page and editorial principles](https://lautfunk.uber.space/impressum/)
+**Collaboration or support:** [info@lautfunk.de](mailto:info@lautfunk.de), with a subject such as “LautFunk Accessibility – Collaboration”. Further details are on our [legal notice page](https://lautfunk.uber.space/impressum/) (in German).
 
-**Technical feedback:** [GitHub Issues](https://github.com/lautfunk/lautfunk-ai-accessibility/issues) are public; use them only for non-sensitive documentation or technical feedback. Do not share private material there.
+**Technical feedback:** [GitHub Issues](https://github.com/lautfunk/lautfunk-ai-accessibility/issues). These are public, so please do not include private data.
 
-Editorial reference: Sascha and Sarah contribute to [TALNEWS](https://www.talnews.de/team6f56e549); LautFunk acts independently, not on its behalf.
+Sascha and Sarah also work as editors for [TALNEWS](https://www.talnews.de/team6f56e549). LautFunk acts independently of it.
 
-[GitHub profile](https://github.com/lautfunk) · [Licensing scope](docs/licensing.md) (the original synthetic status demo uses [MIT](examples/status-demo/LICENSE)) · [Contributor guidelines](AGENTS.md) · [Changelog](CHANGELOG.md)
+---
 
 <a name="dokumente"></a>
-[All documents](START-HERE.md#document-index) · [German start page](README.de.md)
+This repository is part of the *LautFunk AI-Assisted Development & Accessibility Initiative*. [All documents](START-HERE.md#document-index) · [Licensing scope](docs/licensing.md) · [Guidelines](AGENTS.md) · [Changelog](CHANGELOG.md)

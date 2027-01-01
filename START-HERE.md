@@ -22,6 +22,8 @@ LautFunk explores how dependable AI assistance can reduce cognitive barriers in 
 | --- | --- | --- |
 | [Cognitive accessibility](docs/accessibility.md) | EN section | Practical barriers and possible assistance. |
 | [Human-led engineering methodology](docs/methodology.md) | EN section | Human approvals, testing and reproducible handovers. |
+| [Handover template](templates/handover.md) | EN | Record a verified checkpoint and resume later. |
+| [Interruption log](templates/interruption-log.md) | EN | Template for recording actual work interruptions. |
 | [Practical assistant pilot](docs/assistant-pilot-2026-12.md) | EN section | Seven-day findings and continuity measurement plan. |
 | [Research questions](docs/research-questions.md) | EN section | Open questions on interaction, access and participation. |
 | [Engineering case studies](docs/case-studies.md) | EN + DE summary | Portfolio examples and proposed isolated test tasks. |

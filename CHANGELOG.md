@@ -82,3 +82,9 @@
 
 - Updated the rounded recurring-cost estimate to EUR 80/month (EUR 960/year), reflecting the operator-confirmed additional AI subscription. Adjusted both home pages, project briefs, the bilingual funding document and both budget SVGs consistently.
 - The EUR 260/month initial sustainable funding target and its illustrative replacement-subscription budget remain unchanged; retaining additional subscriptions would require a new calculation. No new funding commitment, purchase, or Main publication.
+
+## 2027-01-01 — Clearer home pages and reusable templates (develop)
+
+- Rewrote the German and English home pages: problem, approach and request first; shorter sentences, fewer links, a German main heading on the German page, and limitations collected in one section.
+- Added bilingual templates for handovers and for recording interruptions, based on the existing methodology and measurement plan. No completed logs or measurements are included.
+- Clarified that the EUR 260 target does not budget for the additional AI subscription included in the baseline since 1 January 2027. Amounts and license scope unchanged.
