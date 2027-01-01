@@ -1,21 +1,42 @@
-# Projektvorstellung — Deutsch
+# LautFunk kurz vorgestellt
 
-[Startseite](../README.de.md) · [English](overview-en.md) · [Projektportfolio](projects.de.md) · [Finanzierungsbedarf](sponsorship.md#deutsch)
+[Startseite](../README.de.md) · [English](overview-en.md) · [Kooperationspaket](partner-pilot-de.md) · [Finanzierung](sponsorship.de.md)
 
-Die LautFunk AI-Assisted Development & Accessibility Initiative untersucht anbieterunabhängig, wie KI-gestützte Softwareentwicklung kognitive Barrieren verringern und selbstbestimmte digitale Teilhabe unterstützen kann. LautFunk ist eine unabhängige Medien- und Technologieinitiative.
+Wir sind Sascha und Sarah. Seit 2018 veröffentlichen wir einen Blog und Podcasts. Sascha entwickelt die Technik dafür mit Hilfe von KI.
 
-**Das Medienprojekt:** Der [LautFunk-Blog und die Podcasts](https://lautfunk.uber.space/) bilden die Grundlage der Initiative. Analytische Texte und unabhängige Gespräche verbinden Psychologie, gesellschaftliche und philosophische Fragen, Medienkritik, digitales Leben und Technik. Der [Probe Podcast](https://lautfunk.uber.space/probepodcast/) widmet sich Musikproduktion, Audiotechnik und kreativer Praxis. Barrierearme redaktionelle und technische Arbeitsabläufe tragen dazu bei, dieses vielfältige öffentliche Angebot aufrechtzuerhalten.
+**Wir suchen** KI-Zugang für sechs Monate. **Partner erhalten** jeden Monat Rückmeldung aus echter Arbeit und am Ende einen ehrlichen Abschlussbericht.
 
-**Die Herausforderung:** Eine Erklärung im Chat ersetzt nicht immer die praktische Bedienung eines Terminals, die Auswertung von Testergebnissen oder die Interaktion mit einer Weboberfläche. Manuelle Übertragung, Kontextwechsel und unterbrochene Nutzung können zusätzliche Belastungen darstellen. Entscheidend ist die tatsächlich nutzbare Arbeitszeit, nicht allein das nominelle Kontingentfenster.
+## Was wir herausfinden wollen
 
-**Unser Ansatz:** menschliche Freigaben, versionierte Anweisungen, reproduzierbare Tests, isolierte synthetische Beispiele und klare Sicherheitsgrenzen. Technische Korrektheit, Verständlichkeit, Bedienaufwand, Wiederaufnahme nach Unterbrechungen und Kosten werden getrennt betrachtet. Private Projekte und persönliche Daten bleiben geschützt.
+KI kann Hürden beim Schreiben, Planen und Programmieren abbauen. Aber nur, wenn sie verlässlich da ist. Endet das Kontingent mitten in einer Aufgabe, muss Sascha später alles neu zusammensuchen.
 
-LautFunk arbeitet auch journalistisch-redaktionell. Sascha und Sarah sind beide als Redakteure für das Nachrichtenmagazin TALNEWS tätig, das LautFunk auf seiner [Teamseite](https://www.talnews.de/team6f56e549) aufführt. Sascha ist für die journalistisch-redaktionellen Angebote von LautFunk verantwortlich und laut [Impressum](https://lautfunk.uber.space/impressum/) ordentliches Mitglied im Deutschen Verband der Pressejournalisten (DVPJ). Sascha besitzt einen Presseausweis, Sarah einen Redaktionsausweis (Angaben der Betreiber). Daraus folgt keine Vertretungsbefugnis für TALNEWS. Die redaktionelle Unabhängigkeit bleibt gewahrt; Unterstützung begründet keinen Anspruch auf Berichterstattung oder positive Bewertungen.
+Wir untersuchen deshalb:
 
-**Zusammenarbeit:** Wir suchen fachlichen Austausch, freiwillige Barrierefreiheitsforschung, strukturiertes Produktfeedback und mögliche Unterstützung durch gesponserte Entwicklungszugänge oder Nutzungsguthaben. Es besteht keine bestätigte Förderung oder Forschungskooperation; medizinische Wirksamkeit wird nicht behauptet. Redaktionelle Unabhängigkeit bleibt erhalten.
+- Wie viel Arbeitszeit lässt sich wirklich nutzen?
+- Wie gelingt der Wiedereinstieg nach einer Unterbrechung?
+- Wann hilft ein Rat im Chat, und wann muss die KI ein Programm selbst bedienen können?
 
-**Konkreter Bedarf:** Der aktuelle Mindestbedarf von 80 € monatlich reicht nur für die Grundversorgung; das angestrebte erste Finanzierungsziel beträgt 260 € monatlich (3.120 € jährlich), einschließlich leistungsfähigerer KI-Zugänge und einer technischen Reserve. Sachleistungen und gleichwertige gesponserte Zugänge können helfen. [Budget und Preisreferenzen](sponsorship.md#deutsch).
+## Was wir mitbringen
 
-**Was bereits gezeigt wurde:** Der [siebentägige Assistenz-Praxistest](assistant-pilot-2026-12.md#deutsch) dokumentiert nützliche interaktive Assistenz und offene Grenzen des unbeaufsichtigten Betriebs. Ein kontrollierter Modellvergleich ist noch nicht erfolgt.
+- **Echte Arbeit:** Redaktion, Podcast-Produktion und eigene Software statt erfundener Vorführungen.
+- **Ein eigenes Werkzeug:** Das [Podcast Studio](podcast-studio.de.md) verbindet REAPER und Ultraschall mit einer KI.
+- **Erste Erfahrungen:** Ein [siebentägiger Praxistest](assistant-pilot-2026-12.de.md) zeigt, was im Alltag half und was nicht.
+- **Offenheit:** Wir berichten auch über Fehler und Grenzen.
 
-Siehe [Benchmark DE](benchmark.de.md), [Fahrplan](roadmap.de.md) und [Kooperation DE](collaboration.md#deutsch). Kontakt: [LautFunk-Kontakt](https://lautfunk.uber.space/impressum/).
+## Was wir brauchen
+
+Unser Grundbedarf liegt bei 80 € im Monat. Für kontinuierliche Entwicklung brauchen wir 260 € im Monat. Gesponserter Zugang kann diesen Betrag senken. [So setzt er sich zusammen](sponsorship.de.md)
+
+## Wer wir sind
+
+Im [Blog und in den Podcasts](https://lautfunk.uber.space/) geht es um Psychologie, Gesellschaft, Philosophie, Medienkritik, digitales Leben und Technik. Der [Probe Podcast](https://lautfunk.uber.space/probepodcast/) widmet sich Musikproduktion und Audiotechnik.
+
+Wir arbeiten beide auch als Redakteure für das Nachrichtenmagazin TALNEWS, das LautFunk auf seiner [Teamseite](https://www.talnews.de/team6f56e549) nennt. LautFunk handelt unabhängig davon.
+
+Sascha ist für die redaktionellen Angebote von LautFunk verantwortlich. Er ist laut [Impressum](https://lautfunk.uber.space/impressum/) ordentliches Mitglied im Deutschen Verband der Pressejournalisten (DVPJ). Nach eigenen Angaben hat Sascha einen Presseausweis und Sarah einen Redaktionsausweis.
+
+## Kontakt
+
+[info@lautfunk.de](mailto:info@lautfunk.de), Betreff zum Beispiel „LautFunk Accessibility – Kooperation“
+
+Was wir ausdrücklich nicht versprechen, steht unter [Was wir nicht behaupten](../README.de.md#was-wir-nicht-behaupten).

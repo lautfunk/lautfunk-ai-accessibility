@@ -67,7 +67,7 @@ The [roadmap](docs/roadmap.md) sets out the conditions for each step.
 | Baseline: existing services and AI subscriptions | €80 | €960 |
 | **Funding target: enough AI access for continuous development** | **€260** | **€3,120** |
 
-In the funding target, larger AI plans replace the current subscriptions. If a current subscription is kept as well, the need increases. [Full breakdown and price sources](docs/sponsorship.md#desired-sustainable-funding-level-planning-target-24-december-2026)
+In the funding target, larger AI plans replace the current subscriptions. If a current subscription is kept as well, the need increases. [Full breakdown and price sources](docs/sponsorship.md#funding-target)
 
 **How you can help:**
 

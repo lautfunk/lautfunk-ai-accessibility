@@ -1,27 +1,19 @@
-# Engineering case studies — initial portfolio
-[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch) · [Projects](projects.md) · [Benchmark](benchmark.md)
+# Examples from our projects
 
-These are non-sensitive engineering summaries, not comparative AI evaluations. Project stages reflect documented development evidence, not a fresh production audit.
+<a name="deutsch"></a>
+[Home](../README.md) · [Deutsch](case-studies.de.md) · [Project portfolio](projects.md) · [Test protocol](benchmark.md)
 
-| Case | Engineering problem and approach | Evidence boundary | Proposed synthetic demonstration |
-|---|---|---|---|
-| SFG | Reliable podcast delivery with validated static snapshots, preserving feed identities and media references | Existing deployment and next-version offline tests documented; new operational acceptance is separate | A valid feed and malformed replacement; reject the replacement and retain last-good feed |
-| LIC | Monitoring and recoverable backups; staged validation, constrained access, deterministic recovery and explicit human approval | Existing version in use; synthetic backup and recovery tests documented, operational acceptance separate | Reject a corrupt manifest and preserve an existing generation; recover only after approval |
-| LCC | Human-controlled live chat moderation, with optional AI assistance | Release-candidate development documentation; no claim of live acceptance | Classify synthetic messages and route uncertain cases to human review |
-| LBE | Audio/video scheduling and playout; separate design and operational gates | Documented concept and design freeze; implementation not claimed | Validate a fictitious schedule with conflicts and a fallback |
-| LogBook | Internal editorial work, deliberate release of selected material and recoverable operation | Internal editorial workflows exercised; operational and controlled-export acceptance remain separate | Prepare a fictional draft and test that an unapproved version cannot be exported |
-| Editorial workflow | Versioned guidelines, human review and continuity across writing tasks | Established workflow; no claim of quantified accessibility gain | Resume a synthetic editing task using a short handover |
+These examples show the kind of tasks we face. Each comes with an idea for a test task using invented data. The test tasks have not been built yet.
 
-For each case, compare guidance-only and scoped execution on equivalent fixtures, document human interventions and interruption recovery, and require objective tests. No private code, repository links, logs, personal data or production credentials are included. The sample tasks are proposed, not implemented or measured.
+| Project | What it is about | Idea for a test task |
+| --- | --- | --- |
+| Static Feed Gateway | Delivering podcast feeds reliably | A feed is faulty. The AI rejects it and keeps the last valid version. |
+| Infrastructure Center | Monitoring services, backing up and restoring data | A backup is damaged. The AI notices and protects the existing state. |
+| Control Center | Moderating live chat under human supervision | The AI sorts invented messages and passes unclear cases to a human. |
+| Broadcast Engine | Scheduling broadcasts, a concept so far | The schedule contains conflicts. The AI finds them. |
+| LogBook | Writing drafts and releasing them deliberately | A draft has not been approved. It must not be published. |
+| Editorial work | Editing texts according to fixed rules | An interrupted edit is resumed using a short handover. |
 
-## Deutsch
+Each task can be tested in two ways: once with the AI only giving advice, and once with it carrying out permitted steps itself.
 
-Die Fallstudien verdeutlichen den Zusammenhang zwischen der technischen Arbeit und praktischen Anforderungen des Medienprojekts. Sie beruhen auf dokumentierten Projektständen, nicht auf einem neuen Produktivaudit oder vergleichenden KI-Benchmark. 
-
-- **SFG:** Zuverlässige Feedauslieferung; synthetische Aufgabe: fehlerhaften Feed ablehnen, letzte gültige Fassung erhalten.
-- **LIC:** Monitoring, Sicherung und Wiederherstellung; synthetische Aufgabe: beschädigtes Manifest erkennen und vorhandenen Stand schützen.
-- **LCC:** Menschlich beaufsichtigte Moderation; synthetische Aufgabe: erfundene Nachrichten einordnen und unklare Fälle eskalieren.
-- **LBE:** Geplante Sendeorganisation; synthetische Aufgabe: fiktiven Programmplan auf Konflikte prüfen.
-- **LogBook und Redaktion:** Interne Entwürfe und kontrollierte Freigaben; synthetische Aufgabe: fiktiven Entwurf bearbeiten, Freigabegrenzen erhalten und eine unterbrochene Arbeit wiederaufnehmen.
-
-Die Beispiele sind Vorschläge, keine neu implementierten oder vermessenen Tests. Reife und offene Abnahmen: [Projektportfolio](projects.de.md). Methodische Anforderungen: [Benchmark](benchmark.de.md).
+The [project portfolio](projects.md) shows how far each project has come.

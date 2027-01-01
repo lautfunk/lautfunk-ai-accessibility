@@ -1,47 +1,37 @@
-# Human-led engineering methodology
+# How we work with AI
 
-[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch) · [Accessibility](accessibility.md) · [Practical pilot](assistant-pilot-2026-12.md)
+<a name="deutsch"></a>
+[Home](../README.md) · [Deutsch](methodology.de.md) · [Handover template](../templates/handover.md) · [Test protocol](benchmark.md)
 
-## Workflow
+A human sets the goal, checks the result and decides. The AI supports the work in between.
 
-1. A human maintainer defines the goal, constraints and acceptance criteria.
-2. The AI assistant reads the relevant versioned project instructions and current state.
-3. Work is divided into small, reviewable changes with explicit scope.
-4. Changes are checked using appropriate tests, review and reproducible evidence.
-5. The maintainer reviews the result and authorizes any operational change.
-6. Decisions, limitations and next steps are documented for continuity.
+## The workflow
 
-Git repositories serve as versioned references; they do not grant any provider access by themselves. Private repositories, credentials, operational systems and sensitive data require separate, limited authorization.
+1. **Set the goal.** Sascha describes what should work in the end and what must not change.
+2. **Read the current state.** The AI reads the valid instructions and the current state. What has already been verified is not repeated.
+3. **Work in small steps.** Every change is manageable and clearly limited.
+4. **Check straight away.** Tests show whether the change works. If the result is unclear, we stop instead of repeating blindly.
+5. **Approve.** Before anything changes in running services, a human decides.
+6. **Write a handover.** We record the state, open points and next step.
 
-## Provider-neutral evaluation
+## How we protect our systems
 
-We aim to compare tools on equivalent, non-sensitive tasks rather than assume that one model is universally best. Potential evaluation measures include:
+- The AI only gets the permissions it needs for the task.
+- We try new things separately from running services.
+- We keep a way back to the previous state.
+- Public examples use invented data.
 
-- Task completion and correctness against acceptance criteria.
-- Human review effort, retries and recovery from interruptions.
-- Quality of explanations and accessibility of the interface.
-- Test reproducibility, security boundaries and context continuity.
-- Time, usage allowances and cost, where measured comparably.
+Being able to read these documents does not give anyone access to private projects.
 
-Record tool and model versions, relevant settings, baseline and task scope. Separate measured results from estimates; avoid publishing sensitive prompts or proprietary source. No comparison results are claimed at this initial stage.
+## How we compare tools
 
-## Security and verification
+All tools get equivalent tasks without private data. We assess separately:
 
-AI assistance is not a substitute for human authorization or independent tests. Use least privilege, isolate experiments, preserve rollback options and avoid uncontrolled production actions. Prefer synthetic fixtures for public examples. Document uncertainty and unsuccessful attempts as well as successes.
+- Is the result correct?
+- Is the explanation clear?
+- How much does a person still have to do?
+- How easy is it to resume?
+- How reliable and safe is the tool?
+- What does it cost?
 
-## Deutsch
-
-### Menschlich gesteuerter Arbeitsablauf
-
-1. Ziel, Grenzen und überprüfbare Abnahmekriterien festlegen.
-2. Aktuellen Stand und vorhandene Arbeitsanweisungen lesen; frühere gültige Nachweise wiederverwenden.
-3. Kleine, klar abgegrenzte Arbeitspakete umsetzen und unmittelbar prüfen.
-4. Ergebnisse, Fehler und Unsicherheiten dokumentieren. Unklaren Ausgang nicht durch blinde Wiederholung verschärfen.
-5. Menschliche Prüfung und Freigabe vor betrieblichen Änderungen.
-6. Versionierten Zwischenstand und nächste Schritte für eine kontrollierte Wiederaufnahme festhalten.
-
-### Wie vergleichen wir Werkzeuge?
-
-Gleiche nicht sensible Aufgaben, vergleichbarer Prüfrahmen und nachvollziehbare Ergebnisse statt bloßer Anbieter- oder Modellranglisten. Korrektheit, Verständlichkeit, menschlicher Bedienaufwand, Wiederanlauf, Zuverlässigkeit, Sicherheit und Kosten getrennt bewerten. Fehlende Messwerte bleiben unbekannt. Die [Benchmark-Methodik](benchmark.de.md) konkretisiert die geplante Evaluation; der [Assistenz-Praxistest](assistant-pilot-2026-12.md#deutsch) ist eine qualitative Beobachtung, keine kontrollierte Vergleichsmessung.
-
-Private Repositories oder Systeme werden nicht durch Lektüre der Dokumentation freigegeben. Minimale notwendige Rechte, isolierte Testdaten und menschliche Kontrolle bleiben Voraussetzung.
+We also record failed attempts, along with tool versions and settings. Details are in the [test protocol](benchmark.md).

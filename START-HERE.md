@@ -6,28 +6,26 @@
 
 LautFunk explores how dependable AI assistance can reduce cognitive barriers in media and development work. See the [home page](README.md) for the introduction, support needs and contact.
 
-**Language:** English documents and English sections are linked directly.
-
 ## Project and editorial work
 
 | Document | Language | Description |
 | --- | --- | --- |
 | [Project brief](docs/overview-en.md) | EN | Concise introduction for prospective partners. |
-| [Project portfolio](docs/projects.md) | EN | Media work, technical projects and their maturity. |
-| [Roadmap](docs/roadmap.md) | EN | Development phases, prerequisites and acceptance criteria. |
+| [Project portfolio](docs/projects.md) | EN | What we publish and develop, with status. |
+| [Roadmap](docs/roadmap.md) | EN | The next steps and when they are done. |
 
 ## Accessibility and research
 
 | Document | Language | Description |
 | --- | --- | --- |
-| [Cognitive accessibility](docs/accessibility.md) | EN section | Practical barriers and possible assistance. |
-| [Human-led engineering methodology](docs/methodology.md) | EN section | Human approvals, testing and reproducible handovers. |
+| [Cognitive accessibility](docs/accessibility.md) | EN | Practical barriers and possible assistance. |
+| [How we work with AI](docs/methodology.md) | EN | Human approvals, testing and reproducible handovers. |
 | [Podcast Studio](docs/podcast-studio.md) | EN | Our own tool for REAPER and Ultraschall with an MCP server: status and limits. |
 | [Handover template](templates/handover.md) | EN | Record a verified checkpoint and resume later. |
 | [Interruption log](templates/interruption-log.md) | EN | Template for recording actual work interruptions. |
-| [Practical assistant pilot](docs/assistant-pilot-2026-12.md) | EN section | Seven-day findings and continuity measurement plan. |
-| [Research questions](docs/research-questions.md) | EN section | Open questions on interaction, access and participation. |
-| [Engineering case studies](docs/case-studies.md) | EN + DE summary | Portfolio examples and proposed isolated test tasks. |
+| [Practical assistant pilot](docs/assistant-pilot-2026-12.md) | EN | Seven-day findings and continuity measurement plan. |
+| [Research questions](docs/research-questions.md) | EN | Open questions on interaction, access and participation. |
+| [Examples from our projects](docs/case-studies.md) | EN | Ideas for test tasks from our projects. |
 
 ## Benchmark and evidence
 
@@ -42,14 +40,15 @@ LautFunk explores how dependable AI assistance can reduce cognitive barriers in 
 
 | Document | Language | Description |
 | --- | --- | --- |
-| [Collaboration opportunities](docs/collaboration.md) | EN section | Opportunities for technical dialogue and collaboration. |
-| [Funding needs](docs/sponsorship.md) | EN section | Baseline, planning target, breakdown and price sources. |
+| [Collaboration opportunities](docs/collaboration.md) | EN | Opportunities for technical dialogue and collaboration. |
+| [Funding needs](docs/sponsorship.md) | EN | Baseline, planning target, breakdown and price sources. |
 | [Proposed partnership pilot](docs/partner-pilot-en.md) | EN | Proposed six-month pilot, feedback and final report. |
 
 ## Contribution and transparency
 
 | Document | Language | Description |
 | --- | --- | --- |
+| [How we write](docs/writing-guide.md) | EN | Writing rules for all public texts. |
 | [Contributor guidelines](AGENTS.md) | EN | Work rules, approval boundaries and privacy. |
-| [Licensing](docs/licensing.md) | EN section | What may be used under which license. |
+| [Licensing](docs/licensing.md) | EN | What may be used under which license. |
 | [Changelog](CHANGELOG.md) | EN | Chronological overview of material documentation and project changes. |

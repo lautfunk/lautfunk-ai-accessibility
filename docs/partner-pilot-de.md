@@ -1,36 +1,49 @@
-# Vorgeschlagene sechsmonatige Pilotkooperation
+# Sechs Monate zusammenarbeiten: unser Vorschlag
 
-[Startseite](../README.de.md) · [English](partner-pilot-en.md) · [Finanzierung](sponsorship.md#deutsch) · [Praxisergebnisse](assistant-pilot-2026-12.md#deutsch)
+[Startseite](../README.de.md) · [English](partner-pilot-en.md) · [LautFunk kurz vorgestellt](overview-de.md) · [Finanzierung](sponsorship.de.md)
 
-## Ziel
+Sie geben uns für sechs Monate Zugang zu leistungsfähiger KI. Wir nutzen ihn für echte Entwicklung und Redaktion und berichten Ihnen regelmäßig, was funktioniert und was nicht.
 
-Untersuchen, wie ein verlässlicher Zugang zu leistungsfähiger KI den realen, menschlich gesteuerten Entwicklungs- und Redaktionsalltag bei LautFunk unterstützen kann. Dokumentiert werden Erfolge ebenso wie Grenzen bei Zugang, Arbeitskontinuität, Korrektheit und Integration. Dies ist ein vorgeschlagenes technisches Kooperationsangebot, keine medizinische Studie, kein Vertrag und kein Versprechen redaktioneller Berichterstattung.
+## Was Sie bekommen
+
+![Ablauf: erste 30 Tage, monatliche Rückmeldung, Zwischenstand um Monat drei, Abschlussbericht nach sechs Monaten. Einzelheiten stehen in der Tabelle darunter.](../assets/diagrams/partner-pilot-de.svg)
+
+| Wann | Was wir liefern |
+| --- | --- |
+| Erste 30 Tage | Wir klären den Umfang, beschreiben unsere Ausgangslage und geben erste Rückmeldung zu Zugang, Hürden und Verhalten des Werkzeugs. |
+| Jeden Monat | Einen kurzen Bericht mit Beispielaufgaben, Ergebnissen, Fehlern und Unterbrechungen. |
+| Nach etwa drei Monaten | Einen Zwischenstand. Änderungen vereinbaren wir gemeinsam. |
+| Nach sechs Monaten | Einen Abschlussbericht mit Erfolgen, Grenzen, Fehlern und Empfehlungen. Danach sprechen wir über eine mögliche Fortsetzung. |
 
 ## Was wir suchen
 
-Einen sechsmonatigen, nicht exklusiven gesponserten KI-Zugang, ein Nutzungskontingent oder gleichwertige Leistungen, die für die laufende Entwicklung und Redaktion geeignet sind. Technik- und Hardwarepartner können alternativ Testgeräte, Rechenleistung, Infrastrukturunterstützung oder fachlichen Austausch anbieten. Der [Projektetat](sponsorship.md#deutsch) beschreibt den Gesamtbedarf, nicht eine Forderung an einen einzelnen Partner.
+- ein gesponsertes Abo, ein Kontingent oder Guthaben für regelmäßige Arbeit
+- oder Leihgeräte, Rechenleistung, Infrastruktur und fachlichen Austausch
 
-Umfang, Nutzungslimits, Kosten, Datenschutz, Verantwortlichkeiten und Dauer werden vor Beginn gesondert vereinbart. Keine zusätzlichen kostenpflichtigen Nutzungsguthaben oder Rechte aus dem Vorschlag ableiten.
+Der Zugang muss nicht exklusiv sein. Sie müssen auch nicht unseren [gesamten Bedarf](sponsorship.de.md) tragen.
 
-## Vorgeschlagene Ergebnisse
+## Was wir beobachten
 
-![Vorgeschlagener Pilot: erste 30 Tage, monatliche Rückmeldungen, Zwischenstand um Monat drei, Abschlussbericht nach sechs Monaten.](../assets/diagrams/partner-pilot-de.svg)
+- ob Ergebnisse stimmen
+- wie oft die Arbeit unterbrochen wird und welche Aufgaben das trifft
+- wie aufwendig der Wiedereinstieg ist
+- wie viele Handgriffe ein Mensch noch braucht
 
-| Zeitpunkt ab gesondert vereinbartem Beginn | Vorgeschlagene Leistung |
-| --- | --- |
-| Erste 30 Tage | Umfang und relevante Arbeitsabläufe klären, soweit praktikabel Ausgangslage erfassen; erstes strukturiertes Feedback zu Zugang, Hürden und Werkzeugverhalten. |
-| Monatlich | Kurzes nicht sensibles Feedback: Beispielaufgaben, Ergebnisse, Fehler, dokumentierte Unterbrechungen und Wiederaufnahme; unbekannte Werte nicht als null ausgeben. |
-| Nach etwa drei Monaten | Zwischenstand und Grenzen mit dem vereinbarten Umfang abgleichen; Änderungen nur in beiderseitiger Abstimmung. |
-| Nach sechs Monaten | Abschlussbericht mit belegten Erfolgen, Grenzen, Fehlern, offenen Bedarfen und Empfehlungen. Gemeinsam über eine mögliche Fortsetzung sprechen. |
+Persönliche Eindrücke und gemessene Werte trennen wir. Fehlt ein Wert, schreiben wir „unbekannt“. Mehr dazu im [Messkonzept](assistant-pilot-2026-12.de.md#messung).
 
-## Auswertung und Schutzgrenzen
+## Worauf Sie sich verlassen können
 
-- Aus regulärer Arbeit, vereinbarten nicht sensiblen Beispielen und unabhängigen Tests lernen. Keine absichtliche Kontingentausschöpfung, unnötigen kostenpflichtigen Aufgaben oder Offenlegung von Produktivsystemen.
-- Unterbrechungen, betroffene Aufgaben, Wiederanlaufzeiten soweit erfasst, manuelle Bedienhandlungen und Korrektheit beobachten. Subjektive Erfahrung getrennt von objektiven Prüfungen halten. Fehlende Daten bleiben unbekannt.
-- Vereinbarte Teilergebnisse und Berichte prüfen, keine bestimmte Anzahl fertiggestellter Softwareprojekte oder garantierte Verbesserung eines Modells versprechen.
-- Nur gesondert freigegebene Materialien weitergeben oder veröffentlichen. Keine vertrauliche Korrespondenz, identifizierenden Rohlogs, persönlichen Gesundheitsdaten oder privaten Quelltexte.
-- Redaktionelle Unabhängigkeit bleibt unverhandelbar: keine positive Bewertung, Berichterstattung, Exklusivität, beeinflussten Schlussfolgerungen oder uneingeschränkten Zugriffe als Gegenleistung.
+- Wir schöpfen Kontingente nicht absichtlich aus und verursachen keine unnötigen Kosten.
+- Wir veröffentlichen nur, was vorher freigegeben wurde.
+- Private Nachrichten, Gesundheitsdaten, Namen in Protokollen und privater Code bleiben privat.
+- Wir berichten unabhängig. Eine gute Bewertung oder Berichterstattung gehört nicht zum Angebot.
 
-[Messung der Arbeitskontinuität](assistant-pilot-2026-12.md#messung-der-arbeitskontinuität) · [Benchmark-Protokoll](benchmark.de.md)
+Wir versprechen keine bestimmte Anzahl fertiger Programme und keine Verbesserung eines KI-Modells.
 
-**Kontakt:** [info@lautfunk.de](mailto:info@lautfunk.de) (*LautFunk Accessibility – Kooperation*) · [Öffentliche Kontaktseite](https://lautfunk.uber.space/impressum/). Vertrauliche Informationen gehören nicht in öffentliche GitHub Issues.
+## So geht es weiter
+
+1. Sie schreiben uns an [info@lautfunk.de](mailto:info@lautfunk.de), Betreff zum Beispiel „LautFunk Accessibility – Kooperation“.
+2. Wir klären gemeinsam Umfang, Nutzungsgrenzen, Kosten, Datenschutz und Dauer.
+3. Erst mit einer eigenen Vereinbarung beginnt die Zusammenarbeit. Diese Seite ist ein Vorschlag und kein Vertrag.
+
+Bitte schicken Sie Vertrauliches nicht über die öffentlichen GitHub Issues.

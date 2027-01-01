@@ -1,6 +1,6 @@
 # Protokoll: Unterbrechungen
 
-[Startseite](../README.de.md) · [English](interruption-log.md) · [Messkonzept](../docs/assistant-pilot-2026-12.md#messung-der-arbeitskontinuität)
+[Startseite](../README.de.md) · [English](interruption-log.md) · [Messkonzept](../docs/assistant-pilot-2026-12.de.md#messung)
 
 Ein Eintrag pro tatsächlicher Unterbrechung. Den ersten Teil beim Abbruch ausfüllen, den zweiten beim Weitermachen.
 

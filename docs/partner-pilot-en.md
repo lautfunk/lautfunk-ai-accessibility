@@ -1,36 +1,49 @@
-# Proposed six-month collaboration pilot
+# Working together for six months: our proposal
 
-[Home](../README.md) · [Deutsch](partner-pilot-de.md) · [Funding](sponsorship.md) · [Evidence](assistant-pilot-2026-12.md)
+[Home](../README.md) · [Deutsch](partner-pilot-de.md) · [LautFunk in brief](overview-en.md) · [Funding](sponsorship.md)
 
-## Objective
+You give us access to capable AI for six months. We use it for real development and editorial work, and tell you regularly what works and what does not.
 
-Explore how sustained access to capable AI assistants supports practical, human-led software development and editorial work at LautFunk. Document both what works and where access, continuity, correctness or integration still fail. This is a proposed engineering collaboration, not a medical study, signed contract or offer of editorial coverage.
+## What you get
 
-## What we seek
+![Timeline: first 30 days, monthly feedback, interim review around month three, final report after six months. Details are in the table below.](../assets/diagrams/partner-pilot-en.svg)
 
-A six-month, non-exclusive sponsored subscription, usage allowance or equivalent access suitable for regular development and editorial work. A technical or hardware partner could instead offer evaluation equipment, compute, infrastructure support or expert advice. The [funding budget](sponsorship.md) describes the project's overall needs, not a fee owed by any single partner.
-
-Scope, usage limits, costs, privacy, responsibility and duration would be agreed before the start. No paid overages or new rights are implied.
-
-## Proposed deliverables
-
-![Proposed pilot: first 30 days, monthly feedback, midpoint review around month three and final report at six months.](../assets/diagrams/partner-pilot-en.svg)
-
-| When (relative to a separately agreed start) | Proposed deliverable |
+| When | What we deliver |
 | --- | --- |
-| First 30 days | Agree the scope, identify relevant workflows and capture a baseline where feasible; deliver initial structured feedback on access, barriers and tool behaviour. |
-| Each month | Concise non-sensitive feedback: example tasks, outcomes, errors, observed interruptions and recovery evidence; distinguish unknown measurements from zero. |
-| Around month 3 | Review progress and limitations against the agreed scope and adjust only by mutual agreement. |
-| At six months | Final report with documented successes, limitations, failures, open needs and recommendations. Discuss whether continuation makes sense. |
+| First 30 days | We agree the scope, describe our starting point and give first feedback on access, barriers and how the tool behaves. |
+| Every month | A short report with example tasks, results, errors and interruptions. |
+| After about three months | An interim review. We agree any changes together. |
+| After six months | A final report with successes, limits, failures and recommendations. Then we discuss whether to continue. |
 
-## Evaluation and safeguards
+## What we are looking for
 
-- Use existing routine work, agreed non-sensitive examples and independent tests. Do not deliberately exhaust quotas, initiate unnecessary paid work or expose production systems.
-- Observe interruptions, affected tasks, actual recovery time where recorded, manual interactions and correctness. Keep subjective experience separate from objective checks. Where data is missing, report unknown.
-- Review scoped milestones and deliverables, not a guaranteed quantity of completed software or a guaranteed model-performance improvement.
-- Publish or share only separately cleared material. No raw private correspondence, identifying logs, personal health information or private code.
-- Editorial independence is non-negotiable: no favourable review, coverage, exclusivity, sponsorship of conclusions or unrestricted access in return for support.
+- a sponsored subscription, allowance or credits for regular work
+- or equipment loans, computing power, infrastructure and expert advice
 
-[Evidence and continuity measurement](assistant-pilot-2026-12.md#continuity-measurement) · [Benchmark protocol](benchmark.md)
+Access does not have to be exclusive. Nor do you have to cover [everything we need](sponsorship.md).
 
-**Contact:** [info@lautfunk.de](mailto:info@lautfunk.de) (*LautFunk Accessibility – Collaboration*) · [Public contact page](https://lautfunk.uber.space/impressum/). Please do not send confidential material via public GitHub Issues.
+## What we observe
+
+- whether results are correct
+- how often work is interrupted and which tasks are affected
+- how much effort it takes to resume
+- how many manual steps a human still needs
+
+We keep personal impressions and measured values apart. If a value is missing, we write “unknown”. See the [measurement plan](assistant-pilot-2026-12.md#measurement) for more.
+
+## What you can rely on
+
+- We do not use up quotas on purpose or cause unnecessary costs.
+- We only publish what has been cleared beforehand.
+- Private messages, health data, names in logs and private code stay private.
+- We report independently. Favourable reviews or coverage are not part of the offer.
+
+We do not promise a certain number of finished programs or an improvement to any AI model.
+
+## Next steps
+
+1. Write to us at [info@lautfunk.de](mailto:info@lautfunk.de), with a subject such as “LautFunk Accessibility – Collaboration”.
+2. Together we settle scope, usage limits, costs, privacy and duration.
+3. Work only starts once there is a separate agreement. This page is a proposal, not a contract.
+
+Please do not send confidential information through the public GitHub Issues.

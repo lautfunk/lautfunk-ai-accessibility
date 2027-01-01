@@ -103,3 +103,10 @@
 
 - With maintainer approval, licensed LautFunk's own texts and diagrams under CC BY 4.0 and the files in `templates/` under CC0 1.0. The existing MIT license for the synthetic status demo is unchanged.
 - The blog, podcasts, Podcast Studio, all other projects, the LautFunk name and logo, and third-party content are not covered.
+
+## 2027-01-01 — Plain language and separate language pages (develop)
+
+- Rewrote the partner, funding, collaboration, accessibility, methodology, pilot, roadmap, research, portfolio, case-study and German benchmark pages in plain language, with benefit and request first.
+- Split the mixed pages into separate German (`.de.md`) and English files. Existing English paths remain and link to the German versions.
+- Collected repeated disclaimers on the home pages and added bilingual writing rules.
+- No change to amounts, results, test rules, licenses or project status.

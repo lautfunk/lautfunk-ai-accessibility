@@ -1,6 +1,6 @@
 # Log: interruptions
 
-[Home](../README.md) · [Deutsch](interruption-log.de.md) · [Measurement plan](../docs/assistant-pilot-2026-12.md#continuity-measurement)
+[Home](../README.md) · [Deutsch](interruption-log.de.md) · [Measurement plan](../docs/assistant-pilot-2026-12.md#measurement)
 
 One entry per actual interruption. Fill in the first part when work stops and the second when it resumes.
 

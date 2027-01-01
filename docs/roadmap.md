@@ -1,18 +1,16 @@
 # Roadmap
 
-[Home](../README.md) · [Deutsch](roadmap.de.md) · [Portfolio](projects.md) · [Benchmark](benchmark.md)
+[Home](../README.md) · [Deutsch](roadmap.de.md) · [Project portfolio](projects.md) · [Test protocol](benchmark.md)
 
-These phases describe the public accessibility initiative, not a deployment schedule or a promise to complete every private LautFunk project. Development is conditional on available resources, suitable evidence and scoped human approval.
+This is where the initiative is heading. We do not give dates, because the pace depends on time and available AI access.
 
-| Phase | Current state | Next step and acceptance criterion |
-| --- | --- | --- |
-| R0 – Public profile and governance | Initial documentation complete | Maintain a usable public index, clear privacy boundaries, and a consistent account of evidence and plans. |
-| R1 – Protocol and reference example | Initial materials; [T01 reference validation PASS](t01-reference-validation.md), no model measurement | Preserve the tested fixture, version and independent test evidence. A reference-software pass is not model acceptance. |
-| R2 – Comparable test tasks | Planned | When approved resources are available, prepare the remaining isolated fixtures and independent checks before any comparative run. |
-| R3 – Controlled comparison | Planned; no scores | Only after fixtures and evaluation rules are ready: comparable attempts, documented interruptions, comparable scope and raw cleared measurements. Report incomplete runs rather than impute values. |
-| R4 – Feedback and reproducible public examples | Planned | Compile scoped findings, limitations and failures; clear non-sensitive example material and report missing evidence. |
-| R5 – Broader collaboration | Conditional | A separately agreed scope, partner, permissions, privacy/consent process and review precede any research involving others. |
+| Step | Status | What happens next | Done when … |
+| --- | --- | --- | --- |
+| 1. Introduce the project | Foundation in place | We keep the texts up to date and easy to understand. | plans and results are clearly separated. |
+| 2. First test example | [Software checked](t01-reference-validation.md), no AI model yet | We preserve the example, version and test result. | others can repeat the check. |
+| 3. More test tasks | Planned | We prepare the five missing tasks. | each task has an independent check. |
+| 4. Compare AI tools | Planned | We test under equal conditions and note every interruption. | comparable measurements exist. We do not fill in missing values. |
+| 5. Publish results | Planned | We summarise successes, limits and failures. | others can follow the examples. |
+| 6. Research with other people | Open | For this we need partners and clear rules on consent and privacy. | a separate agreement is in place. |
 
-The [seven-day assistant pilot](assistant-pilot-2026-12.md) supplements these phases with qualitative operational evidence; it does not complete R2–R4. The [proposed six-month partnership pilot](partner-pilot-en.md) is a possible support and feedback arrangement, not a schedule already committed to.
-
-No deadlines, spending or production access are authorized by this roadmap. Existing development priorities remain unchanged. Sponsors have no editorial or evaluation control.
+Our [practical pilot](assistant-pilot-2026-12.md) provides first experience. It does not replace steps 3 to 5.

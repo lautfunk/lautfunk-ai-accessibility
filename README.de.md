@@ -44,7 +44,7 @@ Ein Mensch prüft und entscheidet.
 
 - **Medien:** [Blog und Podcasts](https://lautfunk.uber.space/) zu Psychologie, Gesellschaft, Philosophie, Medienkritik und Technik. Im [Probe Podcast](https://lautfunk.uber.space/probepodcast/) geht es um Musikproduktion und Audiotechnik.
 - **Software:** [REAPER FX Plugins](https://github.com/lautfunk/Reaper-FX-Plugins) und unser [Fork der Podlove Publisher Templates](https://github.com/lautfunk/podlove-publisher-templates). Mehr im [Projektportfolio](docs/projects.de.md).
-- **Praxistest im Dezember 2026:** Sieben Tage, vier Arbeitsbereiche. Die Hilfe im Dialog hat im geprüften Umfang funktioniert. Ein zuverlässiger Betrieb ohne Aufsicht ist nicht nachgewiesen. [Zum Praxistest](docs/assistant-pilot-2026-12.md#deutsch)
+- **Praxistest im Dezember 2026:** Sieben Tage, vier Arbeitsbereiche. Die Hilfe im Dialog hat im geprüften Umfang funktioniert. Ein zuverlässiger Betrieb ohne Aufsicht ist nicht nachgewiesen. [Zum Praxistest](docs/assistant-pilot-2026-12.de.md)
 
 ## Nächste Schritte
 
@@ -63,7 +63,7 @@ Der [Fahrplan](docs/roadmap.de.md) nennt die Bedingungen für jeden Schritt.
 | Grundbedarf: bestehende Dienste und KI-Abos | 80 € | 960 € |
 | **Finanzierungsziel: genug KI-Zugang für kontinuierliche Entwicklung** | **260 €** | **3.120 €** |
 
-Im Finanzierungsziel ersetzen größere KI-Tarife die bisherigen Abos. Bleibt ein bisheriges Abo zusätzlich bestehen, steigt der Bedarf. [Alle Posten und Preisquellen](docs/sponsorship.md#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026)
+Im Finanzierungsziel ersetzen größere KI-Tarife die bisherigen Abos. Bleibt ein bisheriges Abo zusätzlich bestehen, steigt der Bedarf. [Alle Posten und Preisquellen](docs/sponsorship.de.md#finanzierungsziel)
 
 **So können Sie helfen:**
 
@@ -93,7 +93,7 @@ Sascha und Sarah arbeiten auch als Redakteure für [TALNEWS](https://www.talnews
 
 ## Lizenz
 
-Texte und Diagramme: [CC BY 4.0](LICENSE). Vorlagen: [CC0](templates/LICENSE). Code: [MIT](examples/status-demo/LICENSE). Blog, Podcasts, andere Projekte sowie Name und Logo sind nicht enthalten. [Einzelheiten](docs/licensing.md#deutsch)
+Texte und Diagramme: [CC BY 4.0](LICENSE). Vorlagen: [CC0](templates/LICENSE). Code: [MIT](examples/status-demo/LICENSE). Blog, Podcasts, andere Projekte sowie Name und Logo sind nicht enthalten. [Einzelheiten](docs/licensing.de.md)
 
 ---
 

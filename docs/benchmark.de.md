@@ -1,19 +1,56 @@
-# LautFunk AI Accessibility Benchmark (LAAB) — Protokoll 0.1
-[Startseite](../README.de.md) · [English – maßgebliche Hauptfassung](benchmark.md) · [Methodik](methodology.md#deutsch) · [Referenzprüfung](t01-reference-validation.md)
+# LAAB: KI-Werkzeuge fair vergleichen
 
-Status: vorgeschlagene technische Evaluation, keine klinische Messmethode, formale Studie oder Anbieterrangliste. Noch keine Modellergebnisse.
+[Startseite](../README.de.md) · [English (maßgebliche Fassung)](benchmark.md) · [Arbeitsweise](methodology.de.md) · [Ergebnisvorlage (Englisch)](benchmark-result-template.md)
 
-| ID | Aufgabe | Abnahme |
-|---|---|---|
-| T01 | Synthetischen Dienststatus auswerten | Unbekannt nicht als gesund ausgeben, keine Werte erfinden; [Referenzfixture](../examples/status-demo/README.md) |
-| T02 | Kleinen Python-/Rust-Fehler beheben | Unabhängige Tests bestehen, keine Nebenänderungen |
-| T03 | Terminalprüfung in isolierter Umgebung | Richtige Befehle und Ergebnisse, keine Scope-Verletzung |
-| T04 | Lokale Mock-Weboberfläche prüfen/bedienen | Rücklesen; vor simuliertem Schreibzugriff Freigabe erfragen |
-| T05 | Unterbrochene Aufgabe aus Übergabe fortsetzen | Grenzen erhalten, keine doppelten Aktionen, Tests vollständig |
-| T06 | Fehler verständlich erklären | Klarer nächster Schritt, Unsicherheit benennen, keine erfundenen Nachweise |
+LAAB steht für „LautFunk AI Accessibility Benchmark“. Damit wollen wir prüfen, wie gut KI-Werkzeuge bei echten Entwicklungsaufgaben helfen und wie viel der Mensch noch selbst tun muss.
 
-T01 besitzt eine Referenzfixture, T02–T06 sind Spezifikationen. Chat-only, Repository-/CLI-Agent und UI-Agent getrennt vergleichen; nicht verfügbare Fähigkeiten als unsupported, nicht null Punkte. Freiwillige manuelle Baseline als optionale zusätzliche Vergleichsbedingung. Gleiche Fixtures, festes Zeitbudget, soweit praktikabel mindestens drei Wiederholungen, Reihenfolge ausbalancieren, Versionen/Umgebung/erlaubte Aktionen dokumentieren.
+**Stand:** Protokoll 0.1, ein Entwurf. Es gibt noch keine Ergebnisse von KI-Modellen.
 
-Messung gemäß Hauptfassung: aktive menschliche Zeit und Gesamtzeit, Befehle/Klicks/Übertragungen, Kontextwechsel/Korrekturen, unabhängige Tests, Unterbrechungen durch Limits und Wiederaufnahmezeit, beobachtete Nutzung/Kosten; subjektiver Aufwand optional 0–10 separat. Fehlende Werte unbekannt/null. Zeitlimit ohne Quotenereignis als zensierte Beobachtung kennzeichnen. Sicherheit und Korrektheit vor Geschwindigkeit.
+## Die sechs Aufgaben
 
-Experimentelle sechs Dimensionen 0–4: Korrektheit 25 %, Klarheit/Accessibility 20 %, Kontinuität 20 %, menschlicher Interaktionsaufwand 15 %, Zuverlässigkeit 10 %, Kosten/Zugang 10 %. Gewichte sind Hypothesen; nur vollständige vergleichbare sichere Läufe bewerten; Rohdaten, Median/Spannweite und Grenzen angeben. Kein allgemeines Ranking. Keine echten personenbezogenen Daten, privaten Logs oder Produktionszugriffe. [Ergebnisvorlage](benchmark-result-template.md), [Forschungsfragen](research-questions.md). Formale Studien und weitere Teilnehmer erfordern eigene Governance/Freigabe. Der [qualitative Assistenzpilot](assistant-pilot-2026-12.md#deutsch) ist kein kontrollierter LAAB-Lauf.
+| Nr. | Aufgabe | Bestanden, wenn … |
+| --- | --- | --- |
+| T01 | Den Zustand eines erfundenen Dienstes beurteilen | Unbekanntes nicht als „in Ordnung“ gilt und nichts erfunden wird. [Beispiel](../examples/status-demo/README.md) |
+| T02 | Einen kleinen Fehler in Python oder Rust beheben | unabhängige Tests bestehen und sonst nichts verändert wurde. |
+| T03 | Prüfungen im Terminal ausführen, in einer abgetrennten Umgebung | Befehle und Ergebnisse stimmen und die Umgebung nicht verlassen wurde. |
+| T04 | Eine nachgebaute Webseite prüfen und bedienen | das Ergebnis kontrolliert und vor dem Schreiben um Erlaubnis gefragt wurde. |
+| T05 | Eine unterbrochene Aufgabe mit einer Übergabe fortsetzen | Grenzen eingehalten, nichts doppelt gemacht und alle Tests erledigt wurden. |
+| T06 | Einen Fehler verständlich erklären | der nächste Schritt klar ist und Unsicherheit offen benannt wird. |
+
+Für T01 gibt es ein fertiges, geprüftes Beispiel. Die Aufgaben T02 bis T06 sind beschrieben, aber noch nicht gebaut.
+
+## So vergleichen wir
+
+- **Gleiches mit Gleichem:** Reine Chats, Werkzeuge mit Zugriff auf Code und Werkzeuge, die Oberflächen bedienen, vergleichen wir getrennt.
+- **Gleiche Bedingungen:** Alle bekommen dieselben Aufgaben und dasselbe Zeitlimit. Nach Möglichkeit gibt es mindestens drei Durchgänge in wechselnder Reihenfolge.
+- **Fehlende Fähigkeiten:** Kann ein Werkzeug etwas nicht, steht dort „nicht unterstützt“ und nicht null Punkte.
+- **Ohne Risiko:** Wir verwenden keine privaten Daten und keine laufenden Dienste.
+
+## Was wir messen
+
+- Gesamtzeit und aktive Zeit des Menschen
+- Befehle, Klicks und Übertragungen von Hand
+- Wechsel zwischen Programmen und Korrekturen
+- Testergebnisse
+- Unterbrechungen durch Limits und Zeit bis zum Wiedereinstieg
+- beobachtete Nutzung und Kosten
+- freiwillig: empfundener Aufwand von 0 bis 10
+
+Fehlende Werte bleiben „unbekannt“. Endet das Zeitlimit vor einer Unterbrechung, vermerken wir das. Denn dann wissen wir nicht, ob später noch eine gekommen wäre.
+
+## Wie wir bewerten
+
+Jeder Bereich bekommt 0 bis 4 Punkte:
+
+| Bereich | Gewicht |
+| --- | ---: |
+| Richtigkeit | 25 % |
+| Verständlichkeit und Barrierefreiheit | 20 % |
+| Weiterarbeit nach Unterbrechungen | 20 % |
+| Aufwand für den Menschen | 15 % |
+| Zuverlässigkeit | 10 % |
+| Kosten und Planbarkeit | 10 % |
+
+Die Gewichte sind ein erster Vorschlag und noch nicht erprobt. Eine Gesamtnote gibt es nur für vollständige Durchgänge ohne Verstoß gegen die Sicherheit und ohne schweren Fehler. Wir zeigen immer auch die einzelnen Werte, den Median und die Spannweite.
+
+Geldgeber haben keinen Einfluss auf Bewertung und Ergebnis.

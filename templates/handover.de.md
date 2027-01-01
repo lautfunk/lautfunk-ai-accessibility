@@ -1,6 +1,6 @@
 # Vorlage: Übergabe
 
-[Startseite](../README.de.md) · [English](handover.md) · [Arbeitsmethodik](../docs/methodology.md#deutsch)
+[Startseite](../README.de.md) · [English](handover.md) · [Arbeitsmethodik](../docs/methodology.de.md)
 
 Diese Vorlage hält einen geprüften Zwischenstand fest. Damit kann ein Mensch oder eine andere KI später weitermachen.
 

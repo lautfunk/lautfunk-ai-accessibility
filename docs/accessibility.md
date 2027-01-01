@@ -1,47 +1,27 @@
-# Cognitive accessibility and AI-assisted development
+# Cognitive accessibility
 
-[Home (EN)](../README.md) · [Startseite (DE)](../README.de.md) · [Deutsch](#deutsch) · [Methodology](methodology.md) · [Practical pilot](assistant-pilot-2026-12.md)
+<a name="deutsch"></a>
+[Home](../README.md) · [Deutsch](accessibility.de.md) · [How we work](methodology.md) · [Practical pilot](assistant-pilot-2026-12.md)
 
-## Motivation
+Programming is only part of development work. There is also reading, writing, planning, debugging and constant switching between programs. Each of these steps can be a barrier. AI can help. Decisions and responsibility stay with people.
 
-Complex software development involves more than writing code. Reading documentation, expressing intentions, organizing tasks, switching between tools and recovering context after interruptions can all create barriers. AI assistance may help people with disabilities or other accessibility needs participate more independently, depending on their individual circumstances.
-
-We want to explore how development tools can support users without diminishing their agency, expertise or responsibility.
-
-## Areas of interest
-
-| Barrier | Potential support |
+| Barrier | How AI can help |
 | --- | --- |
-| Written communication and word retrieval | Clarifying intentions, drafting and proofreading |
-| Complex task organization | Small, structured steps and explicit acceptance criteria |
-| Context switching | Versioned handovers and consistent project documentation |
-| Technical problem solving | Explanations, code review and alternative approaches |
-| Interrupted access | Recoverable workflows and predictable usage limits |
+| Writing and finding words | Clarify intentions, correct people's own texts, prepare clear instructions |
+| Organising large tasks | Split them into small steps, each with a clear goal |
+| Switching between programs | Write handovers, transfer values directly, copy less by hand |
+| Solving technical problems | Explain errors clearly, suggest solutions that can be checked |
+| Interrupted or unaffordable AI access | Continue from the last verified checkpoint, show limits and costs openly |
 
-Usage limits, cost, context loss and inconsistent integrations are also accessibility questions. An interrupted workflow can impose a burden beyond ordinary inconvenience; the impact should be assessed with the affected user's input.
+## Why access itself can be a barrier
 
-## Evaluation principles
+Usage limits, cost and lost context are accessibility questions too. If the quota only refreshes once the available working time has passed, that is little help.
 
-We intend to document specific tasks, workflow interruptions, recovery effort, usability and participant-reported experiences. Any future comparison must distinguish subjective observations from objective measurements, report limitations and avoid generalizing from a single experience. No clinical study or medical efficacy claim is made.
+Only the people affected can judge how much of a burden this is. Their view belongs in every evaluation.
 
-Personal experiences and health information will not be published without explicit informed permission. Future research involving other participants would require an appropriate consent, privacy and research design process before recruitment or data collection.
+## How we handle this
 
-## Deutsch
-
-### Barrierefreiheit als praktische Voraussetzung
-
-Komplexe Entwicklungs- und Kreativarbeit besteht nicht nur aus Programmieren. Schriftliche Kommunikation, Dokumentation, Planung, Werkzeugwechsel, Fehlerdiagnose und die Wiederaufnahme einer unterbrochenen Tätigkeit können jeweils eigene Hürden bilden. KI kann unterstützen, ohne Entscheidungen oder Verantwortung an ein Modell abzugeben.
-
-| Mögliche Hürde | Praktische Assistenz |
-| --- | --- |
-| Schriftliche Kommunikation und Wortfindung | Absichten klären, eigene Texte korrekturlesen, verständliche Anweisungen vorbereiten |
-| Komplexe Aufgabenorganisation | Kleine prüfbare Schritte, klare Entscheidungen und Abnahmekriterien |
-| Wechsel zwischen Werkzeugen | Versionierte Übergaben, gezielte Toolinteraktion und weniger manuelle Transfers |
-| Technische Problemlösung | Verständliche Fehlererklärungen, überprüfbare Änderungsvorschläge und unabhängige Tests |
-| Unterbrochener oder zu teurer KI-Zugang | Planbare Nutzung, Wiederaufnahme am geprüften Stand und transparente Kosten |
-
-Ein späterer Kontingentreset ist nicht notwendigerweise ein Ersatz für ein verlorenes nutzbares Arbeitsfenster. Deshalb betrachten wir Zugangskontinuität, Bedienaufwand, Korrektheit und Kosten getrennt. [Praxistest](assistant-pilot-2026-12.md#deutsch) und [Finanzierungsbedarf](sponsorship.md#deutsch) zeigen den praktischen Zusammenhang.
-
-### Forschung und Grenzen
-
-Subjektive Erfahrungen werden von gemessenen Ergebnissen getrennt; fehlende Werte bleiben unbekannt. Die [geplante technische Evaluation](benchmark.de.md) ist keine medizinische Messmethode. Keine allgemeine klinische Wirksamkeit oder Kausalität wird behauptet. Weitere Teilnehmende oder personenbezogene Daten setzen ein geeignetes, gesondert abgestimmtes Verfahren mit Einwilligung und Datenschutz voraus.
+- We keep personal experience and measured values apart.
+- We do not draw conclusions about everyone from one person.
+- We only publish personal experiences and health information with explicit permission.
+- Before other people take part, we settle consent and privacy.
