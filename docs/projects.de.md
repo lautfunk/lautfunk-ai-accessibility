@@ -43,6 +43,7 @@ Die folgenden Punkte sind Planungs- und Untersuchungsthemen, keine zugesagten Re
 - **Open Development Assist (LODA):** Konzept für barrierearme, menschlich gesteuerte Entwicklungsassistenz und wiederaufnehmbare Arbeitsabläufe. Förder- und Anforderungsklärung vor Implementierung; kein veröffentlichtes Produkt.
 - **Mail-Infrastruktur:** Ausfallsichere, selbstverwaltete Kommunikation und wiederherstellbare Datenspeicherung untersuchen.
 - **Barrierearme Entwicklung:** Reproduzierbare, nicht sensible Vergleichsaufgaben für Coding-Assistenten, Terminal- und Browserinteraktion, Arbeitskontinuität und menschlichen Prüfaufwand entwickeln.
+- **Podcast-Schnitt mit KI:** Steuerung von REAPER über einen MCP-Server und das Zusammenspiel mit Ultraschall prüfen. [Geplantes Beispiel](reaper-example.de.md), noch nicht getestet.
 - **Gemeinsame technische Grundlagen:** Wiederverwendbare Komponenten, ressourcenschonende Implementierungen und lokale beziehungsweise gehostete KI anhand konkreter Messungen vergleichen.
 
 ## Ein zusammenhängendes Medien- und Technikprojekt

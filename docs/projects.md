@@ -43,6 +43,7 @@ These are research and planning directions, not release commitments or deployed 
 - **Open Development Assist (LODA):** concept for accessible, human-directed development assistance and recoverable work. Funding and requirements clarification precede implementation; no released product is claimed.
 - **Mail infrastructure:** explore resilient, self-managed communication workflows and recoverable storage.
 - **Accessible engineering research:** investigate reproducible, non-sensitive tasks for comparing coding assistants, including terminal and browser interaction, continuity after interruptions and human review effort.
+- **AI-assisted podcast editing:** evaluate controlling REAPER through an MCP server and its interplay with Ultraschall. [Planned example](reaper-example.md), not tested yet.
 - **Shared engineering methods:** evaluate reusable components, resource-efficient implementations and local versus hosted AI where justified by measured results.
 
 ## A connected media and technology ecosystem

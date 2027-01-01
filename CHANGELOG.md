@@ -88,3 +88,8 @@
 - Rewrote the German and English home pages: problem, approach and request first; shorter sentences, fewer links, a German main heading on the German page, and limitations collected in one section.
 - Added bilingual templates for handovers and for recording interruptions, based on the existing methodology and measurement plan. No completed logs or measurements are included.
 - Clarified that the EUR 260 target does not budget for the additional AI subscription included in the baseline since 1 January 2027. Amounts and license scope unchanged.
+
+## 2027-01-01 — REAPER example and publication to main
+
+- Replaced the debugging illustration on both home pages with a planned podcast-editing example using REAPER through an MCP server, and added a detailed bilingual page. It is marked as untested; third-party software is named without endorsement or partnership, and Ultraschall compatibility is unconfirmed.
+- Published the revised home pages, templates and funding clarification to main on maintainer request.

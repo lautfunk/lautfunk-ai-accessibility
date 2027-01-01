@@ -16,7 +16,13 @@ Nach einem Abbruch liegen Anweisungen, Entscheidungen und Testergebnisse in vers
 
 Auch der Zeitpunkt zählt. Wird das Kontingent erst erneuert, wenn keine Arbeitszeit mehr da ist, bleibt die Aufgabe liegen.
 
-**Ein Beispiel zur Veranschaulichung:** Die KI erreicht mitten in der Fehlersuche ihr Limit. Später ist unklar: Welche Änderung wurde schon getestet? Welcher Fehler ist noch offen? Was kommt als Nächstes?
+## Beispiel: Podcast-Schnitt in REAPER
+
+Ein MCP-Server verbindet eine KI mit einem Programm, hier mit der Audiosoftware REAPER. Die KI könnte dann Pausen suchen, Kapitelmarken vorschlagen und freigegebene Schnitte ausführen. Der Mensch beschreibt das Ziel, hört zu und entscheidet.
+
+Endet das Kontingent mitten im Schnitt, ist ohne Übergabe unklar: Welche Stellen sind fertig? Was wurde schon angehört? Was kommt als Nächstes?
+
+Dieses Beispiel ist geplant und von uns noch nicht getestet. Wir wollen auch prüfen, ob es mit der Podcast-Erweiterung Ultraschall funktioniert. [Zum ausführlichen Beispiel](docs/reaper-example.de.md)
 
 ## So arbeiten wir
 
@@ -42,6 +48,7 @@ Ein Mensch prüft und entscheidet.
 
 - Unterbrechungen im Alltag erfassen: Anzahl, betroffene Aufgaben und Aufwand für den Wiedereinstieg.
 - Übergaben verbessern und begonnene Entwicklungen abschließen.
+- Den Podcast-Schnitt mit KI in REAPER an einer Testaufnahme ausprobieren.
 - KI-Werkzeuge an gleichen Aufgaben vergleichen. Das [Testprotokoll](docs/benchmark.de.md) liegt vor, der Vergleich steht noch aus.
 
 Der [Fahrplan](docs/roadmap.de.md) nennt die Bedingungen für jeden Schritt.

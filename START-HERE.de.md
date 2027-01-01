@@ -20,6 +20,7 @@ LautFunk untersucht, wie verlässliche KI-Assistenz kognitive Barrieren in der M
 | --- | --- | --- |
 | [Kognitive Barrierefreiheit](docs/accessibility.md#deutsch) | DE-Abschnitt | Konkrete Barrieren und mögliche Assistenz. |
 | [Arbeitsmethodik](docs/methodology.md#deutsch) | DE-Abschnitt | Menschliche Freigaben, Prüfungen und nachvollziehbare Übergaben. |
+| [Podcast-Schnitt in REAPER](docs/reaper-example.de.md) | DE | Geplantes Beispiel: KI über einen MCP-Server, noch nicht getestet. |
 | [Übergabe-Vorlage](templates/handover.de.md) | DE | Geprüften Zwischenstand festhalten und später weitermachen. |
 | [Unterbrechungsprotokoll](templates/interruption-log.de.md) | DE | Vorlage zum Erfassen tatsächlicher Arbeitsunterbrechungen. |
 | [Assistenz-Praxistest](docs/assistant-pilot-2026-12.md#deutsch) | DE-Abschnitt | Ergebnisse der sieben Tage und Messkonzept zur Arbeitskontinuität. |

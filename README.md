@@ -18,7 +18,13 @@ After an interruption, instructions, decisions and test results are scattered ac
 
 Timing matters too. If the quota only refreshes once the available working time has passed, the task stays unfinished.
 
-**An illustrative example:** The AI reaches its limit halfway through debugging. Later, it is unclear which change was already tested, which bug is still open and what comes next.
+## Example: podcast editing in REAPER
+
+An MCP server connects an AI to a program, in this case the audio software REAPER. The AI could then look for pauses, suggest chapter markers and carry out approved cuts. A human describes the goal, listens and decides.
+
+If the quota runs out halfway through, it is unclear without a handover which passages are finished, what has already been listened to and what comes next.
+
+This example is planned and we have not tested it yet. We also want to find out whether it works with the podcasting extension Ultraschall. [Read the full example](docs/reaper-example.md)
 
 ## How we work
 
@@ -45,6 +51,7 @@ A human checks and decides.
 
 - Record interruptions in everyday work: how many, which tasks, and the effort needed to resume.
 - Improve handovers and finish development already under way.
+- Try AI-assisted podcast editing in REAPER with a test recording.
 - Compare AI tools on identical tasks. The [test protocol](docs/benchmark.md) exists; the comparison has not been run yet.
 
 The [roadmap](docs/roadmap.md) sets out the conditions for each step.
