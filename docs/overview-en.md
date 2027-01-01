@@ -8,7 +8,7 @@ We are Sascha and Sarah. We have published a blog and podcasts since 2018. Sasch
 
 ## What we want to find out
 
-AI can lower barriers to writing, planning and programming. But only if it is reliably available. When the quota runs out in the middle of a task, Sascha has to piece everything together again later.
+AI can lower barriers to writing, planning and programming. But only if it is reliably available. Sascha can usually only work at the computer for two to three hours a day. If the limit is reached after just 20 minutes, the task stays unfinished. Later he has to piece everything together again. [His story](../README.md#why-i-do-this)
 
 So we are looking into these questions:
 

@@ -10,6 +10,16 @@ Wir sind Sascha und Sarah. Seit 2018 veröffentlichen wir einen Blog und Podcast
 
 **Was wir suchen:** KI-Zugang für einen sechsmonatigen Piloten. Partner erhalten monatliches Feedback und einen ehrlichen Abschlussbericht. [Zum Kooperationspaket](docs/partner-pilot-de.md)
 
+## Warum ich das mache
+
+Ich bin Sascha, ausgebildeter informationstechnischer Assistent mit Kenntnissen in Elektronik und Informatik. Später habe ich umgeschult und als examinierter Altenpfleger gearbeitet.
+
+2016 hatte ich einen Schlaganfall. Danach suchte ich eine neue Beschäftigung und fing mit dem Bloggen und Podcasten an. Meine technische Ausbildung kam mir dabei zugute: Ich habe den Blog und die Podcasts selbst aufgebaut.
+
+Ich bin Legastheniker und habe seit dem Schlaganfall körperliche Einschränkungen. Für manche Probleme brauchte ich deshalb Unterstützung. Dann kam die KI. Ich habe sie dankend angenommen und nutze sie seitdem.
+
+Am PC schaffe ich meistens zwei bis drei Stunden am Tag. Mehr geht einfach nicht. Wenn ich gerade mitten in einer Idee bin und das 5-Stunden-Limit schon nach 20 Minuten erreicht ist, weil die Aufgabe so komplex war, ist das sehr ärgerlich. Dann ist oft auch mein Arbeitstag vorbei.
+
 ## Warum das eine Barriere ist
 
 Nach einem Abbruch liegen Anweisungen, Entscheidungen und Testergebnisse in verschiedenen Werkzeugen. Wer weiterarbeiten will, muss alles wieder zusammensuchen und neu prüfen. Das kostet Konzentration und Kraft.

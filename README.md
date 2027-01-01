@@ -12,6 +12,16 @@ We are Sascha and Sarah. We have published a blog and podcasts since 2018. Sasch
 
 **What we are looking for:** AI access for a six-month pilot. Partners receive monthly feedback and an honest final report. [See the partnership package](docs/partner-pilot-en.md)
 
+## Why I do this
+
+I am Sascha, a trained IT assistant with a background in electronics and computer science. Later I retrained and worked as a qualified geriatric nurse.
+
+In 2016, I had a stroke. Afterwards I was looking for something new to do and started blogging and podcasting. My technical training came in handy: I built the blog and the podcasts myself.
+
+I am dyslexic and have had physical limitations since the stroke. That is why I needed support with some problems. Then AI came along. I gladly accepted the help and have used it ever since.
+
+I can usually manage two to three hours a day at the computer. More is simply not possible. When I am in the middle of an idea and the 5-hour limit is reached after just 20 minutes because the task was so complex, it is very frustrating. Often, that is also the end of my working day.
+
 ## Why this is a barrier
 
 After an interruption, instructions, decisions and test results are scattered across different tools. To continue, someone has to find everything and check it again. That takes focus and energy.

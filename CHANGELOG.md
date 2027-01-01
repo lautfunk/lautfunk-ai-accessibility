@@ -110,3 +110,8 @@
 - Split the mixed pages into separate German (`.de.md`) and English files. Existing English paths remain and link to the German versions.
 - Collected repeated disclaimers on the home pages and added bilingual writing rules.
 - No change to amounts, results, test rules, licenses or project status.
+
+## 2027-01-01 — Personal introduction and publication to main
+
+- Added Sascha's personal account, including health information, to both home pages with his explicit permission, and a short reference in the project briefs. It is a personal experience, not a measurement or medical claim.
+- Published the plain-language pages to main with maintainer approval.

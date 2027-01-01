@@ -8,7 +8,7 @@ Wir sind Sascha und Sarah. Seit 2018 veröffentlichen wir einen Blog und Podcast
 
 ## Was wir herausfinden wollen
 
-KI kann Hürden beim Schreiben, Planen und Programmieren abbauen. Aber nur, wenn sie verlässlich da ist. Endet das Kontingent mitten in einer Aufgabe, muss Sascha später alles neu zusammensuchen.
+KI kann Hürden beim Schreiben, Planen und Programmieren abbauen. Aber nur, wenn sie verlässlich da ist. Sascha kann meistens nur zwei bis drei Stunden am Tag am PC arbeiten. Ist das Limit dann schon nach 20 Minuten erreicht, bleibt die Aufgabe liegen. Später muss er alles neu zusammensuchen. [Seine Geschichte](../README.de.md#warum-ich-das-mache)
 
 Wir untersuchen deshalb:
 
