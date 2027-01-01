@@ -48,7 +48,7 @@ Our essential baseline keeps existing services and AI subscriptions running, but
 
 | Planning level | Monthly | Annual |
 | --- | ---: | ---: |
-| Essential baseline | €60 | €720 |
+| Essential baseline | €80 | €960 |
 | **Initial sustainable funding target** | **€260** | **€3,120** |
 
 The target covers higher-usage AI subscriptions, infrastructure and a small technical reserve, not unlimited AI use. Larger equipment needs are separate. [Budget and dated price references](docs/sponsorship.md).
