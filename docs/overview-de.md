@@ -14,7 +14,7 @@ LautFunk arbeitet auch journalistisch-redaktionell. Sascha und Sarah sind beide 
 
 **Zusammenarbeit:** Wir suchen fachlichen Austausch, freiwillige Barrierefreiheitsforschung, strukturiertes Produktfeedback und mögliche Unterstützung durch gesponserte Entwicklungszugänge oder Nutzungsguthaben. Es besteht keine bestätigte Förderung oder Forschungskooperation; medizinische Wirksamkeit wird nicht behauptet. Redaktionelle Unabhängigkeit bleibt erhalten.
 
-**Konkreter Bedarf:** Der bisherige Mindestbedarf von 60 € monatlich reicht nur für die Grundversorgung; das angestrebte erste Finanzierungsziel beträgt 260 € monatlich (3.120 € jährlich), einschließlich leistungsfähigerer KI-Zugänge und einer technischen Reserve. Sachleistungen und gleichwertige gesponserte Zugänge können helfen. [Budget und Preisreferenzen](sponsorship.md#deutsch).
+**Konkreter Bedarf:** Der aktuelle Mindestbedarf von 80 € monatlich reicht nur für die Grundversorgung; das angestrebte erste Finanzierungsziel beträgt 260 € monatlich (3.120 € jährlich), einschließlich leistungsfähigerer KI-Zugänge und einer technischen Reserve. Sachleistungen und gleichwertige gesponserte Zugänge können helfen. [Budget und Preisreferenzen](sponsorship.md#deutsch).
 
 **Was bereits gezeigt wurde:** Der [siebentägige Assistenz-Praxistest](assistant-pilot-2026-12.md#deutsch) dokumentiert nützliche interaktive Assistenz und offene Grenzen des unbeaufsichtigten Betriebs. Ein kontrollierter Modellvergleich ist noch nicht erfolgt.
 
