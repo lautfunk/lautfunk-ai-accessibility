@@ -22,7 +22,7 @@ LautFunk explores how dependable AI assistance can reduce cognitive barriers in 
 | --- | --- | --- |
 | [Cognitive accessibility](docs/accessibility.md) | EN section | Practical barriers and possible assistance. |
 | [Human-led engineering methodology](docs/methodology.md) | EN section | Human approvals, testing and reproducible handovers. |
-| [Podcast editing in REAPER](docs/reaper-example.md) | EN | Planned example: AI through an MCP server, not tested yet. |
+| [Podcast Studio](docs/podcast-studio.md) | EN | Our own tool for REAPER and Ultraschall with an MCP server: status and limits. |
 | [Handover template](templates/handover.md) | EN | Record a verified checkpoint and resume later. |
 | [Interruption log](templates/interruption-log.md) | EN | Template for recording actual work interruptions. |
 | [Practical assistant pilot](docs/assistant-pilot-2026-12.md) | EN section | Seven-day findings and continuity measurement plan. |

@@ -93,3 +93,8 @@
 
 - Replaced the debugging illustration on both home pages with a planned podcast-editing example using REAPER through an MCP server, and added a detailed bilingual page. It is marked as untested; third-party software is named without endorsement or partnership, and Ultraschall compatibility is unconfirmed.
 - Published the revised home pages, templates and funding clarification to main on maintainer request.
+
+## 2027-01-01 — Podcast Studio replaces the planned REAPER example
+
+- Corrected the previous entry: LautFunk develops its own tool for REAPER and Ultraschall with its own MCP server. Replaced the planned third-party example on both home pages, in the indexes and portfolios, and added a bilingual project page.
+- Status, limits and privacy notes were published with maintainer approval. Automatic cutting is described as simulated only. No private code, file paths, recordings, transcripts or guest names are included.

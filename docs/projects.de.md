@@ -28,6 +28,7 @@ Der Blog bietet Platz für ausgearbeitete Argumentation und gegebenenfalls quell
 | Control Center (LCC) | Menschlich kontrollierte, optional KI-gestützte Livechat-Moderation und Community-Abläufe | Release Candidate; Installation und Live-Abnahme getrennt von Entwicklungstests. |
 | LogBook | Internes Journal und Redaktionssystem; barrierearme Entwurfsarbeit und bewusste externe Freigabe ausgewählter Inhalte | Interne redaktionelle Arbeitsabläufe praktisch erprobt. Betriebsabnahme, unabhängige Rücksicherung und kontrollierter Export bleiben gesonderte Schritte. Kein öffentlicher Tagebuchstart behauptet. |
 | Writing Style | Wiederverwendbare autorenbezogene Redaktionsregeln und Vorbereitung von Veröffentlichungen | Regeln und Profile werden verwendet; weitere Abnahme und Entwicklung nur bei konkretem redaktionellem Bedarf. |
+| [Podcast Studio](podcast-studio.de.md) | Podcast-Nachbearbeitung mit REAPER und Ultraschall; lokale Transkription, Pausensuche und KI-Textvorschläge über einen eigenen MCP-Server | Vorschauversion in Entwicklung (Stand 01.01.2027). Lesende Funktionen an echten Projekten geprüft; automatischer Schnitt nur simuliert. |
 | Webplattform | Ressourcenschonende statische Seiten für Medien, Entwicklung und Dokumentation | Gemeinsames statisches Publikationskonzept; Umsetzung und Abnahme der gezielten Exportstrecke stehen aus. |
 | Broadcast Engine (LBE) | Geplante Audio-/Video-Sendeplanung, Playout und Broadcasting | Dokumentiertes Konzept; Implementierung und praktische Abnahme stehen aus. |
 
@@ -43,7 +44,6 @@ Die folgenden Punkte sind Planungs- und Untersuchungsthemen, keine zugesagten Re
 - **Open Development Assist (LODA):** Konzept für barrierearme, menschlich gesteuerte Entwicklungsassistenz und wiederaufnehmbare Arbeitsabläufe. Förder- und Anforderungsklärung vor Implementierung; kein veröffentlichtes Produkt.
 - **Mail-Infrastruktur:** Ausfallsichere, selbstverwaltete Kommunikation und wiederherstellbare Datenspeicherung untersuchen.
 - **Barrierearme Entwicklung:** Reproduzierbare, nicht sensible Vergleichsaufgaben für Coding-Assistenten, Terminal- und Browserinteraktion, Arbeitskontinuität und menschlichen Prüfaufwand entwickeln.
-- **Podcast-Schnitt mit KI:** Steuerung von REAPER über einen MCP-Server und das Zusammenspiel mit Ultraschall prüfen. [Geplantes Beispiel](reaper-example.de.md), noch nicht getestet.
 - **Gemeinsame technische Grundlagen:** Wiederverwendbare Komponenten, ressourcenschonende Implementierungen und lokale beziehungsweise gehostete KI anhand konkreter Messungen vergleichen.
 
 ## Ein zusammenhängendes Medien- und Technikprojekt

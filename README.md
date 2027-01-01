@@ -18,13 +18,15 @@ After an interruption, instructions, decisions and test results are scattered ac
 
 Timing matters too. If the quota only refreshes once the available working time has passed, the task stays unfinished.
 
-## Example: podcast editing in REAPER
+## Example: LautFunk Podcast Studio
 
-An MCP server connects an AI to a program, in this case the audio software REAPER. The AI could then look for pauses, suggest chapter markers and carry out approved cuts. A human describes the goal, listens and decides.
+We are developing our own tool for podcast post-production. It connects REAPER and Ultraschall to an AI through our own MCP server.
 
-If the quota runs out halfway through, it is unclear without a handover which passages are finished, what has already been listened to and what comes next.
+**What already works:** Transcribing conversations locally, finding pauses and suggesting text corrections. A human listens, reads and decides.
 
-This example is planned and we have not tested it yet. We also want to find out whether it works with the podcasting extension Ultraschall. [Read the full example](docs/reaper-example.md)
+**What is still missing:** Automatic cutting has only been simulated so far. The AI cannot trigger any cuts itself.
+
+After each stage, we record the current state, tests and next steps. That way, work can continue in a new session. [More about Podcast Studio](docs/podcast-studio.md)
 
 ## How we work
 
@@ -51,7 +53,7 @@ A human checks and decides.
 
 - Record interruptions in everyday work: how many, which tasks, and the effort needed to resume.
 - Improve handovers and finish development already under way.
-- Try AI-assisted podcast editing in REAPER with a test recording.
+- Add chapter markers and metadata to Podcast Studio, and check automatic cutting on a test copy.
 - Compare AI tools on identical tasks. The [test protocol](docs/benchmark.md) exists; the comparison has not been run yet.
 
 The [roadmap](docs/roadmap.md) sets out the conditions for each step.

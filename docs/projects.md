@@ -28,6 +28,7 @@ Public references: [LautFunk blog and editorial profile](https://lautfunk.uber.s
 | Control Center (LCC) | Human-supervised, optionally AI-assisted live-chat moderation and community workflows | Release candidate; installation and live-service acceptance are separate from development testing. |
 | LogBook | Internal journal and editorial workspace; accessible drafting and deliberate external release of selected material | Internal editorial work has been exercised; operational acceptance, independent recovery and controlled export remain separate. No public journal launch is claimed. |
 | Writing Style | Reusable author-aware editorial guidance and publication preparation | Guidance and profiles are in use; further evaluation and profile development are limited to actual editorial needs. |
+| [Podcast Studio](podcast-studio.md) | Podcast post-production with REAPER and Ultraschall; local transcription, pause detection and AI text suggestions through our own MCP server | Preview version in development (as of 1 January 2027). Read-only functions checked with real projects; automatic cutting only simulated. |
 | Web platform | Resource-conscious static media, development and documentation sites | Shared static publishing concept; implementation and approval of the selective export path remain pending. |
 | Broadcast Engine (LBE) | Planned audio and video scheduling, playout and broadcast workflows | Documented design; implementation and practical acceptance are still pending. |
 
@@ -43,7 +44,6 @@ These are research and planning directions, not release commitments or deployed 
 - **Open Development Assist (LODA):** concept for accessible, human-directed development assistance and recoverable work. Funding and requirements clarification precede implementation; no released product is claimed.
 - **Mail infrastructure:** explore resilient, self-managed communication workflows and recoverable storage.
 - **Accessible engineering research:** investigate reproducible, non-sensitive tasks for comparing coding assistants, including terminal and browser interaction, continuity after interruptions and human review effort.
-- **AI-assisted podcast editing:** evaluate controlling REAPER through an MCP server and its interplay with Ultraschall. [Planned example](reaper-example.md), not tested yet.
 - **Shared engineering methods:** evaluate reusable components, resource-efficient implementations and local versus hosted AI where justified by measured results.
 
 ## A connected media and technology ecosystem
