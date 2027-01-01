@@ -44,7 +44,7 @@ Der Grundbedarf deckt die bestehenden Dienste und regulären KI-Abos, reicht jed
 
 | Planungsgröße | Monat | Jahr |
 | --- | ---: | ---: |
-| Grundbedarf | 60 € | 720 € |
+| Grundbedarf | 80 € | 960 € |
 | **Erstes nachhaltiges Finanzierungsziel** | **260 €** | **3.120 €** |
 
 Das Ziel umfasst leistungsfähigere KI-Zugänge, Infrastruktur und einen kleinen technischen Puffer. Es garantiert keine unbegrenzte Nutzung. Größere Hardware bleibt gesondert. [Detaillierter Etat mit Preisreferenzen](docs/sponsorship.md#angestrebter-nachhaltiger-finanzierungsbedarf-planungsziel-24122026).
